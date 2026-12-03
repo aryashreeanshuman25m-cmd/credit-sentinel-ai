@@ -1,0 +1,126 @@
+source_id,dataset,file,source,url,accessed,basis,verified,note
+S001,"Annual P&L, BS, CF, ratios; 13 quarters; 12 shareholding quarters",data/raw/screener/DBL_screener_20261203.txt,Screener.in company page (consolidated),https://www.screener.in/company/DBL/consolidated/,2026-12-03,consolidated,yes,Transcribed verbatim; BS identity checked (0 failures across 65 periods)
+S002,"Price, market cap, 52-week range, book value",data/raw/market_snapshot.csv,Screener.in summary ratios,https://www.screener.in/company/DBL/consolidated/,2026-12-03,consolidated,yes,Seed until daily price job builds 12-month history
+S003,"Annual P&L, BS, CF, ratios; 13 quarters; 12 shareholding quarters",data/raw/screener/PNCINFRA_screener_20261203.txt,Screener.in company page (consolidated),https://www.screener.in/company/PNCINFRA/consolidated/,2026-12-03,consolidated,yes,Transcribed verbatim; BS identity checked (0 failures across 65 periods)
+S004,"Price, market cap, 52-week range, book value",data/raw/market_snapshot.csv,Screener.in summary ratios,https://www.screener.in/company/PNCINFRA/consolidated/,2026-12-03,consolidated,yes,Seed until daily price job builds 12-month history
+S005,"Annual P&L, BS, CF, ratios; 13 quarters; 12 shareholding quarters",data/raw/screener/ASHOKA_screener_20261203.txt,Screener.in company page (consolidated),https://www.screener.in/company/ASHOKA/consolidated/,2026-12-03,consolidated,yes,Transcribed verbatim; BS identity checked (0 failures across 65 periods)
+S006,"Price, market cap, 52-week range, book value",data/raw/market_snapshot.csv,Screener.in summary ratios,https://www.screener.in/company/ASHOKA/consolidated/,2026-12-03,consolidated,yes,Seed until daily price job builds 12-month history
+S007,"Annual P&L, BS, CF, ratios; 13 quarters; 12 shareholding quarters",data/raw/screener/KEC_screener_20261203.txt,Screener.in company page (consolidated),https://www.screener.in/company/KEC/consolidated/,2026-12-03,consolidated,yes,Transcribed verbatim; BS identity checked (0 failures across 65 periods)
+S008,"Price, market cap, 52-week range, book value",data/raw/market_snapshot.csv,Screener.in summary ratios,https://www.screener.in/company/KEC/consolidated/,2026-12-03,consolidated,yes,Seed until daily price job builds 12-month history
+S009,"Annual P&L, BS, CF, ratios; 13 quarters; 12 shareholding quarters",data/raw/screener/KPIL_screener_20261203.txt,Screener.in company page (consolidated),https://www.screener.in/company/KPIL/consolidated/,2026-12-03,consolidated,yes,Transcribed verbatim; BS identity checked (0 failures across 65 periods)
+S010,"Price, market cap, 52-week range, book value",data/raw/market_snapshot.csv,Screener.in summary ratios,https://www.screener.in/company/KPIL/consolidated/,2026-12-03,consolidated,yes,Seed until daily price job builds 12-month history
+S011,Validation-set annual financials,data/raw/validation/GAYAPROJ_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/GAYAPROJ/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S012,Validation-set annual financials,data/raw/validation/SIMPLEXINF_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/SIMPLEXINF/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S013,Validation-set annual financials,data/raw/validation/SADBHAV_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/SADBHAV/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S014,Validation-set annual financials,data/raw/validation/HCC_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/HCC/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S015,Validation-set annual financials,data/raw/validation/JPASSOCIAT_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/JPASSOCIAT/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S016,Validation-set annual financials,data/raw/validation/KNRCON_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/KNRCON/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S017,Validation-set annual financials,data/raw/validation/HGINFRA_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/HGINFRA/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S018,Validation-set annual financials,data/raw/validation/NCC_standalone_20261203.csv,Screener.in company page (standalone view),https://www.screener.in/company/NCC/,2026-12-03,standalone,yes,Consolidated not shown by default; standalone used consistently for the back-test peer group
+S019,Rating actions,data/raw/ratings_history.csv,Business Standard / Capital Market 14-May-2022,,2026-12-03,,yes,1 row(s): ASHOKA
+S020,Rating actions,data/raw/ratings_history.csv,CARE press release 03-Jan-2024,,2026-12-03,,yes,1 row(s): KEC
+S021,Rating actions,data/raw/ratings_history.csv,CARE press release 04-Apr-2023 (downgrade A- to BBB+ occurred between Apr-2022 and Apr-2023; exact date to confirm),,2026-12-03,,yes,1 row(s): DBL
+S022,Rating actions,data/raw/ratings_history.csv,CARE press release 04-May-2023,,2026-12-03,,yes,1 row(s): DBL
+S023,Rating actions,data/raw/ratings_history.csv,CARE press release 06-Apr-2023,,2026-12-03,,yes,1 row(s): KEC
+S024,Rating actions,data/raw/ratings_history.csv,CARE press release 09-Jan-2026 (revised),,2026-12-03,,yes,1 row(s): ASHOKA
+S025,Rating actions,data/raw/ratings_history.csv,CARE press release 09-Mar-2021,,2026-12-03,,yes,1 row(s): DBL
+S026,Rating actions,data/raw/ratings_history.csv,CARE press release 10-Aug-2022,,2026-12-03,,yes,1 row(s): KEC
+S027,Rating actions,data/raw/ratings_history.csv,CARE press release 16-Dec-2025,,2026-12-03,,yes,1 row(s): KEC
+S028,Rating actions,data/raw/ratings_history.csv,CARE press release 19-Sep-2024,,2026-12-03,,yes,1 row(s): KEC
+S029,Rating actions,data/raw/ratings_history.csv,CARE press release 23-Sep-2026,,2026-12-03,,yes,1 row(s): PNCINFRA
+S030,Rating actions,data/raw/ratings_history.csv,CARE press release 25-Sep-2026,,2026-12-03,,yes,1 row(s): PNCINFRA
+S031,Rating actions,data/raw/ratings_history.csv,"CARE revision reported by IIFL/Business Standard, Apr-2022",,2026-12-03,,yes,1 row(s): DBL
+S032,Rating actions,data/raw/ratings_history.csv,CRISIL rating rationale 07-May-2026,,2026-12-03,,yes,1 row(s): KEC
+S033,Rating actions,data/raw/ratings_history.csv,CRISIL rating rationale 18-Jul-2025,,2026-12-03,,yes,1 row(s): DBL
+S034,Rating actions,data/raw/ratings_history.csv,CRISIL rating rationale 19-Apr-2024,,2026-12-03,,yes,1 row(s): DBL
+S035,Rating actions,data/raw/ratings_history.csv,CRISIL rating rationale 29-Apr-2022,,2026-12-03,,yes,1 row(s): DBL
+S036,Rating actions,data/raw/ratings_history.csv,"CRISIL rationale Oct-2025 (cited by Eduinvesting, Q1 FY27 note)",,2026-12-03,,partial,1 row(s): KPIL
+S037,Rating actions,data/raw/ratings_history.csv,CRISIL rationale listed on Trendlyne 07-Dec-2025,,2026-12-03,,yes,1 row(s): ASHOKA
+S038,Rating actions,data/raw/ratings_history.csv,CRISIL rationale listed on Trendlyne 11-Jun-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S039,Rating actions,data/raw/ratings_history.csv,CRISIL rationale listed on Trendlyne 15-Oct-2026,,2026-12-03,,yes,1 row(s): DBL
+S040,Rating actions,data/raw/ratings_history.csv,CRISIL rationale listed on Trendlyne 26-Nov-2026,,2026-12-03,,yes,1 row(s): DBL
+S041,Rating actions,data/raw/ratings_history.csv,CRISIL release 15-Oct-2026; KPIL disclosure 16-Oct-2026,,2026-12-03,,yes,1 row(s): KPIL
+S042,Rating actions,data/raw/ratings_history.csv,Company disclosure 25-Feb-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S043,Rating actions,data/raw/ratings_history.csv,"Exchange disclosure reported by Whalesbook, Mar-2026 (date approximate)",,2026-12-03,,partial,1 row(s): PNCINFRA
+S044,Rating actions,data/raw/ratings_history.csv,ICRA Credit Perspective 30-Oct-2026; Reg 30 filing 31-Oct-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S045,Rating actions,data/raw/ratings_history.csv,ICRA rationale listed on Trendlyne 29-Oct-2025,,2026-12-03,,yes,1 row(s): ASHOKA
+S046,Rating actions,data/raw/ratings_history.csv,India Ratings release listed on Trendlyne 10-May-2026,,2026-12-03,,partial,1 row(s): DBL
+S047,Rating actions,data/raw/ratings_history.csv,Initial Large Corporate disclosure FY2026-27 (ScanX / Investywise),,2026-12-03,,yes,1 row(s): KPIL
+S048,Rating actions,data/raw/ratings_history.csv,KEC exchange letter 06-May-2024 quoting ICRA,,2026-12-03,,yes,1 row(s): KEC
+S049,Rating actions,data/raw/ratings_history.csv,Management statement on Aug-2026 earnings call (date approximate),,2026-12-03,,partial,1 row(s): KPIL
+S050,Promoter pledge,data/raw/pledge.csv,Arthneeti shareholding (no pledged promoter shares),,2026-12-03,,yes,1 row(s): PNCINFRA
+S051,Promoter pledge,data/raw/pledge.csv,Finology Ticker shareholding table,,2026-12-03,,yes,"3 row(s): DBL, KPIL"
+S052,Promoter pledge,data/raw/pledge.csv,Finology Ticker; Trendlyne,,2026-12-03,,yes,1 row(s): KPIL
+S053,Promoter pledge,data/raw/pledge.csv,MarketsMojo Q2 FY26 result note,,2026-12-03,,yes,1 row(s): KPIL
+S054,Promoter pledge,data/raw/pledge.csv,MarketsMojo shareholding (pledged 0.0%),,2026-12-03,,yes,1 row(s): PNCINFRA
+S055,Promoter pledge,data/raw/pledge.csv,MoneyWorks4Me (0.00% pledged),,2026-12-03,,yes,1 row(s): PNCINFRA
+S056,Promoter pledge,data/raw/pledge.csv,MoneyWorks4Me pledge series,,2026-12-03,,partial,5 row(s): KPIL
+S057,Promoter pledge,data/raw/pledge.csv,MoneyWorks4Me pledge series (mapped to quarters; verify against NSE SHP),,2026-12-03,,partial,1 row(s): KPIL
+S058,Promoter pledge,data/raw/pledge.csv,MoneyWorks4Me pledge series; MarketsMojo Q2 FY26,,2026-12-03,,partial,1 row(s): KPIL
+S059,Promoter pledge,data/raw/pledge.csv,Not found in sources consulted; confirm from NSE shareholding pattern (Table II),,2026-12-03,,no,1 row(s): KEC
+S060,Promoter pledge,data/raw/pledge.csv,Nuvama result update,,2026-12-03,,yes,2 row(s): ASHOKA
+S061,Promoter pledge,data/raw/pledge.csv,Nuvama result update (Sep-25/Jun-25/Mar-25 pledge 0%),,2026-12-03,,yes,1 row(s): ASHOKA
+S062,Promoter pledge,data/raw/pledge.csv,Trendlyne (Jun-2026 qtr); Finology Ticker,,2026-12-03,,yes,1 row(s): KPIL
+S063,Promoter pledge,data/raw/pledge.csv,Trendlyne pledged 0.0% series,,2026-12-03,,yes,1 row(s): ASHOKA
+S064,Promoter pledge,data/raw/pledge.csv,Trendlyne pledged 0.0% series; MarketsMojo 'no change in pledged shares',,2026-12-03,,yes,1 row(s): ASHOKA
+S065,Promoter pledge,data/raw/pledge.csv,Trendlyne shareholding (Mar-2026 qtr); Equitymaster,,2026-12-03,,yes,1 row(s): DBL
+S066,Promoter pledge,data/raw/pledge.csv,ipo.plus shareholding table,,2026-12-03,,partial,8 row(s): DBL
+S067,Promoter pledge,data/raw/pledge.csv,ipo.plus shareholding table (as of 30-Sep-2026),,2026-12-03,,partial,1 row(s): DBL
+S068,"Audit opinions, EoM, KAMs",data/raw/audit_disclosures.csv,Goodreturns auditor report page (FY25 reference within FY26 extract),,2026-12-03,,partial,1 row(s): PNCINFRA
+S069,"Audit opinions, EoM, KAMs",data/raw/audit_disclosures.csv,Goodreturns auditor report page (FY25; FY26 not yet posted),,2026-12-03,,yes,1 row(s): ASHOKA
+S070,"Audit opinions, EoM, KAMs",data/raw/audit_disclosures.csv,Goodreturns auditor report page (FY26),,2026-12-03,,yes,"2 row(s): KPIL, PNCINFRA"
+S071,"Audit opinions, EoM, KAMs",data/raw/audit_disclosures.csv,Goodreturns auditor report page (FY26); IIFL auditor report,,2026-12-03,,yes,"2 row(s): DBL, KEC"
+S072,"Audit opinions, EoM, KAMs",data/raw/audit_disclosures.csv,IIFL auditor report (FY25),,2026-12-03,,yes,1 row(s): KEC
+S073,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,ICICI Direct results snapshot,,2026-12-03,,yes,3 row(s): DBL
+S074,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Multibagg / Kalkine results summary,,2026-12-03,,yes,1 row(s): DBL
+S075,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Multibagg results summary,,2026-12-03,,yes,3 row(s): DBL
+S076,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Prabhudas Lilladher via DSIJ (Rs 1.4 bn inflow),,2026-12-03,,partial,1 row(s): DBL
+S077,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Prabhudas Lilladher via DSIJ (Rs 9.4 bn outflow),,2026-12-03,,partial,1 row(s): DBL
+S078,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 earnings call (Investing.com transcript),,2026-12-03,,yes,1 row(s): DBL
+S079,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 investor call; Multibagg,,2026-12-03,,yes,1 row(s): DBL
+S080,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 release,,2026-12-03,,yes,2 row(s): DBL
+S081,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 release; Kalkine; Investywise,,2026-12-03,,yes,1 row(s): DBL
+S082,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 results (ICICI Direct snapshot),,2026-12-03,,yes,1 row(s): DBL
+S083,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Q2 FY27 results (ICICI Direct snapshot; company release 12-Nov-2026),,2026-12-03,,yes,1 row(s): DBL
+S084,DBL H1 FY27 figures,data/raw/halfyear_DBL.csv,Univest analyst review,,2026-12-03,,yes,3 row(s): DBL
+S085,Validation event dates,data/raw/validation_events.csv,Business Standard 24-Jul-2015; CARE history tables,,2026-12-03,,yes,1 row(s): JPASSOCIAT
+S086,Validation event dates,data/raw/validation_events.csv,CARE press release 15-Nov-2019; Business Standard 18-Nov-2019,,2026-12-03,,yes,1 row(s): GAYAPROJ
+S087,Validation event dates,data/raw/validation_events.csv,CARE release 03-Sep-2026; ICRA rationale 21-Aug-2026,,2026-12-03,,yes,1 row(s): HGINFRA
+S088,Validation event dates,data/raw/validation_events.csv,CARE release 27-Aug-2026,,2026-12-03,,yes,1 row(s): NCC
+S089,Validation event dates,data/raw/validation_events.csv,CARE releases 27-Mar-2020 and 08-Oct-2020; Business Standard 13-Jun-2020,,2026-12-03,,partial,1 row(s): HCC
+S090,Validation event dates,data/raw/validation_events.csv,CARE releases 29-Mar-2018 and 18-Jan-2021; NSE filing 08-Mar-2019,,2026-12-03,,yes,1 row(s): PUNJLLOYD
+S091,Validation event dates,data/raw/validation_events.csv,CARE/CRISIL releases,,2026-12-03,,yes,1 row(s): DBL_FY22
+S092,Validation event dates,data/raw/validation_events.csv,HDFC MF note 12-Dec-2019; CARE release 10-Dec-2020 history,,2026-12-03,,yes,1 row(s): SIMPLEXINF
+S093,Validation event dates,data/raw/validation_events.csv,India Ratings releases 16-Jun-2022 and 13-Sep-2022,,2026-12-03,,yes,1 row(s): SADBHAV
+S094,Validation event dates,data/raw/validation_events.csv,KNR exchange intimations Aug-2026 and Nov-2026,,2026-12-03,,yes,1 row(s): KNRCON
+S095,Event register,data/events.csv,"Business Standard / Capital Market report of CARE rating revision, Apr-2022",,2026-12-03,,yes,1 row(s): DBL
+S096,Event register,data/events.csv,"Business Standard and company filing, 10-Feb-2026",,2026-12-03,,yes,1 row(s): DBL
+S097,Event register,data/events.csv,"Business Today; company clarification, Aug-2026",,2026-12-03,,yes,1 row(s): PNCINFRA
+S098,Event register,data/events.csv,CARE Ratings press release (revised) 09-Jan-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S099,Event register,data/events.csv,"CARE Ratings press release, 23-Sep-2026",,2026-12-03,,yes,1 row(s): PNCINFRA
+S100,Event register,data/events.csv,"CARE Ratings press release, 25-Sep-2026",,2026-12-03,,yes,1 row(s): PNCINFRA
+S101,Event register,data/events.csv,"CARE Ratings via exchange disclosure, 18-Aug-2026",,2026-12-03,,yes,1 row(s): PNCINFRA
+S102,Event register,data/events.csv,CARE press release 19-Sep-2024,,2026-12-03,,yes,1 row(s): KEC
+S103,Event register,data/events.csv,"CRISIL rating rationale, 18-Jul-2025",,2026-12-03,,yes,1 row(s): DBL
+S104,Event register,data/events.csv,"CRISIL rating rationale, 19-Apr-2024",,2026-12-03,,yes,1 row(s): DBL
+S105,Event register,data/events.csv,CRISIL rationale (Trendlyne list),,2026-12-03,,yes,2 row(s): DBL
+S106,Event register,data/events.csv,CRISIL release; KPIL disclosure 16-Oct-2026,,2026-12-03,,yes,1 row(s): KPIL
+S107,Event register,data/events.csv,Company FY26 results as reported by ICICI Direct / ScanX,,2026-12-03,,yes,1 row(s): ASHOKA
+S108,Event register,data/events.csv,Company disclosure 25-Feb-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S109,Event register,data/events.csv,"Company disclosure; Business Today, 21-Oct-2024",,2026-12-03,,yes,1 row(s): PNCINFRA
+S110,Event register,data/events.csv,"Company results 12-Nov-2026 (Kalkine, Multibagg, Investing.com transcript)",,2026-12-03,,yes,1 row(s): DBL
+S111,Event register,data/events.csv,"DBL investor presentation Q3 FY26 (BSE, 10-Feb-2026)",,2026-12-03,,yes,1 row(s): DBL
+S112,Event register,data/events.csv,Delhi High Court judgment W.P.(C) 14903/2024; press reports,,2026-12-03,,yes,1 row(s): PNCINFRA
+S113,Event register,data/events.csv,Eduinvesting Q1 FY27 note citing management,,2026-12-03,,yes,1 row(s): KPIL
+S114,Event register,data/events.csv,FY25 auditor report (Goodreturns),,2026-12-03,,yes,1 row(s): ASHOKA
+S115,Event register,data/events.csv,FY26 auditor report (Goodreturns / IIFL),,2026-12-03,,yes,"2 row(s): DBL, KEC"
+S116,Event register,data/events.csv,FY26 auditor report (Goodreturns),,2026-12-03,,yes,"2 row(s): KPIL, PNCINFRA"
+S117,Event register,data/events.csv,ICRA Credit Perspective; Reg 30 filing 31-Oct-2026,,2026-12-03,,yes,1 row(s): ASHOKA
+S118,Event register,data/events.csv,JM Financial company update 21-Dec-2025,,2026-12-03,,yes,1 row(s): KEC
+S119,Event register,data/events.csv,KEC exchange letter 06-May-2024,,2026-12-03,,yes,1 row(s): KEC
+S120,Event register,data/events.csv,MarketsMojo market reports Nov-2026,,2026-12-03,,yes,1 row(s): KEC
+S121,Event register,data/events.csv,NSE filing 14-Sep-2026; Business Today 15/16-Sep-2026,,2026-12-03,,yes,1 row(s): PNCINFRA
+S122,Event register,data/events.csv,Q3 FY26 earnings summary; company presentation,,2026-12-03,,yes,1 row(s): ASHOKA
+S123,Event register,data/events.csv,"SAST disclosure reported 27-Oct-2026 (Whalesbook, ScanX)",,2026-12-03,,yes,1 row(s): DBL
+S124,Event register,data/events.csv,"SEBI SAST disclosure 12-May-2026 (ScanX, Investywise)",,2026-12-03,,yes,1 row(s): DBL
+S125,Event register,data/events.csv,Screener / Trendlyne shareholding pattern,,2026-12-03,,yes,1 row(s): DBL

@@ -54,14 +54,16 @@ benchmark_index:
 # Back-test universe (Tracker step 2.9). Event dates MUST be verified against
 # rating-agency press releases before use; status stays "candidate" until then.
 validation_set:
-  - {id: DBL_FY22, name: Dilip Buildcon FY22 episode, group: internal, status: verified-partial,
-     event: "CARE long-term rating revised to A-/Stable from A/Stable", event_date: 2022-04-02}
-  - {id: GAYATRI, name: Gayatri Projects, group: stress, status: candidate}
-  - {id: SIMPLEX, name: Simplex Infrastructures, group: stress, status: candidate}
-  - {id: SADBHAV, name: Sadbhav Engineering, group: stress, status: candidate}
-  - {id: HCC, name: Hindustan Construction Company, group: stress, status: candidate}
-  - {id: JPASSOCIAT, name: Jaiprakash Associates, group: stress, status: candidate}
-  - {id: PUNJLLOYD, name: Punj Lloyd, group: stress, status: candidate}
-  - {id: KNRCON, name: KNR Constructions, group: control, status: candidate}
-  - {id: HGINFRA, name: H.G. Infra Engineering, group: control, status: candidate}
-  - {id: NCC, name: NCC Ltd, group: control, status: candidate}
+  # Event dates verified against rating-agency releases on 3 Dec 2026 (Tracker step 2.9).
+  # Full detail: data/raw/validation_events.csv. Peer-group firms use standalone data (Screener default view).
+  - {id: DBL_FY22, name: Dilip Buildcon FY22 episode, group: internal, status: verified,
+     event: "CARE LT rating revised to A- from A; CRISIL outlook Negative", event_date: 2022-04-02}
+  - {id: GAYAPROJ, name: Gayatri Projects, group: stress, status: verified, event: "CARE D from BB+", event_date: 2019-11-15}
+  - {id: SIMPLEXINF, name: Simplex Infrastructures, group: stress, status: verified, event: "CARE D from BB+", event_date: 2019-12-11}
+  - {id: SADBHAV, name: Sadbhav Engineering, group: stress, status: verified, event: "IND D from BB+", event_date: 2022-09-13}
+  - {id: HCC, name: Hindustan Construction Company, group: stress, status: verified-partial, event: "CARE D on bank facilities", event_date: 2020-03-27}
+  - {id: JPASSOCIAT, name: Jaiprakash Associates, group: stress, status: verified, event: "CARE D", event_date: 2015-07-23}
+  - {id: PUNJLLOYD, name: Punj Lloyd, group: stress, status: event-only, event: "CARE D; CIRP admitted 2019-03-08", event_date: 2014-08-13}
+  - {id: KNRCON, name: KNR Constructions, group: control, status: verified}
+  - {id: HGINFRA, name: H.G. Infra Engineering, group: control, status: verified, note: "CARE outlook Negative 2026-09-03"}
+  - {id: NCC, name: NCC Ltd, group: control, status: verified}

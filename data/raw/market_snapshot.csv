@@ -1,0 +1,6 @@
+id,price_date,close,market_cap_cr,high_52w,low_52w,book_value_ps,pe,drawdown_from_52w_high,source
+DBL,2026-12-02,393,6384,497,353,433,11.5,-0.209,Screener.in consolidated page (accessed 03-Dec-2026)
+PNCINFRA,2026-12-02,118,3022,262,116,283,4.83,-0.550,Screener.in consolidated page (accessed 03-Dec-2026)
+ASHOKA,2026-12-02,111,3108,178,95.3,235,4.93,-0.376,Screener.in consolidated page (accessed 03-Dec-2026)
+KEC,2026-12-03,291,7756,765,290,229,16.5,-0.620,Screener.in consolidated page (intraday 03-Dec-2026 11:08)
+KPIL,2026-12-02,1322,22573,1500,1007,497,19.4,-0.119,Screener.in consolidated page (accessed 03-Dec-2026)

@@ -1,0 +1,20 @@
+id,period,basis,metric,value,unit,source,verified
+DBL,H1FY27,consolidated,revenue_from_operations,4628.14,Rs crore,Q2 FY27 results (ICICI Direct snapshot; company release 12-Nov-2026),yes
+DBL,H1FY26,consolidated,revenue_from_operations,4546.23,Rs crore,Q2 FY27 results (ICICI Direct snapshot),yes
+DBL,H1FY27,consolidated,ebitda,868,Rs crore,Q2 FY27 earnings call (Investing.com transcript),yes
+DBL,H1FY27,consolidated,pbt,335.31,Rs crore,ICICI Direct results snapshot,yes
+DBL,H1FY26,consolidated,pbt,595.24,Rs crore,ICICI Direct results snapshot,yes
+DBL,H1FY26,consolidated,exceptional_gain,291.64,Rs crore,ICICI Direct results snapshot,yes
+DBL,Q2FY27,consolidated,exceptional_gain,1.75,Rs crore,Multibagg results summary,yes
+DBL,Q2FY26,consolidated,exceptional_gain,122.30,Rs crore,Multibagg results summary,yes
+DBL,H1FY27,consolidated,finance_cost,495.56,Rs crore,Multibagg / Kalkine results summary,yes
+DBL,H1FY26,consolidated,finance_cost,817.72,Rs crore,Multibagg results summary,yes
+DBL,H1FY27,consolidated,pat,229,Rs crore,Univest analyst review,yes
+DBL,H1FY26,consolidated,pat,486,Rs crore,Univest analyst review,yes
+DBL,2026-09-30,consolidated,net_debt,8950,Rs crore,Q2 FY27 investor call; Multibagg,yes
+DBL,2026-09-30,standalone,net_debt,2146,Rs crore,Q2 FY27 release; Kalkine; Investywise,yes
+DBL,2026-09-30,standalone,net_debt_to_equity,0.31,x,Q2 FY27 release,yes
+DBL,H1FY27,standalone,cfo,140,Rs crore,Prabhudas Lilladher via DSIJ (Rs 1.4 bn inflow),partial
+DBL,H1FY26,standalone,cfo,-940,Rs crore,Prabhudas Lilladher via DSIJ (Rs 9.4 bn outflow),partial
+DBL,2026-09-30,consolidated,order_book,33081,Rs crore,Q2 FY27 release,yes
+DBL,2026-09-30,standalone,working_capital_days,130,days,Univest analyst review,yes
