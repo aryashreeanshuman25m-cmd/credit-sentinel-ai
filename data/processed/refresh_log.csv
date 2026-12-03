@@ -4,3 +4,7 @@ textflags,pending,2026-12-03T08:23:36.329497+00:00,,weekly,2026-12-03T08:23:36.3
 score,pending,2026-12-03T08:23:36.329568+00:00,,weekly,2026-12-03T08:23:36.329835+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
 narrative,pending,2026-12-03T08:23:36.329589+00:00,,weekly,2026-12-03T08:23:36.329835+00:00,5.7,no API key: cached narrative will be used
 alerts,pending,2026-12-03T08:23:36.329831+00:00,,weekly,2026-12-03T08:23:36.329835+00:00,6.7,needs two CDPS snapshots
+market,ok,4438.0,2026-12-03,2026-12-03T11:41:35.446155+00:00,daily,2026-12-03T11:41:35.446453+00:00,,
+score,pending,,,2026-12-03T11:41:35.446248+00:00,daily,2026-12-03T11:41:35.446453+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
+narrative,pending,,,2026-12-03T11:41:35.446265+00:00,daily,2026-12-03T11:41:35.446453+00:00,5.7,no API key: cached narrative will be used
+alerts,pending,,,2026-12-03T11:41:35.446447+00:00,daily,2026-12-03T11:41:35.446453+00:00,6.7,needs two CDPS snapshots
