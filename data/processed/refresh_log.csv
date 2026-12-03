@@ -8,3 +8,8 @@ market,ok,4438.0,2026-12-03,2026-12-03T11:41:35.446155+00:00,daily,2026-12-03T11
 score,pending,,,2026-12-03T11:41:35.446248+00:00,daily,2026-12-03T11:41:35.446453+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
 narrative,pending,,,2026-12-03T11:41:35.446265+00:00,daily,2026-12-03T11:41:35.446453+00:00,5.7,no API key: cached narrative will be used
 alerts,pending,,,2026-12-03T11:41:35.446447+00:00,daily,2026-12-03T11:41:35.446453+00:00,6.7,needs two CDPS snapshots
+events,ok,2026-12-03T11:43:23.601829+00:00,"{'events': {'rows': 34, 'verified': 34}, 'ratings': {'rows': 31, 'verified': 27}, 'pledge': {'rows': 32, 'verified': 15}, 'audit': {'rows': 7, 'verified': 6}, 'market': {'rows': 5, 'verified': 0}}",weekly,2026-12-03T11:43:23.602094+00:00,,
+textflags,pending,2026-12-03T11:43:23.601867+00:00,,weekly,2026-12-03T11:43:23.602094+00:00,5.2,
+score,pending,2026-12-03T11:43:23.601907+00:00,,weekly,2026-12-03T11:43:23.602094+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
+narrative,pending,2026-12-03T11:43:23.601919+00:00,,weekly,2026-12-03T11:43:23.602094+00:00,5.7,no API key: cached narrative will be used
+alerts,pending,2026-12-03T11:43:23.602089+00:00,,weekly,2026-12-03T11:43:23.602094+00:00,6.7,needs two CDPS snapshots
