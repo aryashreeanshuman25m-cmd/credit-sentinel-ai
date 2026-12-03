@@ -5,6 +5,7 @@ ASHOKA,2026-01-09,rating,"CARE AA- (Rating Watch with Positive Implications) / C
 ASHOKA,2026-02-25,rating,Acuite reaffirmed AA/Stable and A1+; removed from watch,Company disclosure 25-Feb-2026,yes,no
 ASHOKA,2026-05-22,results,"FY26 consolidated exceptional gains Rs 2,143.67 Cr (mainly transfer of control of HAM/BOT SPVs) within PAT of Rs 2,575.80 Cr",Company FY26 results as reported by ICICI Direct / ScanX,yes,no
 ASHOKA,2026-10-30,rating,ICRA reaffirmed and withdrew A1+ short-term rating at company request,ICRA Credit Perspective; Reg 30 filing 31-Oct-2026,yes,no
+ASHOKA,2026-11-05,results,Q2 FY27 exceptional loss Rs 318.6 Cr; quarterly PBT -Rs 127.5 Cr; H1 PAT Rs 8.2 Cr,NSE iXBRL integrated filing 210924 (05-Nov-2026),yes,no
 DBL,2022-04-02,rating,CARE revised long-term bank facilities to CARE A-; Stable from CARE A; Stable (FY22 loss year),"Business Standard / Capital Market report of CARE rating revision, Apr-2022",yes,no
 DBL,2024-04-19,rating,CRISIL revised outlook to Positive from Negative; rating reaffirmed at CRISIL A,"CRISIL rating rationale, 19-Apr-2024",yes,no
 DBL,2025-06-30,shareholding,Promoter holding fell to 63.14% from 70.15% in Jun-2025 quarter (stake sale linked to Alpha Alternatives transaction),Screener / Trendlyne shareholding pattern,yes,no
@@ -16,6 +17,7 @@ DBL,2026-05-14,audit,FY26 statutory audit (M. K. Dandeker & Co LLP): unmodified;
 DBL,2026-10-15,rating,CRISIL reaffirmed A/Stable and A1,CRISIL rationale (Trendlyne list),yes,no
 DBL,2026-10-23,pledge,"Helium Services LLP pledged further 2,41,400 shares; total encumbered 5.57% of capital","SAST disclosure reported 27-Oct-2026 (Whalesbook, ScanX)",yes,no
 DBL,2026-11-12,results,"Q2 FY27: revenue Rs 2,250 Cr (+17% YoY); PAT Rs 101 Cr (-53% YoY) as exceptional gains faded; consolidated net debt Rs 8,950 Cr; standalone net debt Rs 2,146 Cr","Company results 12-Nov-2026 (Kalkine, Multibagg, Investing.com transcript)",yes,no
+DBL,2026-11-12,results,"H1 FY27 consolidated operating cash flow -Rs 2,088.5 Cr; trade receivables Rs 3,444 Cr (Mar-26) to Rs 6,156 Cr (Sep-26); borrowings Rs 8,041 Cr to Rs 9,702 Cr",NSE iXBRL integrated filing 212853 (12-Nov-2026),yes,no
 DBL,2026-11-26,rating,CRISIL reaffirmed A/Stable and A1; rated bank debt enhanced,CRISIL rationale (Trendlyne list),yes,no
 KEC,2024-05-06,rating,ICRA downgraded LT rating to A+ (Stable) from AA- (Negative),KEC exchange letter 06-May-2024,yes,no
 KEC,2024-09-19,rating,CARE downgraded LT rating to A+; Stable from AA-; Negative (slow recovery of gross current assets),CARE press release 19-Sep-2024,yes,no
@@ -33,3 +35,4 @@ PNCINFRA,2026-08-18,rating,Subsidiary Awadh Expressway: CARE A+ placed on Rating
 PNCINFRA,2026-09-11,regulatory,NHAI extended Awadh Expressway's three-year debarment to PNC Infratech as promoter (disclosed 14-Sep-2026),NSE filing 14-Sep-2026; Business Today 15/16-Sep-2026,yes,KO4
 PNCINFRA,2026-09-23,rating,CARE placed LT bank facilities (CARE AA+) and ST facilities (CARE A1+) on Rating Watch with Negative Implications,"CARE Ratings press release, 23-Sep-2026",yes,no
 PNCINFRA,2026-09-25,rating,"CARE removed watch on ST facilities (reaffirmed CARE A1+); LT continued on Rating Watch Negative; liquidity Rs 1,046 Cr at 30-Jun-2026","CARE Ratings press release, 25-Sep-2026",yes,no
+PNCINFRA,2026-10-28,results,Q2 FY27 standalone EBITDA includes Rs 217 Cr arbitration award (Agra Bypass); consolidated PAT -47% YoY to Rs 114.7 Cr,Company release via Investywise; Multibagg results summary,partial,no

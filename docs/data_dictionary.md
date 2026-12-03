@@ -75,10 +75,48 @@ Sep-2026 quarter or half-year balance sheet). `period_type` is `annual`, `quarte
 
 | Gap | Effect | Handling |
 |---|---|---|
-| Screener folds exceptional items into Other Income | EQ4 would mix recurring and one-off income | Exceptional amounts for DBL and ASHOKA taken from results notes (events and half-year files); Phase 3 workbook splits them |
+| Screener folds exceptional items into Other Income | EQ4 would mix recurring and one-off income | **Resolved in Phase 3 (rule A2):** FY26 split from NSE filings for all five; FY22–FY25 use disposal gains from the cash-flow reconciliation as a flagged proxy; refined from annual reports in step 4.8 |
 | Half-year CFO for peers not yet extracted | CF indicators use annual CFO for peers | Results workflow (Phase 5) extracts H1 CFO from NSE/BSE PDFs; DBL H1 FY27 standalone CFO recorded (partial) |
-| KEC promoter pledge not found | MK3 missing for KEC | Left blank; pillar-coverage rule (60%) keeps the MK pillar scorable |
+| KEC promoter pledge not found | MK3 missing for KEC | **Closed in Phase 3:** 0% pledged Mar-24 to Sep-26 (Equitymaster quarterly series; MarketsMojo and PL Capital for Sep-26) |
 | KPIL pledge history before Sep-2025 from one aggregator | Trend may be mis-dated by a quarter | Flagged `partial`; latest three quarters verified on two sources |
-| Contingent liabilities, RPT exposure and contract assets need annual-report notes | FR5 and FR6 not yet populated | DBL FY26 annual report fetch failed (BSE PDF blocked); collected in Phase 3 from the company website copy |
+| Contingent liabilities and RPT exposure need annual-report notes | FR5 and FR6 not yet populated | Moved to step 4.8. Contract assets are now covered through standardised receivables (rule A1) |
 | Validation firms on standalone basis | Not directly comparable with consolidated universe | Back-test compares each firm with its own history and the standalone peer group only |
 | Price history | MK1 and MK2 need 12 months of daily prices | Daily job populates `prices.csv`; snapshot drawdowns used as a seed |
+
+## 5. Phase 3 panels (data/processed)
+
+All values Rs crore; FYxx = year ending 31 March 20xx; consolidated for the universe, standalone for the validation set. Built by `pipeline/clean.py` (results workflow), offline from local files.
+
+| File | Grain | Content |
+|---|---|---|
+| panel_annual.csv | company × fiscal year (FY15–FY26) | Screener statements, S&P detail (FY22–FY26), filed exceptional items, derived ratios, winsorised copies (`*_w`) |
+| panel_halfyear.csv | company × Mar-26 / Sep-26 | NSE filing balance sheet, H1 flows, filed net debt; PNC Sep-26 Screener summary only |
+| panel_quarterly.csv | company × quarter (Sep-23 to Sep-26) | Quarterly P&L, rolling TTM, latest balance sheet on or before the quarter end (`bs_date`, `bs_age_months`) |
+| panel_validation.csv | firm × fiscal year | Back-test firms on the same variable names (summary level) |
+| checks_log.csv | one row per check | check, id, period, metric, expected, actual, diff, tolerance, status (pass / explained / info / fail), note |
+| cleaning_log.csv | one row per adjustment | rule, id, period, variable, action, before, after, reason |
+
+### Key derived variables
+
+| Variable | Definition | Used by |
+|---|---|---|
+| rec_incl_ca | Current trade receivables + current contract assets (S&P standardised) | CF3, FR1 |
+| rec_noncurrent | Non-current receivables (retention, HAM annuity under the financial-asset model) | Forensic monitoring |
+| dso_incl_ca, dio, dpo | Balance ÷ revenue × 365 (revenue basis for all three, so EPC firms compare like for like) | CF3 |
+| ccc_incl_ca | dso_incl_ca + dio − dpo | CF3 |
+| nwc_days | (rec_incl_ca + inventory − trade payables − contract liabilities) ÷ revenue × 365 | CF4 (Δ) |
+| rec_stretch_pp | Receivable growth − revenue growth, percentage points | FR1 |
+| exceptional_items | Filed (FY26) or disposal-gain proxy (FY22–FY25); `exceptional_source` says which | EQ4 |
+| other_income_ordinary | other_income_reported − exceptional_items | EQ4 |
+| non_op_share_pbt | other_income_reported ÷ PBT (missing when PBT ≤ 0) | EQ4 |
+| interest, ebitda | Filed-results basis (`interest_basis`); vendor values kept as `interest_vendor`, `ebitda_vendor` | LS1, CF1 |
+| icr_ebit | (EBITDA − depreciation) ÷ finance cost | LS2 |
+| net_debt | Borrowings + lease liabilities − cash − short-term investments | LS1 |
+| capex_net, fcf, fcf_margin | Gross capex − disposals; CFO − capex_net; fcf ÷ revenue | CF2 |
+| sloan_accruals | (PAT − CFO) ÷ average total assets (`sloan_accruals_total` also deducts CFI) | EQ2 |
+| cash_dscr | (CFO + interest paid) ÷ (interest paid + prior-year current maturities of long-term debt) | LS3 |
+| cfo_ebitda_3y, cfo_pat_3y | Three-year sums | CF1, EQ1 |
+
+### Cleaning rules (cleaning_log.csv)
+
+A1 receivables include contract assets · A1b non-current receivables separated · A2 exceptional-item proxy before FY26 · A3 net-debt definition · A4 EQ4 missing when PBT ≤ 0 · A5 FCF on net capex where disposals exceed half of capex · A6 winsorisation of peer-percentile copies at pooled p5–p95 (raw kept) · A7 finance cost and EBITDA on the filed-results basis · A7b FY22–FY24 estimate for the same reclassification · M1 half-yearly balance sheet carried forward · M2 detail coverage FY22–FY26 · M3 PNC Sep-26 summary only · M4 validation set summary only.

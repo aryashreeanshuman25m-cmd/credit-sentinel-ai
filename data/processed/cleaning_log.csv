@@ -1,0 +1,87 @@
+rule,id,period,variable,action,before,after,reason
+A1b,ALL,FY22-FY26,rec_noncurrent,separated,included in receivables,"tracked separately (dso_total, rec_noncurrent_growth)","Non-current receivables are mainly HAM annuity and retention balances (long-dated, sovereign counterparty); kept out of the operating cycle but monitored for forensic stretch"
+A1,ALL,FY22-FY26,rec_incl_ca,definition,trade receivables,current trade receivables + current contract assets,"EPC revenue sits in contract assets (unbilled, retention) before billing; S&P standardised receivables include them, filings show them in other financial or other current assets"
+A3,ALL,FY22-FY26,net_debt,definition,borrowings,borrowings + lease liabilities - cash - short-term investments,Ind AS 116 leases treated as debt; liquid investments netted
+A4,ALL,all,non_op_share_pbt,set missing when PBT <= 0,,,Ratio is not meaningful for a loss; EQ4 then scores on coverage rules
+A7,KEC,FY25,interest; ebitda,filed basis,839; 1683,663; 1503,Vendor annual line moves Rs 176 Cr of charges from opex to finance cost; sum of filed quarters used (PBT unchanged)
+A7,KEC,FY26,interest; ebitda,filed basis,872; 1869,663; 1658,Vendor annual line moves Rs 209 Cr of charges from opex to finance cost; sum of filed quarters used (PBT unchanged)
+A7,KPIL,FY25,interest; ebitda,filed basis,774; 2031,576; 1834,Vendor annual line moves Rs 198 Cr of charges from opex to finance cost; sum of filed quarters used (PBT unchanged)
+A7,KPIL,FY26,interest; ebitda,filed basis,693; 2432,501; 2239,Vendor annual line moves Rs 192 Cr of charges from opex to finance cost; sum of filed quarters used (PBT unchanged)
+A7b,KEC,FY22,interest; ebitda,estimate,413; 1001,272; 860,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A7b,KEC,FY23,interest; ebitda,estimate,656; 920,534; 798,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A7b,KEC,FY24,interest; ebitda,estimate,797; 1359,658; 1220,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A7b,KPIL,FY22,interest; ebitda,estimate,522; 1295,405; 1178,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A7b,KPIL,FY23,interest; ebitda,estimate,621; 1490,492; 1361,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A7b,KPIL,FY24,interest; ebitda,estimate,704; 1814,504; 1614,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
+A2,ASHOKA,FY22,exceptional_items,proxy,,14.79,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,ASHOKA,FY23,exceptional_items,proxy,,4.03,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,ASHOKA,FY24,exceptional_items,proxy,,30.0,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,ASHOKA,FY25,exceptional_items,proxy,,17.92,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,DBL,FY22,exceptional_items,proxy,,-60.27,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,DBL,FY23,exceptional_items,proxy,,390.8,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,DBL,FY24,exceptional_items,proxy,,323.1,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,DBL,FY25,exceptional_items,proxy,,280.4,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KEC,FY22,exceptional_items,proxy,,0.98,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KEC,FY23,exceptional_items,proxy,,4.46,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KEC,FY24,exceptional_items,proxy,,3.26,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KEC,FY25,exceptional_items,proxy,,5.24,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KPIL,FY22,exceptional_items,proxy,,260.71,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KPIL,FY23,exceptional_items,proxy,,-12.67,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KPIL,FY24,exceptional_items,proxy,,-7.96,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,KPIL,FY25,exceptional_items,proxy,,1.0,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,PNCINFRA,FY22,exceptional_items,proxy,,32.03,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,PNCINFRA,FY23,exceptional_items,proxy,,26.91,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,PNCINFRA,FY24,exceptional_items,proxy,,30.7,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2,PNCINFRA,FY25,exceptional_items,proxy,,77.08,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A5,DBL,FY22,capex_net,net of disposals,3983.6,-359.2,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A5,DBL,FY23,capex_net,net of disposals,3916.2,-610.0,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A5,DBL,FY24,capex_net,net of disposals,5553.5,786.1,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A5,DBL,FY25,capex_net,net of disposals,4265.3,1107.6,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A5,DBL,FY26,capex_net,net of disposals,3237.8,-37.8,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A5,PNCINFRA,FY26,capex_net,net of disposals,326.0,-169.6,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
+A6,KEC,FY22,dso_incl_ca,winsorised (peer-percentile copy),297.434,284.857,"Outside pooled p5-p95 [54.666, 284.857]; raw value kept for absolute scoring"
+A6,KEC,FY26,dso_incl_ca,winsorised (peer-percentile copy),288.848,284.857,"Outside pooled p5-p95 [54.666, 284.857]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY22,dso_incl_ca,winsorised (peer-percentile copy),33.715,54.666,"Outside pooled p5-p95 [54.666, 284.857]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,dso_incl_ca,winsorised (peer-percentile copy),50.41,54.666,"Outside pooled p5-p95 [54.666, 284.857]; raw value kept for absolute scoring"
+A6,ASHOKA,FY26,ccc_incl_ca,winsorised (peer-percentile copy),194.275,165.326,"Outside pooled p5-p95 [55.876, 165.326]; raw value kept for absolute scoring"
+A6,DBL,FY26,ccc_incl_ca,winsorised (peer-percentile copy),167.5,165.326,"Outside pooled p5-p95 [55.876, 165.326]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY22,ccc_incl_ca,winsorised (peer-percentile copy),32.019,55.876,"Outside pooled p5-p95 [55.876, 165.326]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,ccc_incl_ca,winsorised (peer-percentile copy),53.906,55.876,"Outside pooled p5-p95 [55.876, 165.326]; raw value kept for absolute scoring"
+A6,ASHOKA,FY23,nwc_days,winsorised (peer-percentile copy),31.737,33.087,"Outside pooled p5-p95 [33.087, 129.026]; raw value kept for absolute scoring"
+A6,ASHOKA,FY26,nwc_days,winsorised (peer-percentile copy),130.458,129.026,"Outside pooled p5-p95 [33.087, 129.026]; raw value kept for absolute scoring"
+A6,DBL,FY26,nwc_days,winsorised (peer-percentile copy),167.5,129.026,"Outside pooled p5-p95 [33.087, 129.026]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY22,nwc_days,winsorised (peer-percentile copy),-0.157,33.087,"Outside pooled p5-p95 [33.087, 129.026]; raw value kept for absolute scoring"
+A6,ASHOKA,FY25,nd_ebitda,winsorised (peer-percentile copy),0.469,0.514,"Outside pooled p5-p95 [0.514, 6.140]; raw value kept for absolute scoring"
+A6,ASHOKA,FY26,nd_ebitda,winsorised (peer-percentile copy),0.467,0.514,"Outside pooled p5-p95 [0.514, 6.140]; raw value kept for absolute scoring"
+A6,DBL,FY22,nd_ebitda,winsorised (peer-percentile copy),10.917,6.14,"Outside pooled p5-p95 [0.514, 6.140]; raw value kept for absolute scoring"
+A6,DBL,FY23,nd_ebitda,winsorised (peer-percentile copy),6.53,6.14,"Outside pooled p5-p95 [0.514, 6.140]; raw value kept for absolute scoring"
+A6,DBL,FY22,icr_ebit,winsorised (peer-percentile copy),0.356,0.702,"Outside pooled p5-p95 [0.702, 2.847]; raw value kept for absolute scoring"
+A6,DBL,FY23,icr_ebit,winsorised (peer-percentile copy),0.62,0.702,"Outside pooled p5-p95 [0.702, 2.847]; raw value kept for absolute scoring"
+A6,KPIL,FY26,icr_ebit,winsorised (peer-percentile copy),3.451,2.847,"Outside pooled p5-p95 [0.702, 2.847]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,icr_ebit,winsorised (peer-percentile copy),2.866,2.847,"Outside pooled p5-p95 [0.702, 2.847]; raw value kept for absolute scoring"
+A6,DBL,FY23,cfo_ebitda,winsorised (peer-percentile copy),2.973,2.797,"Outside pooled p5-p95 [-0.329, 2.797]; raw value kept for absolute scoring"
+A6,KEC,FY22,cfo_ebitda,winsorised (peer-percentile copy),-0.33,-0.329,"Outside pooled p5-p95 [-0.329, 2.797]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,cfo_ebitda,winsorised (peer-percentile copy),-0.909,-0.329,"Outside pooled p5-p95 [-0.329, 2.797]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY26,cfo_ebitda,winsorised (peer-percentile copy),4.04,2.797,"Outside pooled p5-p95 [-0.329, 2.797]; raw value kept for absolute scoring"
+A6,DBL,FY23,fcf_margin,winsorised (peer-percentile copy),0.325,0.301,"Outside pooled p5-p95 [-0.085, 0.301]; raw value kept for absolute scoring"
+A6,DBL,FY25,fcf_margin,winsorised (peer-percentile copy),-0.086,-0.085,"Outside pooled p5-p95 [-0.085, 0.301]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,fcf_margin,winsorised (peer-percentile copy),-0.19,-0.085,"Outside pooled p5-p95 [-0.085, 0.301]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY26,fcf_margin,winsorised (peer-percentile copy),0.887,0.301,"Outside pooled p5-p95 [-0.085, 0.301]; raw value kept for absolute scoring"
+A6,DBL,FY23,non_op_share_pbt,winsorised (peer-percentile copy),4.34,0.953,"Outside pooled p5-p95 [-0.002, 0.953]; raw value kept for absolute scoring"
+A6,DBL,FY26,non_op_share_pbt,winsorised (peer-percentile copy),0.956,0.953,"Outside pooled p5-p95 [-0.002, 0.953]; raw value kept for absolute scoring"
+A6,KEC,FY22,non_op_share_pbt,winsorised (peer-percentile copy),-0.078,-0.002,"Outside pooled p5-p95 [-0.002, 0.953]; raw value kept for absolute scoring"
+A6,KEC,FY26,non_op_share_pbt,winsorised (peer-percentile copy),-0.014,-0.002,"Outside pooled p5-p95 [-0.002, 0.953]; raw value kept for absolute scoring"
+A6,ASHOKA,FY26,sloan_accruals,winsorised (peer-percentile copy),0.115,0.113,"Outside pooled p5-p95 [-0.168, 0.113]; raw value kept for absolute scoring"
+A6,DBL,FY23,sloan_accruals,winsorised (peer-percentile copy),-0.179,-0.168,"Outside pooled p5-p95 [-0.168, 0.113]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,sloan_accruals,winsorised (peer-percentile copy),0.181,0.113,"Outside pooled p5-p95 [-0.168, 0.113]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY26,sloan_accruals,winsorised (peer-percentile copy),-0.236,-0.168,"Outside pooled p5-p95 [-0.168, 0.113]; raw value kept for absolute scoring"
+A6,KEC,FY23,rec_stretch_pp,winsorised (peer-percentile copy),-20.857,-16.484,"Outside pooled p5-p95 [-16.484, 51.845]; raw value kept for absolute scoring"
+A6,PNCINFRA,FY23,rec_stretch_pp,winsorised (peer-percentile copy),54.657,51.845,"Outside pooled p5-p95 [-16.484, 51.845]; raw value kept for absolute scoring"
+M2,ASHOKA,FY22-FY26,detail variables,coverage,FY15-FY26 summary,5 years with detail,"Detail (receivables incl. contract assets, cash, leases) available FY22-FY26 only; models needing t-1 start FY23"
+M2,DBL,FY22-FY26,detail variables,coverage,FY15-FY26 summary,5 years with detail,"Detail (receivables incl. contract assets, cash, leases) available FY22-FY26 only; models needing t-1 start FY23"
+M2,KEC,FY22-FY26,detail variables,coverage,FY15-FY26 summary,5 years with detail,"Detail (receivables incl. contract assets, cash, leases) available FY22-FY26 only; models needing t-1 start FY23"
+M2,KPIL,FY22-FY26,detail variables,coverage,FY15-FY26 summary,5 years with detail,"Detail (receivables incl. contract assets, cash, leases) available FY22-FY26 only; models needing t-1 start FY23"
+M2,PNCINFRA,FY22-FY26,detail variables,coverage,FY15-FY26 summary,5 years with detail,"Detail (receivables incl. contract assets, cash, leases) available FY22-FY26 only; models needing t-1 start FY23"
+M3,PNCINFRA,H1FY27,balance sheet detail,summary only,,,"Sep-26 XBRL statement not located; detail (receivables, cash) left blank"
+M1,ALL,Sep-23..Sep-26,quarterly balance sheet,carry forward,,45 of 65 quarter rows,SEBI LODR Reg. 33: balance sheet is half-yearly; latest statement on or before the quarter end is used
+M4,VALIDATION,all,detail variables,not available,,,Back-test firms carry summary statements only; detail-based indicators are scored pro-rata (coverage flag) in Phase 5
