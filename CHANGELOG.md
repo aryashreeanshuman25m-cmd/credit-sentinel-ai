@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 3 Dec 2026 (go-live fixes)
+- `pipeline/llm.py`: Gemini default model moved from the retired `gemini-2.0-flash` to `gemini-3.8-flash` (override with `LLM_MODEL`).
+- `SETUP.md`: GitHub Desktop route, note that the zip carries the full git history.
+
 ## 0.2.0 — 3 Dec 2026 (Phase 2: data collection)
 - `pipeline/ingest_screener.py` implemented: parses Screener page dumps and Excel exports into `data/processed/fundamentals_long.csv`, wide views and a balance-sheet check (65/65 pass).
 - Raw data for 5 companies (12 years, 13 quarters, 12 shareholding quarters) in `data/raw/screener/`.

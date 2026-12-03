@@ -5,7 +5,7 @@ This repository is ready to push. Four account actions put it live; everything e
 ## 1. Create the GitHub repository (Tracker step 0.8)
 
 1. Sign in at github.com → **New repository** → name `credit-sentinel-ai` → **Public** (simplest for evaluator access and free Actions minutes) → do **not** add a README, .gitignore or licence (they already exist) → **Create repository**.
-2. On your laptop, unzip `credit-sentinel-ai.zip`, open a terminal in the folder and run:
+2. On your laptop, unzip `credit-sentinel-ai.zip` (it includes the hidden `.git` folder with the full history). Easiest route: install **GitHub Desktop**, choose **File → Add local repository**, select the unzipped `credit-sentinel-ai` folder, then **Publish repository** (untick *Keep this code private*). Command-line route: open a terminal in the folder and run:
 
    ```bash
    git remote add origin https://github.com/<your-username>/credit-sentinel-ai.git
@@ -25,7 +25,7 @@ Repository → **Settings → Actions → General → Workflow permissions** →
 1. Get one key: Claude API (console.anthropic.com → API keys) **or** Gemini API (aistudio.google.com → Get API key; has a free tier).
 2. Repository → **Settings → Secrets and variables → Actions → New repository secret**:
    - Name `ANTHROPIC_API_KEY` (or `GEMINI_API_KEY`), value = your key.
-3. Optional: under **Variables**, add `LLM_MODEL` to override the default model.
+3. Optional: under **Variables**, add `LLM_MODEL` to override the default model (defaults: `claude-sonnet-5-5`, `gemini-3.8-flash`; if Gemini reports the model is unavailable, set `gemini-3.5-flash-lite`).
 
 Never paste the key into any file in the repository. Without a key the pipeline still runs; narratives fall back to the last verified version.
 

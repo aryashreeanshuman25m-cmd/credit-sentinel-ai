@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import os
 
-DEFAULT_MODELS = {"anthropic": "claude-sonnet-5-5", "gemini": "gemini-2.0-flash"}
+DEFAULT_MODELS = {"anthropic": "claude-sonnet-5-5", "gemini": "gemini-3.8-flash"}
 
 
 def provider() -> str | None:
