@@ -52,6 +52,10 @@ VALIDATION_MAP = {"Sales": "revenue", "Operating Profit": "ebitda", "Other Incom
                   "Cash from Operating Activity": "cfo", "Cash from Investing Activity": "cfi",
                   "Cash from Financing Activity": "cff", "Debtor Days": "debtor_days_trade",
                   "Working Capital Days": "wc_days_screener", "ROCE %": "roce_pct"}
+IS_MAP = {"cogs": "cogs_sa", "sga": "sga_sa", "other_opex": "other_opex_sa", "opinc": "opinc_sa", "da": "da_sa",
+          "unusual_other": "unusual_other_sa", "gw_impair": "gw_impair_sa", "writedown": "writedown_sa",
+          "gain_inv": "gain_inv_sa", "gain_assets": "gain_assets_sa", "ni_cont": "ni_cont_sa", "minority": "minority_sa",
+          "ni": "ni_sa", "pbt": "pbt_sa", "rev": "revenue_sa", "tax": "tax_sa", "int_exp": "int_exp_sa"}
 WINSOR_VARS = ["dso_incl_ca", "ccc_incl_ca", "nwc_days", "nd_ebitda", "icr_ebit", "cfo_ebitda", "fcf_margin",
                "non_op_share_pbt", "sloan_accruals", "rec_stretch_pp"]
 TOL_CR = 4.0          # Rs crore, rounding tolerance for Screener integer figures
@@ -90,7 +94,7 @@ def load_official() -> pd.DataFrame:
 
 # --------------------------------------------------------------------------------------------- 3.1 panels
 def build_annual(scr: pd.DataFrame, sa_bs: pd.DataFrame, sa_cf: pd.DataFrame, off: pd.DataFrame,
-                 clog: list) -> pd.DataFrame:
+                 clog: list, sa_is: pd.DataFrame | None = None) -> pd.DataFrame:
     a = scr[scr["period_type"] == "annual"].copy()
     a["var"] = [SCREENER_MAP.get((s, m)) for s, m in zip(a["statement"], a["metric"], strict=True)]
     a = a.dropna(subset=["var"])
@@ -138,6 +142,10 @@ def build_annual(scr: pd.DataFrame, sa_bs: pd.DataFrame, sa_cf: pd.DataFrame, of
     sc["dividends_paid"] = -cf.get("dividends", 0).fillna(0)
 
     panel = panel.merge(sa, on=["id", "period"], how="left").merge(sc, on=["id", "period"], how="left")
+    if sa_is is not None:
+        isx = sa_is.rename(columns={k: v for k, v in IS_MAP.items()})
+        keep = ["id", "period"] + [v for v in IS_MAP.values() if v in isx]
+        panel = panel.merge(isx[keep], on=["id", "period"], how="left")
     panel["fy"] = panel["period"].map(fy_label)
     panel["has_detail"] = panel["rec_incl_ca"].notna()
 
@@ -183,13 +191,33 @@ def build_annual(scr: pd.DataFrame, sa_bs: pd.DataFrame, sa_cf: pd.DataFrame, of
 
     panel["exceptional_items"] = panel["exceptional_filed"]
     panel["exceptional_source"] = np.where(panel["exceptional_filed"].notna(), "filing", "")
+    # A2r (Phase 4): where the vendor's "other unusual items" equals the filed FY26 exceptional line (bridge test,
+    # within Rs 1 Cr), the same vendor line is used for FY22-FY25; otherwise the disposal-gain proxy is kept.
+    if "unusual_other_sa" in panel:
+        for cid, g_ in panel.groupby("id"):
+            f26 = g_[g_["exceptional_filed"].notna()]
+            if f26.empty:
+                continue
+            vend = f26["unusual_other_sa"].fillna(0).iloc[-1]
+            filed = f26["exceptional_filed"].iloc[-1]
+            if abs(vend - filed) <= TOL_CR:
+                idx = g_.index[g_["exceptional_items"].isna() & g_["has_detail"]]
+                panel.loc[idx, "exceptional_items"] = panel.loc[idx, "unusual_other_sa"].fillna(0.0)
+                panel.loc[idx, "exceptional_source"] = "vendor: S&P other unusual items (FY26 bridge test passed)"
+                for i in idx:
+                    clog.append(dict(rule="A2r", id=cid, period=panel.at[i, "fy"], variable="exceptional_items",
+                                     action="vendor line", before=round(panel.at[i, "disposal_gains_cf"], 2),
+                                     after=round(panel.at[i, "exceptional_items"], 2),
+                                     reason=f"Vendor 'other unusual items' FY26 = {vend:.2f} vs filed {filed:.2f} Cr; "
+                                            "same line adopted for earlier years (replaces disposal-gain proxy)"))
     proxy = panel["exceptional_items"].isna() & panel["disposal_gains_cf"].notna()
     panel.loc[proxy, "exceptional_items"] = panel.loc[proxy, "disposal_gains_cf"]
     panel.loc[proxy, "exceptional_source"] = "proxy: disposal gains in cash-flow reconciliation"
     for _, r in panel[proxy].iterrows():
         clog.append(dict(rule="A2", id=r["id"], period=r["fy"], variable="exceptional_items", action="proxy",
                          before="", after=round(r["exceptional_items"], 2),
-                         reason="No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8"))
+                         reason="No filed split before FY26 and vendor line fails the FY26 bridge test; disposal gains "
+                                "from the cash-flow statement used"))
     panel["other_income_ordinary"] = panel["other_income_reported"] - panel["exceptional_items"]
     panel["pbt_pre_exceptional"] = panel["pbt"] - panel["exceptional_items"]
     panel["ebit"] = panel["ebitda"] - panel["depreciation"]
@@ -485,6 +513,22 @@ def run_checks(scr, annual, sa_bs, sa_cf, off, q) -> pd.DataFrame:
         v = hd[(hd["period"] == "H1FY27") & (hd["metric"] == metric)]["value"]
         if len(v):
             _chk(log, "DBL", "C11 secondary source vs filing", "H1FY27", metric, dh[item], v.iloc[0], 1.0)
+    # C12 vendor income statement (S&P) vs Screener: revenue and PBT ties; FY26 exceptional bridge test (rule A2r)
+    for _, r in annual[annual["has_detail"]].iterrows():
+        if pd.notna(r.get("revenue_sa")):
+            _chk(log, r["id"], "C12 S&P income statement tie", r["fy"], "revenue", r["revenue"], r["revenue_sa"],
+                 max(TOL_CR, 0.005 * abs(r["revenue"])))
+            _chk(log, r["id"], "C12 S&P income statement tie", r["fy"], "PBT", r["pbt"], r["pbt_sa"],
+                 max(TOL_CR, 0.005 * abs(r["pbt"])))
+        if pd.notna(r.get("exceptional_filed")) and "unusual_other_sa" in r:
+            vend = 0.0 if pd.isna(r["unusual_other_sa"]) else r["unusual_other_sa"]
+            log.append(dict(check="C12 S&P income statement tie", id=r["id"], period=r["fy"],
+                            metric="exceptional: vendor other unusual items vs filing (A2r bridge test)",
+                            expected=round(float(r["exceptional_filed"]), 2), actual=round(float(vend), 2),
+                            diff=round(float(vend - r["exceptional_filed"]), 2), tolerance=TOL_CR,
+                            status="pass" if abs(vend - r["exceptional_filed"]) <= TOL_CR else "info",
+                            note="" if abs(vend - r["exceptional_filed"]) <= TOL_CR else
+                            "Vendor groups items the filing does not treat as exceptional; proxy kept for FY22-FY25"))
     out = pd.DataFrame(log)
     return out
 
@@ -515,7 +559,8 @@ def run() -> dict:
                      reason="Ind AS 116 leases treated as debt; liquid investments netted"))
     clog.append(dict(rule="A4", id="ALL", period="all", variable="non_op_share_pbt", action="set missing when PBT <= 0",
                      before="", after="", reason="Ratio is not meaningful for a loss; EQ4 then scores on coverage rules"))
-    annual = build_annual(scr, sa_bs, sa_cf, off, clog)
+    sa_is = load_sa("sa_income_statement.csv") if (DETAIL / "sa_income_statement.csv").exists() else None
+    annual = build_annual(scr, sa_bs, sa_cf, off, clog, sa_is)
     annual = winsorise(annual, clog)
     coverage(annual, clog)
     hy = build_halfyear(off, scr, clog)

@@ -1,0 +1,14 @@
+fy,gdp_deflator_2011_12_100,source,accessed
+FY1969,4.1,World Bank NY.GDP.DEFL.ZS 1968 (FY1968-69) via indexmundi.com/facts/india/gdp-deflator,2026-12-03
+FY15,118.43,World Bank NY.GDP.DEFL.ZS 2014 via indexmundi,2026-12-03
+FY16,121.13,World Bank 2015 via indexmundi,2026-12-03
+FY17,125.05,World Bank 2016 via indexmundi,2026-12-03
+FY18,130.02,World Bank 2017 via indexmundi,2026-12-03
+FY19,134.87,World Bank 2018 via indexmundi,2026-12-03
+FY20,139.68,World Bank 2019 via indexmundi,2026-12-03
+FY21,146.13,World Bank 2020 via indexmundi,2026-12-03
+FY22,157.5,Computed: MOSPI nominal GDP Rs 236.65 lakh cr / real Rs 150.22 lakh cr (2011-12 series); assumption,2026-12-03
+FY23,167.7,Computed: MOSPI nominal Rs 269.50 lakh cr / real Rs 160.71 lakh cr (2011-12 series); assumption,2026-12-03
+FY24,170.2,"Trading Economics (MOSPI, 2011-12=100), 2023",2026-12-03
+FY25,172.6,"Trading Economics (MOSPI, 2011-12=100), 2024",2026-12-03
+FY26,174.2,"Chained: FY25 x (1.086/1.076), MOSPI second advance estimates FY26 nominal +8.6%, real +7.6% (Feb 2026)",2026-12-03

@@ -120,3 +120,34 @@ All values Rs crore; FYxx = year ending 31 March 20xx; consolidated for the univ
 ### Cleaning rules (cleaning_log.csv)
 
 A1 receivables include contract assets · A1b non-current receivables separated · A2 exceptional-item proxy before FY26 · A3 net-debt definition · A4 EQ4 missing when PBT ≤ 0 · A5 FCF on net capex where disposals exceed half of capex · A6 winsorisation of peer-percentile copies at pooled p5–p95 (raw kept) · A7 finance cost and EBITDA on the filed-results basis · A7b FY22–FY24 estimate for the same reclassification · M1 half-yearly balance sheet carried forward · M2 detail coverage FY22–FY26 · M3 PNC Sep-26 summary only · M4 validation set summary only.
+
+
+## 6. Phase 4 outputs (data/processed)
+
+| File | Grain | Content | Step |
+|---|---|---|---|
+| analysis_annual.csv | company × FY (60 rows) | common-size (cs_*_pct_rev / _pct_ta), growth (yoy_*, cagr3_*, cagr5_*), ratio suite, cash-flow and earnings-quality measures | 4.1–4.4 |
+| analysis_quarterly.csv | company × quarter | QoQ / YoY growth, TTM margins, TTM EBIT cover, TTM other-income share | 4.1 |
+| analysis_flags.csv | flag rows | discontinuity (\|YoY\| ≥ 50%, common-size shift ≥ 10 pp), sign change, cash-profit divergence, one-off dependence; threshold on every row | 4.1, 4.3, 4.4 |
+| profit_bridge.csv | company × FY22–FY26 | PBT = core operating PBT (EBITDA − D&A − finance cost) + ordinary other income + exceptional items | 4.4 |
+| models_annual.csv | company × FY | benD_* / benS_* (Beneish), altD_* / altS_* (Altman Z''), ohlD_* / ohlS_* (Ohlson), pioD_* / pioS_* (Piotroski), dec_* (Dechow), mon_* (Montier); D = detail basis, S = summary basis | 4.5–4.7 |
+| models_validation.csv | back-test firm × FY | summary-basis Beneish, Altman, Ohlson, Piotroski (input to step 5.6) | 4.6 |
+| benford_summary.csv | company × scope | n, digit shares, MAD, chi-square, Nigrini band, expected MAD for n, excess MAD, simulated p-value | 4.7 |
+| disclosure_flags.csv | company (FY26) | opinion, EoM, KAMs, FR5 related-party intensity, FR6 contingent liabilities ÷ NW, FR7 audit signal, KO flags | 4.8 |
+| indicators_phase4.csv | company × indicator | FY26 value and absolute anchor score for EQ1–FR7 (FR8 and MK in Phase 5) | 4.8 |
+| reconciliation_log.csv | metric | cells compared, numeric/blank agreement, max difference (Python vs Excel) | 4.9 |
+
+### Adaptation rules (Phase 4)
+
+| Rule | Variable | Rule |
+|---|---|---|
+| A2r | exceptional_items FY22–FY25 | Vendor "other unusual items" when it equals the filed FY26 exceptional line within Rs 4 Cr; else disposal-gain proxy (KPIL) |
+| A8 | gross margin (Beneish GMI, Piotroski F8) | (revenue − cost of revenue − other operating expenses) ÷ revenue; the vendor moves sub-contracting between the two cost lines |
+| A9 | retained earnings (Altman X2) | other equity − securities premium; the vendor's retained-earnings line is frozen for Ashoka FY24–FY26 |
+| A10 | Ohlson SIZE | ln(total assets in USD million at 1968-69 prices) = ln(TA Rs crore × 10 ÷ (deflator_t ÷ 4.10) ÷ 7.50) |
+| A11 | summary basis | receivables via debtor days; gross margin via EBITDA margin; AQI = SGAI = 1; working capital = other assets − other liabilities; Piotroski on 8 signals |
+| D1 | FR7 | modified opinion 100; mid-term auditor change 75; EoM or material adverse CARO 50; KAM on credit-relevant asset quality 25; routine revenue KAM = baseline 0 |
+| D2 | FR5 | (loans + guarantees to related parties, CARO iii) ÷ consolidated net worth |
+| D3 | FR6 | consolidated contingent liabilities (vendor series whose net worth ties to the panel) ÷ net worth; standalone kept as sensitivity |
+
+Benford note: with a few hundred statement lines the MAD expected under a perfect Benford distribution is about 0.012, so the fixed Nigrini bands (0.006 / 0.015) overstate nonconformity; benford_summary.csv reports the expected MAD and a simulated p-value, and step 5.5 should score FR4 on excess MAD.

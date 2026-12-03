@@ -21,12 +21,12 @@ pillars:
       CF2: {name: FCF margin, good: 0.05, bad: -0.05, peer_blend: true, freq: A, session: S4}
       CF3: {name: Cash conversion cycle incl. contract assets (days), good: 60, bad: 180, peer_blend: true, freq: H, session: S2}
       CF4: {name: Change in NWC days, good: 0, bad: 45, peer_blend: true, freq: H, session: S5}
-      CF5: {name: CFO volatility (CoV, 5 yrs), good: 0.30, bad: 1.50, peer_blend: true, freq: A, session: S4}
+      CF5: {name: "CFO volatility (CoV, 5 yrs)", good: 0.30, bad: 1.50, peer_blend: true, freq: A, session: S4}
   LS:
     name: Leverage & Solvency Trajectory
     indicators:
       LS1: {name: Net debt / EBITDA (TTM), good: 1.0, bad: 5.0, peer_blend: true, freq: Q, session: S2}
-      LS2: {name: Interest coverage (EBIT / finance cost, TTM), good: 5.0, bad: 1.5, peer_blend: true, freq: Q, session: S2}
+      LS2: {name: "Interest coverage (EBIT / finance cost, TTM)", good: 5.0, bad: 1.5, peer_blend: true, freq: Q, session: S2}
       LS3: {name: Cash DSCR, good: 1.75, bad: 1.00, peer_blend: true, freq: A, session: S13}
       LS4: {name: Altman Z'' (emerging market), good: 2.60, bad: 1.10, peer_blend: false, freq: A, session: S15}
       LS5: {name: Ohlson O-score probability, good: 0.10, bad: 0.50, peer_blend: false, freq: A, session: S16}

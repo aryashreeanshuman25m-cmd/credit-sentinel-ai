@@ -13,26 +13,26 @@ A7b,KEC,FY24,interest; ebitda,estimate,797; 1359,658; 1220,Same vendor reclassif
 A7b,KPIL,FY22,interest; ebitda,estimate,522; 1295,405; 1178,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
 A7b,KPIL,FY23,interest; ebitda,estimate,621; 1490,492; 1361,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
 A7b,KPIL,FY24,interest; ebitda,estimate,704; 1814,504; 1614,Same vendor reclassification assumed; interest paid tracks filed finance cost within 10% in FY25-FY26
-A2,ASHOKA,FY22,exceptional_items,proxy,,14.79,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,ASHOKA,FY23,exceptional_items,proxy,,4.03,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,ASHOKA,FY24,exceptional_items,proxy,,30.0,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,ASHOKA,FY25,exceptional_items,proxy,,17.92,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,DBL,FY22,exceptional_items,proxy,,-60.27,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,DBL,FY23,exceptional_items,proxy,,390.8,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,DBL,FY24,exceptional_items,proxy,,323.1,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,DBL,FY25,exceptional_items,proxy,,280.4,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KEC,FY22,exceptional_items,proxy,,0.98,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KEC,FY23,exceptional_items,proxy,,4.46,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KEC,FY24,exceptional_items,proxy,,3.26,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KEC,FY25,exceptional_items,proxy,,5.24,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KPIL,FY22,exceptional_items,proxy,,260.71,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KPIL,FY23,exceptional_items,proxy,,-12.67,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KPIL,FY24,exceptional_items,proxy,,-7.96,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,KPIL,FY25,exceptional_items,proxy,,1.0,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,PNCINFRA,FY22,exceptional_items,proxy,,32.03,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,PNCINFRA,FY23,exceptional_items,proxy,,26.91,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,PNCINFRA,FY24,exceptional_items,proxy,,30.7,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
-A2,PNCINFRA,FY25,exceptional_items,proxy,,77.08,No filed split before FY26; disposal gains from the cash-flow statement used; refine in step 4.8
+A2r,ASHOKA,FY22,exceptional_items,vendor line,14.8,326.0,Vendor 'other unusual items' FY26 = 2143.70 vs filed 2143.67 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,ASHOKA,FY23,exceptional_items,vendor line,4.03,-72.0,Vendor 'other unusual items' FY26 = 2143.70 vs filed 2143.67 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,ASHOKA,FY24,exceptional_items,vendor line,30.0,106.9,Vendor 'other unusual items' FY26 = 2143.70 vs filed 2143.67 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,ASHOKA,FY25,exceptional_items,vendor line,17.92,0.0,Vendor 'other unusual items' FY26 = 2143.70 vs filed 2143.67 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,DBL,FY22,exceptional_items,vendor line,-60.27,-57.8,Vendor 'other unusual items' FY26 = 880.50 vs filed 880.46 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,DBL,FY23,exceptional_items,vendor line,390.8,378.7,Vendor 'other unusual items' FY26 = 880.50 vs filed 880.46 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,DBL,FY24,exceptional_items,vendor line,323.1,317.7,Vendor 'other unusual items' FY26 = 880.50 vs filed 880.46 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,DBL,FY25,exceptional_items,vendor line,280.4,288.9,Vendor 'other unusual items' FY26 = 880.50 vs filed 880.46 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,KEC,FY22,exceptional_items,vendor line,0.98,-43.64,Vendor 'other unusual items' FY26 = -58.78 vs filed -58.78 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,KEC,FY23,exceptional_items,vendor line,4.46,0.0,Vendor 'other unusual items' FY26 = -58.78 vs filed -58.78 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,KEC,FY24,exceptional_items,vendor line,3.26,0.0,Vendor 'other unusual items' FY26 = -58.78 vs filed -58.78 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,KEC,FY25,exceptional_items,vendor line,5.24,0.0,Vendor 'other unusual items' FY26 = -58.78 vs filed -58.78 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,PNCINFRA,FY22,exceptional_items,vendor line,32.03,-1.85,Vendor 'other unusual items' FY26 = 492.30 vs filed 492.32 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,PNCINFRA,FY23,exceptional_items,vendor line,26.91,0.07,Vendor 'other unusual items' FY26 = 492.30 vs filed 492.32 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,PNCINFRA,FY24,exceptional_items,vendor line,30.7,0.0,Vendor 'other unusual items' FY26 = 492.30 vs filed 492.32 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2r,PNCINFRA,FY25,exceptional_items,vendor line,77.08,0.0,Vendor 'other unusual items' FY26 = 492.30 vs filed 492.32 Cr; same line adopted for earlier years (replaces disposal-gain proxy)
+A2,KPIL,FY22,exceptional_items,proxy,,260.71,No filed split before FY26 and vendor line fails the FY26 bridge test; disposal gains from the cash-flow statement used
+A2,KPIL,FY23,exceptional_items,proxy,,-12.67,No filed split before FY26 and vendor line fails the FY26 bridge test; disposal gains from the cash-flow statement used
+A2,KPIL,FY24,exceptional_items,proxy,,-7.96,No filed split before FY26 and vendor line fails the FY26 bridge test; disposal gains from the cash-flow statement used
+A2,KPIL,FY25,exceptional_items,proxy,,1.0,No filed split before FY26 and vendor line fails the FY26 bridge test; disposal gains from the cash-flow statement used
 A5,DBL,FY22,capex_net,net of disposals,3983.6,-359.2,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
 A5,DBL,FY23,capex_net,net of disposals,3916.2,-610.0,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex
 A5,DBL,FY24,capex_net,net of disposals,5553.5,786.1,Disposal proceeds exceed half of gross capex (asset recycling / HAM transfers); FCF uses net capex

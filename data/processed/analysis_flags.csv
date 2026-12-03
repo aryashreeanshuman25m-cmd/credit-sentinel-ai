@@ -1,0 +1,72 @@
+id,fy,flag,metric,value,threshold,note
+ASHOKA,FY16,discontinuity,yoy_ebitda,0.9408,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+ASHOKA,FY23,discontinuity,yoy_borrowings,0.5155,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+ASHOKA,FY25,discontinuity,yoy_borrowings,-0.6352,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+DBL,FY16,discontinuity,yoy_revenue,0.5228,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+DBL,FY18,discontinuity,yoy_revenue,0.5097,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+DBL,FY22,discontinuity,yoy_ebitda,-0.6362,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+DBL,FY25,discontinuity,yoy_ebitda,0.5194,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+KEC,FY24,discontinuity,yoy_ebitda,0.5286,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+PNCINFRA,FY16,discontinuity,yoy_revenue,0.5244,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+PNCINFRA,FY16,discontinuity,yoy_ebitda,1.2214,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+PNCINFRA,FY16,discontinuity,yoy_total_assets,0.5612,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+PNCINFRA,FY19,discontinuity,yoy_revenue,0.5653,|YoY| >= 50%,"Large year-on-year change: check for acquisition, disposal, deconsolidation or reclassification before comparing ratios across the break"
+ASHOKA,FY22,discontinuity,shift_cs_fixed_assets_pct_ta,-44.1721,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY23,discontinuity,shift_cs_fixed_assets_pct_ta,32.1422,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY25,discontinuity,shift_cs_fixed_assets_pct_ta,-29.7251,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY22,discontinuity,shift_cs_other_assets_pct_ta,45.2171,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY23,discontinuity,shift_cs_other_assets_pct_ta,-32.0508,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY25,discontinuity,shift_cs_other_assets_pct_ta,29.1876,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY17,discontinuity,shift_cs_net_worth_pct_ta,-11.2733,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY26,discontinuity,shift_cs_net_worth_pct_ta,32.0335,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY16,discontinuity,shift_cs_borrowings_pct_ta,16.3377,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY22,discontinuity,shift_cs_borrowings_pct_ta,-23.6641,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY25,discontinuity,shift_cs_borrowings_pct_ta,-19.0075,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY16,discontinuity,shift_cs_other_liabilities_pct_ta,-22.7001,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY17,discontinuity,shift_cs_other_liabilities_pct_ta,10.0059,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY22,discontinuity,shift_cs_other_liabilities_pct_ta,19.0534,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY25,discontinuity,shift_cs_other_liabilities_pct_ta,11.6616,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY26,discontinuity,shift_cs_other_liabilities_pct_ta,-34.8587,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY26,discontinuity,shift_cs_rec_incl_ca_pct_ta,17.6044,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+ASHOKA,FY20,sign change,pat,160.0,sign differs from prior year,PAT changed sign
+ASHOKA,FY19,sign change,cfo,-90.0,sign differs from prior year,CFO changed sign
+ASHOKA,FY20,sign change,cfo,1070.0,sign differs from prior year,CFO changed sign
+DBL,FY16,discontinuity,shift_cs_fixed_assets_pct_ta,-12.8394,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+DBL,FY16,discontinuity,shift_cs_other_assets_pct_ta,20.2594,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+DBL,FY26,discontinuity,shift_cs_net_worth_pct_ta,10.4231,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+DBL,FY23,discontinuity,shift_cs_borrowings_pct_ta,-10.6237,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+DBL,FY22,sign change,pat,-550.0,sign differs from prior year,PAT changed sign
+DBL,FY24,sign change,pat,201.0,sign differs from prior year,PAT changed sign
+KEC,FY17,discontinuity,shift_cs_borrowings_pct_ta,-12.1318,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+KEC,FY16,sign change,cfo,-75.0,sign differs from prior year,CFO changed sign
+KEC,FY17,sign change,cfo,1662.0,sign differs from prior year,CFO changed sign
+KEC,FY22,sign change,cfo,-284.0,sign differs from prior year,CFO changed sign
+KEC,FY23,sign change,cfo,614.0,sign differs from prior year,CFO changed sign
+KEC,FY26,sign change,cfo,-414.0,sign differs from prior year,CFO changed sign
+KPIL,FY16,discontinuity,shift_cs_borrowings_pct_ta,-10.3509,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+KPIL,FY16,discontinuity,shift_cs_other_liabilities_pct_ta,11.4185,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY16,discontinuity,shift_cs_fixed_assets_pct_ta,28.5565,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY16,discontinuity,shift_cs_cwip_pct_ta,-47.8114,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY16,discontinuity,shift_cs_other_assets_pct_ta,20.925,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY26,discontinuity,shift_cs_net_worth_pct_ta,15.9994,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY16,discontinuity,shift_cs_borrowings_pct_ta,-20.528,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY26,discontinuity,shift_cs_borrowings_pct_ta,-14.5453,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY16,discontinuity,shift_cs_other_liabilities_pct_ta,20.5858,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY26,discontinuity,shift_cs_rec_noncurrent_pct_ta,-15.3889,|change| >= 10 pp of total assets,Balance-sheet mix moved sharply in one year
+PNCINFRA,FY22,sign change,cfo,-499.0,sign differs from prior year,CFO changed sign
+PNCINFRA,FY26,sign change,cfo,4593.0,sign differs from prior year,CFO changed sign
+ASHOKA,FY22,one-off dependence,exceptional_share_pbt,0.3498,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+ASHOKA,FY26,one-off dependence,exceptional_share_pbt,0.6844,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+DBL,FY23,one-off dependence,exceptional_share_pbt,3.6767,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+DBL,FY23,one-off dependence,core_operating_pbt,-342.0,< 0 while PBT > 0,Operations do not cover finance cost; profit rests on other income
+DBL,FY24,one-off dependence,exceptional_share_pbt,0.6457,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+DBL,FY25,one-off dependence,exceptional_share_pbt,0.2945,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+DBL,FY26,one-off dependence,exceptional_share_pbt,0.6026,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+KEC,FY22,cash-profit divergence,cfo_pat_3y,0.4431,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+KEC,FY26,cash-profit divergence,cfo_pat_3y,0.2073,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+KPIL,FY22,one-off dependence,exceptional_share_pbt,0.3746,>= 25% of PBT,A quarter or more of PBT comes from exceptional items
+PNCINFRA,FY22,cash-profit divergence,cfo_pat_3y,0.1328,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+PNCINFRA,FY23,cash-profit divergence,cfo_pat_3y,-1.0161,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+PNCINFRA,FY24,cash-profit divergence,cfo_pat_3y,-1.0172,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+PNCINFRA,FY25,cash-profit divergence,cfo_pat_3y,-0.7309,< 0.5 with 3-yr PAT > 0,Three-year operating cash covers less than half of reported profit
+PNCINFRA,FY26,one-off dependence,exceptional_share_pbt,0.4614,>= 25% of PBT,A quarter or more of PBT comes from exceptional items

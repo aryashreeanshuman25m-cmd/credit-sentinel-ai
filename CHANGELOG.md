@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 — 3 Dec 2026 (Phase 4: analysis and forensic models)
+- `pipeline/ratios.py` (steps 4.1–4.4): common-size statements, YoY and 3/5-year CAGR, QoQ/YoY quarterly growth, credit ratio suite (liquidity, solvency, coverage, efficiency, ROCE and DuPont decomposition), EBITDA→CFO bridge, FCF, CFO volatility, PBT bridge (core operating vs ordinary other income vs exceptional), 71 rule-based flags.
+- `pipeline/forensic.py` (steps 4.5–4.7): Beneish M (8 variables), Altman Z'', Ohlson O (India-adapted SIZE), Piotroski F, Dechow F (Model 1), Montier C, Benford first-digit test with size-adjusted MAD and simulated p-value; detail (S&P) and summary (Screener) bases; summary-basis models for the 8 back-test firms (`models_validation.csv`).
+- `pipeline/disclosure.py` (step 4.8): FY26 disclosure register (77 fields: opinion, EoM, KAMs, CARO 2020, related-party loans and guarantees, contingent liabilities) → FR5, FR6, FR7; `indicators_phase4.csv` snapshot of 22 indicators with absolute anchor scores. New `disclosure` stage in the results workflow.
+- New raw data: S&P income statements FY22–FY26 (`data/raw/detail/sa_income_statement.csv`), GDP deflator (`data/raw/macro_deflator.csv`), `data/raw/disclosure_register_fy26.csv`; 21 source-log entries (167 total).
+- `pipeline/clean.py`: rule A2r — exceptional items FY22–FY25 from the vendor's "other unusual items" where it equals the filed FY26 line (DBL, PNC, Ashoka, KEC; KPIL keeps the proxy); check family C12 (vendor income statement ties, 55 checks).
+- `config/anchors.yaml`: names containing commas quoted (CF5, LS2 were truncated by the YAML parser).
+- Dashboard pages 1–4 show interim Phase 4 views (models, cash flow, solvency, indicator snapshot).
+- `tests/test_analysis.py` adds 13 tests (50 total). Workbook v1: 3,279 cells Python = Excel.
+
 ## 0.3.0 — 3 Dec 2026 (Phase 3: data preparation)
 - `pipeline/clean.py` implemented: annual, half-year, quarterly and validation panels; 606 integrity checks (540 pass, 46 explained with a numeric bridge or definition, 20 informational, 0 unexplained); cleaning log with 13 rules.
 - New raw detail in `data/raw/detail/`: S&P standardised balance sheets and cash flows FY22–FY26 (5 companies) and 13 NSE iXBRL filings (FY26 audited, Sep-26 half-year).

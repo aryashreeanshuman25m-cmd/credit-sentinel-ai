@@ -29,6 +29,7 @@ from . import (
     anomaly,
     clean,
     config,
+    disclosure,
     forensic,
     ingest_events,
     ingest_market,
@@ -45,6 +46,7 @@ STAGES = {
     "clean": clean.run,
     "ratios": ratios.run,
     "forensic": forensic.run,
+    "disclosure": disclosure.run,
     "anomaly": anomaly.run,
     "textflags": ai_textflags.run,
     "score": score_stage.run,
@@ -55,7 +57,8 @@ STAGES = {
 MODES = {
     "daily": ["market", "score", "narrative", "alerts"],
     "weekly": ["events", "textflags", "score", "narrative", "alerts"],
-    "results": ["fundamentals", "extract", "clean", "ratios", "forensic", "anomaly", "score", "narrative", "alerts"],
+    "results": ["fundamentals", "extract", "clean", "ratios", "forensic", "disclosure", "anomaly", "score", "narrative",
+                "alerts"],
 }
 MODES["full"] = list(dict.fromkeys(MODES["results"] + MODES["weekly"] + MODES["daily"]))
 
