@@ -12,12 +12,12 @@ DBL,LS1,FY26,4.3404,analysis_annual.nd_ebitda,83.51
 DBL,LS2,FY26,1.0463,analysis_annual.icr_ebit,100.0
 DBL,LS3,FY26,1.2068,analysis_annual.cash_dscr,72.426667
 DBL,LS4,FY26,3.211358,models_annual.altD_Z,0.0
-DBL,LS5,FY26,0.29282,models_annual.ohlD_P,48.205
+DBL,LS5,FY26,0.29282,models_annual.ohlD_P,23.205
 DBL,LS6,FY26,6.0,models_annual.pioD_F,25.0
 DBL,FR1,FY26,0.435088,panel_annual.rec_stretch_pp,100.0
 DBL,FR2,FY26,4.0,models_annual.mon_C,75.0
 DBL,FR3,FY26,1.350225,models_annual.dec_F,24.153448
-DBL,FR4,FY22-FY26,0.014387,benford_summary.mad (pooled; see mad_excess),93.188889
+DBL,FR4,FY22-FY26,0.014387,benford_summary.mad (pooled; see mad_excess),100.0
 DBL,FR5,FY26,0.2225,disclosure_flags.FR5_rpt_intensity,30.625
 DBL,FR6,FY26,0.2175,disclosure_flags.FR6_contingent_to_nw,0.0
 DBL,FR7,FY26,25.0,disclosure_flags.FR7_audit_signal,25.0
@@ -34,7 +34,7 @@ PNCINFRA,LS1,FY26,2.0353,analysis_annual.nd_ebitda,25.8825
 PNCINFRA,LS2,FY26,1.744,analysis_annual.icr_ebit,93.028571
 PNCINFRA,LS3,FY26,4.3324,analysis_annual.cash_dscr,0.0
 PNCINFRA,LS4,FY26,5.134318,models_annual.altD_Z,0.0
-PNCINFRA,LS5,FY26,0.171329,models_annual.ohlD_P,17.83225
+PNCINFRA,LS5,FY26,0.171329,models_annual.ohlD_P,0.0
 PNCINFRA,LS6,FY26,6.0,models_annual.pioD_F,25.0
 PNCINFRA,FR1,FY26,0.447415,panel_annual.rec_stretch_pp,100.0
 PNCINFRA,FR2,FY26,4.0,models_annual.mon_C,75.0
@@ -78,7 +78,7 @@ KEC,LS1,FY26,2.9935,analysis_annual.nd_ebitda,49.8375
 KEC,LS2,FY26,2.2036,analysis_annual.icr_ebit,79.897143
 KEC,LS3,FY26,0.3145,analysis_annual.cash_dscr,100.0
 KEC,LS4,FY26,2.496107,models_annual.altD_Z,6.9262
-KEC,LS5,FY26,0.547606,models_annual.ohlD_P,100.0
+KEC,LS5,FY26,0.547606,models_annual.ohlD_P,86.9015
 KEC,LS6,FY26,4.0,models_annual.pioD_F,75.0
 KEC,FR1,FY26,0.079842,panel_annual.rec_stretch_pp,26.614
 KEC,FR2,FY26,5.0,models_annual.mon_C,100.0
@@ -100,7 +100,7 @@ KPIL,LS1,FY26,0.6942,analysis_annual.nd_ebitda,0.0
 KPIL,LS2,FY26,3.4511,analysis_annual.icr_ebit,44.254286
 KPIL,LS3,FY26,1.7965,analysis_annual.cash_dscr,0.0
 KPIL,LS4,FY26,2.642986,models_annual.altD_Z,0.0
-KPIL,LS5,FY26,0.428524,models_annual.ohlD_P,82.131
+KPIL,LS5,FY26,0.428524,models_annual.ohlD_P,57.131
 KPIL,LS6,FY26,8.0,models_annual.pioD_F,0.0
 KPIL,FR1,FY26,-0.09359,panel_annual.rec_stretch_pp,0.0
 KPIL,FR2,FY26,2.0,models_annual.mon_C,25.0

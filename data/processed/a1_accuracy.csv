@@ -1,0 +1,121 @@
+run,prompt,id,field,reference,extracted_raw,extracted_guarded,raw_correct,outcome,reference_human_verified
+R1,P13 v1.0,DBL,opinion,unmodified,unmodified,unmodified,False,rejected: wrong period,pending
+R1,P13 v1.0,DBL,eom_present,False,False,False,False,rejected: wrong period,pending
+R1,P13 v1.0,DBL,kam_credit_asset,True,True,True,False,rejected: wrong period,pending
+R1,P13 v1.0,DBL,loans_related_cr,399.1152,729.9296,729.9296,False,rejected: wrong period,pending
+R1,P13 v1.0,DBL,guarantees_related_cr,1120.4393,784.0971,784.0971,False,rejected: wrong period,pending
+R1,P13 v1.0,DBL,audit_trail_exception,True,True,True,False,rejected: wrong period,pending
+R1,P13 v1.0,PNCINFRA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+R1,P13 v1.0,PNCINFRA,eom_present,False,False,False,True,correct,pending
+R1,P13 v1.0,PNCINFRA,kam_credit_asset,False,False,False,True,correct,pending
+R1,P13 v1.0,PNCINFRA,loans_related_cr,570.42,570.42,570.42,True,correct,pending
+R1,P13 v1.0,PNCINFRA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+R1,P13 v1.0,PNCINFRA,audit_trail_exception,False,False,False,True,correct,pending
+R1,P13 v1.0,ASHOKA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+R1,P13 v1.0,ASHOKA,eom_present,True,True,True,True,correct,pending
+R1,P13 v1.0,ASHOKA,kam_credit_asset,False,False,False,True,correct,pending
+R1,P13 v1.0,ASHOKA,loans_related_cr,595.6633,595.6633,595.6633,True,correct,pending
+R1,P13 v1.0,ASHOKA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+R1,P13 v1.0,ASHOKA,audit_trail_exception,True,True,True,True,correct,pending
+R1,P13 v1.0,KEC,opinion,unmodified,unmodified,unmodified,True,correct,pending
+R1,P13 v1.0,KEC,eom_present,True,True,True,True,correct,pending
+R1,P13 v1.0,KEC,kam_credit_asset,True,True,True,True,correct,pending
+R1,P13 v1.0,KEC,loans_related_cr,0.0,0.0,0.0,True,correct,pending
+R1,P13 v1.0,KEC,guarantees_related_cr,3824.64,3824.64,3824.64,True,correct,pending
+R1,P13 v1.0,KEC,audit_trail_exception,True,True,True,True,correct,pending
+R1,P13 v1.0,KPIL,opinion,unmodified,unmodified,unmodified,True,correct,pending
+R1,P13 v1.0,KPIL,eom_present,False,False,False,True,correct,pending
+R1,P13 v1.0,KPIL,kam_credit_asset,True,True,True,True,correct,pending
+R1,P13 v1.0,KPIL,loans_related_cr,1074.22,1074.22,1074.22,True,correct,pending
+R1,P13 v1.0,KPIL,guarantees_related_cr,1423.03,1423.03,1423.03,True,correct,pending
+R1,P13 v1.0,KPIL,audit_trail_exception,False,False,False,True,correct,pending
+A,P13 v1.1,DBL,opinion,unmodified,unmodified,unmodified,False,rejected: wrong period,pending
+A,P13 v1.1,DBL,eom_present,False,False,False,False,rejected: wrong period,pending
+A,P13 v1.1,DBL,kam_credit_asset,True,True,True,False,rejected: wrong period,pending
+A,P13 v1.1,DBL,loans_related_cr,399.1152,679.0108,679.0108,False,rejected: wrong period,pending
+A,P13 v1.1,DBL,guarantees_related_cr,1120.4393,784.0971,784.0971,False,rejected: wrong period,pending
+A,P13 v1.1,DBL,audit_trail_exception,True,True,True,False,rejected: wrong period,pending
+A,P13 v1.1,PNCINFRA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+A,P13 v1.1,PNCINFRA,eom_present,False,True,False,False,correct,pending
+A,P13 v1.1,PNCINFRA,kam_credit_asset,False,False,False,True,correct,pending
+A,P13 v1.1,PNCINFRA,loans_related_cr,570.42,570.42,570.42,True,correct,pending
+A,P13 v1.1,PNCINFRA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+A,P13 v1.1,PNCINFRA,audit_trail_exception,False,False,False,True,correct,pending
+A,P13 v1.1,ASHOKA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+A,P13 v1.1,ASHOKA,eom_present,True,True,True,True,correct,pending
+A,P13 v1.1,ASHOKA,kam_credit_asset,False,False,False,True,correct,pending
+A,P13 v1.1,ASHOKA,loans_related_cr,595.6633,595.6633,595.6633,True,correct,pending
+A,P13 v1.1,ASHOKA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+A,P13 v1.1,ASHOKA,audit_trail_exception,True,True,True,True,correct,pending
+A,P13 v1.1,KEC,opinion,unmodified,unmodified,unmodified,True,correct,pending
+A,P13 v1.1,KEC,eom_present,True,True,True,True,correct,pending
+A,P13 v1.1,KEC,kam_credit_asset,True,True,True,True,correct,pending
+A,P13 v1.1,KEC,loans_related_cr,0.0,0.0,0.0,True,correct,pending
+A,P13 v1.1,KEC,guarantees_related_cr,3824.64,3824.64,3824.64,True,correct,pending
+A,P13 v1.1,KEC,audit_trail_exception,True,True,True,True,correct,pending
+A,P13 v1.1,KPIL,opinion,unmodified,unmodified,unmodified,True,correct,pending
+A,P13 v1.1,KPIL,eom_present,False,True,False,False,correct,pending
+A,P13 v1.1,KPIL,kam_credit_asset,True,True,True,True,correct,pending
+A,P13 v1.1,KPIL,loans_related_cr,1074.22,1096.97,1096.97,False,wrong,pending
+A,P13 v1.1,KPIL,guarantees_related_cr,1423.03,1423.03,1423.03,True,correct,pending
+A,P13 v1.1,KPIL,audit_trail_exception,False,False,False,True,correct,pending
+B,P13 v1.1,DBL,opinion,unmodified,unmodified,unmodified,False,rejected: wrong period,pending
+B,P13 v1.1,DBL,eom_present,False,False,False,False,rejected: wrong period,pending
+B,P13 v1.1,DBL,kam_credit_asset,True,True,True,False,rejected: wrong period,pending
+B,P13 v1.1,DBL,loans_related_cr,399.1152,729.9296,729.9296,False,rejected: wrong period,pending
+B,P13 v1.1,DBL,guarantees_related_cr,1120.4393,784.0971,784.0971,False,rejected: wrong period,pending
+B,P13 v1.1,DBL,audit_trail_exception,True,True,True,False,rejected: wrong period,pending
+B,P13 v1.1,PNCINFRA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+B,P13 v1.1,PNCINFRA,eom_present,False,False,False,True,correct,pending
+B,P13 v1.1,PNCINFRA,kam_credit_asset,False,False,False,True,correct,pending
+B,P13 v1.1,PNCINFRA,loans_related_cr,570.42,570.42,570.42,True,correct,pending
+B,P13 v1.1,PNCINFRA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+B,P13 v1.1,PNCINFRA,audit_trail_exception,False,False,False,True,correct,pending
+B,P13 v1.1,ASHOKA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+B,P13 v1.1,ASHOKA,eom_present,True,True,True,True,correct,pending
+B,P13 v1.1,ASHOKA,kam_credit_asset,False,False,False,True,correct,pending
+B,P13 v1.1,ASHOKA,loans_related_cr,595.6633,595.6633,595.6633,True,correct,pending
+B,P13 v1.1,ASHOKA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+B,P13 v1.1,ASHOKA,audit_trail_exception,True,True,True,True,correct,pending
+B,P13 v1.1,KEC,opinion,unmodified,unmodified,unmodified,True,correct,pending
+B,P13 v1.1,KEC,eom_present,True,True,True,True,correct,pending
+B,P13 v1.1,KEC,kam_credit_asset,True,True,True,True,correct,pending
+B,P13 v1.1,KEC,loans_related_cr,0.0,0.0,0.0,True,correct,pending
+B,P13 v1.1,KEC,guarantees_related_cr,3824.64,3824.64,3824.64,True,correct,pending
+B,P13 v1.1,KEC,audit_trail_exception,True,True,True,True,correct,pending
+B,P13 v1.1,KPIL,opinion,unmodified,unmodified,unmodified,True,correct,pending
+B,P13 v1.1,KPIL,eom_present,False,False,False,True,correct,pending
+B,P13 v1.1,KPIL,kam_credit_asset,True,True,True,True,correct,pending
+B,P13 v1.1,KPIL,loans_related_cr,1074.22,1096.97,1096.97,False,wrong,pending
+B,P13 v1.1,KPIL,guarantees_related_cr,1423.03,1423.03,1423.03,True,correct,pending
+B,P13 v1.1,KPIL,audit_trail_exception,False,False,False,True,correct,pending
+C,P13 v1.2,DBL,opinion,unmodified,unmodified,unmodified,False,rejected: wrong period,pending
+C,P13 v1.2,DBL,eom_present,False,False,False,False,rejected: wrong period,pending
+C,P13 v1.2,DBL,kam_credit_asset,True,True,True,False,rejected: wrong period,pending
+C,P13 v1.2,DBL,loans_related_cr,399.1152,729.9296,729.9296,False,rejected: wrong period,pending
+C,P13 v1.2,DBL,guarantees_related_cr,1120.4393,784.0971,784.0971,False,rejected: wrong period,pending
+C,P13 v1.2,DBL,audit_trail_exception,True,True,True,False,rejected: wrong period,pending
+C,P13 v1.2,PNCINFRA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+C,P13 v1.2,PNCINFRA,eom_present,False,False,False,True,correct,pending
+C,P13 v1.2,PNCINFRA,kam_credit_asset,False,False,False,True,correct,pending
+C,P13 v1.2,PNCINFRA,loans_related_cr,570.42,570.42,570.42,True,correct,pending
+C,P13 v1.2,PNCINFRA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+C,P13 v1.2,PNCINFRA,audit_trail_exception,False,False,False,True,correct,pending
+C,P13 v1.2,ASHOKA,opinion,unmodified,unmodified,unmodified,True,correct,pending
+C,P13 v1.2,ASHOKA,eom_present,True,True,True,True,correct,pending
+C,P13 v1.2,ASHOKA,kam_credit_asset,False,False,False,True,correct,pending
+C,P13 v1.2,ASHOKA,loans_related_cr,595.6633,595.6633,595.6633,True,correct,pending
+C,P13 v1.2,ASHOKA,guarantees_related_cr,0.0,0.0,0.0,True,correct,pending
+C,P13 v1.2,ASHOKA,audit_trail_exception,True,True,True,True,correct,pending
+C,P13 v1.2,KEC,opinion,unmodified,unmodified,unmodified,True,correct,pending
+C,P13 v1.2,KEC,eom_present,True,True,True,True,correct,pending
+C,P13 v1.2,KEC,kam_credit_asset,True,True,True,True,correct,pending
+C,P13 v1.2,KEC,loans_related_cr,0.0,0.0,0.0,True,correct,pending
+C,P13 v1.2,KEC,guarantees_related_cr,3824.64,3824.64,3824.64,True,correct,pending
+C,P13 v1.2,KEC,audit_trail_exception,True,True,True,True,correct,pending
+C,P13 v1.2,KPIL,opinion,unmodified,unmodified,unmodified,True,correct,pending
+C,P13 v1.2,KPIL,eom_present,False,False,False,True,correct,pending
+C,P13 v1.2,KPIL,kam_credit_asset,True,True,True,True,correct,pending
+C,P13 v1.2,KPIL,loans_related_cr,1074.22,1074.22,1074.22,True,correct,pending
+C,P13 v1.2,KPIL,guarantees_related_cr,1423.03,1423.03,1423.03,True,correct,pending
+C,P13 v1.2,KPIL,audit_trail_exception,False,False,False,True,correct,pending

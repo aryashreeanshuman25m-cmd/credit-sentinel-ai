@@ -1,0 +1,11 @@
+doc_id,id,agency,date,url,statements_by,note
+P1,PNCINFRA,CARE,2026-08-17,https://www.careratings.com/upload/CompanyFiles/PR/202608140851_PNC_Infratech_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+P2,PNCINFRA,CARE,2026-04-02,https://www.careratings.com/upload/CompanyFiles/PR/202604120420_PNC_Infratech_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+D1,DBL,CRISIL,2025-07-18,https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/DilipBuildconLimited_July 18_ 2025_RR_371463.html,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+K1,KEC,CARE,2025-12-16,https://www.careratings.com/upload/CompanyFiles/PR/202512121246_KEC_International_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+K2,KEC,ICRA,2026-11-24,https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/147082,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+H1,HGINFRA,CARE,2026-09-03,https://www.careratings.com/upload/CompanyFiles/PR/202609160921_H.G._Infra_Engineering_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+N1,NCC,CARE,2025-12-26,https://www.careratings.com/upload/CompanyFiles/PR/202512161242_NCC_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+S1,SADBHAV,CARE,2021-10-07,https://www.careratings.com/upload/CompanyFiles/PR/07102021094856_Sadbhav_Engineering_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+X1,SIMPLEXINF,CARE,2021-12-02,https://www.careratings.com/upload/CompanyFiles/PR/02122021062552_Simplex_Infrastructures_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"
+G1,GAYAPROJ,CARE,2021-03-01,https://www.careratings.com/upload/CompanyFiles/PR/01032021062238_Gayatri_Projects_Limited.pdf,"web-fetch summariser (paraphrase, <=20 words)","statements are paraphrases, not quotations"

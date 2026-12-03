@@ -16,6 +16,18 @@ st.markdown(f"**Model version:** {config.weights()['model_version']}")
 st.subheader("Indicators and anchors")
 specs = config.indicator_specs()
 st.dataframe(pd.DataFrame(specs).T.reset_index(names="code"), hide_index=True, use_container_width=True)
+st.subheader("Back-test (summary basis, no look-ahead)")
+bt = load_csv("data/processed/backtest_metrics.csv")
+if bt is not None:
+    st.dataframe(bt, hide_index=True, use_container_width=True)
+st.subheader("AI reliability log")
+rl = load_csv("data/processed/ai_reliability_log.csv")
+if rl is not None:
+    st.dataframe(rl, hide_index=True, use_container_width=True)
+card = config.ROOT / "docs" / "model_card.md"
+if card.exists():
+    with st.expander("Model card"):
+        st.markdown(card.read_text(encoding="utf-8"))
 st.subheader("Refresh log")
 log = load_csv("data/processed/refresh_log.csv")
 if log is None:

@@ -27,14 +27,18 @@ from . import (
     ai_textflags,
     alerts,
     anomaly,
+    backtest,
+    calibration,
     clean,
     config,
     disclosure,
     forensic,
+    indicators,
     ingest_events,
     ingest_market,
     ingest_screener,
     ratios,
+    reliability,
     score_stage,
 )
 
@@ -49,18 +53,47 @@ STAGES = {
     "disclosure": disclosure.run,
     "anomaly": anomaly.run,
     "textflags": ai_textflags.run,
+    "indicators": indicators.run,
     "score": score_stage.run,
+    "backtest": backtest.run,
+    "calibration": calibration.run,
     "narrative": ai_memo.run,
+    "reliability": reliability.run,
     "alerts": alerts.run,
 }
 
 MODES = {
-    "daily": ["market", "score", "narrative", "alerts"],
-    "weekly": ["events", "textflags", "score", "narrative", "alerts"],
-    "results": ["fundamentals", "extract", "clean", "ratios", "forensic", "disclosure", "anomaly", "score", "narrative",
-                "alerts"],
+    "daily": ["market", "indicators", "score", "narrative", "reliability", "alerts"],
+    "weekly": ["events", "textflags", "indicators", "score", "narrative", "reliability", "alerts"],
+    "results": ["fundamentals", "extract", "clean", "ratios", "forensic", "disclosure", "anomaly", "textflags",
+                "indicators", "score", "backtest", "calibration", "narrative", "reliability", "alerts"],
 }
 MODES["full"] = list(dict.fromkeys(MODES["results"] + MODES["weekly"] + MODES["daily"]))
+
+
+LOG_COLUMNS = ["run_ts", "mode", "stage", "status", "note", "error", "as_of", "detail"]
+
+
+def append_log(path, results: list[dict], mode: str, ts: str) -> None:
+    """Append to the refresh log with a fixed column set (stage-specific fields go to `detail`).
+
+    Earlier versions appended each run's own columns, which left ragged rows that pandas could
+    not read; the old file is read leniently once and rewritten in the fixed layout."""
+    new = []
+    for r in results:
+        extra = {k: v for k, v in r.items() if k not in LOG_COLUMNS and k not in ("ts",)}
+        new.append({"run_ts": ts, "mode": mode, "stage": r.get("stage"), "status": r.get("status"),
+                    "note": r.get("note", ""), "error": r.get("error", ""), "as_of": r.get("as_of", ""),
+                    "detail": json.dumps(extra, default=str) if extra else ""})
+    old = pd.DataFrame(columns=LOG_COLUMNS)
+    if path.exists():
+        try:
+            old = pd.read_csv(path, engine="python", on_bad_lines="skip")
+            old = old[[c for c in LOG_COLUMNS if c in old.columns]]
+        except Exception:  # noqa: BLE001 - a corrupt log must never stop a refresh
+            old = pd.DataFrame(columns=LOG_COLUMNS)
+    out = pd.concat([old, pd.DataFrame(new)], ignore_index=True).reindex(columns=LOG_COLUMNS)
+    out.tail(2000).to_csv(path, index=False)
 
 
 def run(mode: str, skip: list[str] | None = None) -> list[dict]:
@@ -75,9 +108,8 @@ def run(mode: str, skip: list[str] | None = None) -> list[dict]:
         except Exception as exc:  # noqa: BLE001 - isolate stage failures
             results.append({"stage": name, "status": "error", "error": f"{type(exc).__name__}: {exc}"})
     ts = datetime.now(timezone.utc).isoformat()
-    log = pd.DataFrame([{**r, "mode": mode, "run_ts": ts} for r in results])
     log_path = config.PROCESSED_DIR / "refresh_log.csv"
-    log.to_csv(log_path, mode="a", header=not log_path.exists(), index=False)
+    append_log(log_path, results, mode, ts)
     fresh_path = config.PROCESSED_DIR / "freshness.json"
     fresh = json.loads(fresh_path.read_text()) if fresh_path.exists() else {}
     fresh[f"last_{mode}_run"] = ts

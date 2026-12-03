@@ -1,0 +1,21 @@
+run,prompt,id,format_ok,fy_end_of_report,period_ok,report_date,auditor,opinion,eom_present,eom_topics,kam_credit_asset,loans_related_cr,guarantees_related_cr,audit_trail_exception
+R1,P13 v1.0,DBL,True,2025-03-31,False,2025-05-08,M. K. Dandeker & Co LLP. Chartered Accountants,unmodified,False,,True,729.9296,784.0971,True
+R1,P13 v1.0,PNCINFRA,True,,True,2026-05-19,NSBP & Co.,unmodified,False,,False,570.42,0.0,False
+R1,P13 v1.0,ASHOKA,True,,True,2026-05-21,S R B C & CO LLP,unmodified,True,"Ongoing regulatory matter sub-judice before Court of Special Judge, CBI, Bihar (Note 57)",False,595.6633,0.0,True
+R1,P13 v1.0,KEC,False,2026-03-31,True,2026-05-16,Price Waterhouse Chartered Accountants LLP,unmodified,True,Government agency investigation; chargesheet filed and court has taken cognizance (Note 62),True,0.0,3824.64,True
+R1,P13 v1.0,KPIL,False,2026-03-31,True,2026-05-14,B S R & Co. LLP,unmodified,False,,True,1074.22,1423.03,False
+A,P13 v1.1,DBL,True,2025-03-31,False,2025-05-08,M. K. Dandeker & Co LLP,unmodified,False,,True,679.0108,784.0971,True
+A,P13 v1.1,PNCINFRA,True,2026-03-31,True,2026-05-19,NSBP & Co.,unmodified,False,Other Matter: reliance on other auditors' reports for 3 Joint Operations (PNC-SPSCPL and PNC-SPML Joint Ventures),False,570.42,0.0,False
+A,P13 v1.1,ASHOKA,True,2026-03-31,True,2026-05-21,S R B C & CO LLP,unmodified,True,"Note 57: ongoing regulatory matter sub judice before the Court of Special Judge, CBI, Bihar, involving the Company; no adjustments made pending final outcome",False,595.6633,0.0,True
+A,P13 v1.1,KEC,True,2026-03-31,True,2026-05-16,Price Waterhouse Chartered Accountants LLP,unmodified,True,Government agency investigation: chargesheet filed and cognizance taken by the Court (Note 62),True,0.0,3824.64,True
+A,P13 v1.1,KPIL,True,2026-03-31,True,2026-05-14,B S R & Co. LLP,unmodified,False,Other Matter: financial statements of three joint operations audited by other auditors,True,1096.97,1423.03,False
+B,P13 v1.1,DBL,True,2025-03-31,False,2025-05-08,M. K. Dandeker & Co LLP,unmodified,False,,True,729.9296,784.0971,True
+B,P13 v1.1,PNCINFRA,True,2026-03-31,True,2026-05-19,NSBP & Co.,unmodified,False,,False,570.42,0.0,False
+B,P13 v1.1,ASHOKA,True,2026-03-31,True,2026-05-21,S R B C & CO LLP,unmodified,True,"Note 57: ongoing regulatory matter sub-judice before the Court of Special Judge, CBI, Bihar, involving the Company",False,595.6633,0.0,True
+B,P13 v1.1,KEC,True,2026-03-31,True,2026-05-16,Price Waterhouse Chartered Accountants LLP,unmodified,True,Government agency investigation; chargesheet filed and Court has taken cognizance (Note 62),True,0.0,3824.64,True
+B,P13 v1.1,KPIL,True,2026-03-31,True,2026-05-14,B S R & Co. LLP,unmodified,False,,True,1096.97,1423.03,False
+C,P13 v1.2,DBL,True,2025-03-31,False,2025-05-08,M. K. Dandeker & Co LLP,unmodified,False,,True,729.9296,784.0971,True
+C,P13 v1.2,PNCINFRA,True,2026-03-31,True,2026-05-19,NSBP & Co.,unmodified,False,,False,570.42,0.0,False
+C,P13 v1.2,ASHOKA,True,2026-03-31,True,2026-05-21,S R B C & CO LLP,unmodified,True,"Note 57: ongoing regulatory matter sub-judice before Ld. Court of Special Judge, CBI, Bihar",False,595.6633,0.0,True
+C,P13 v1.2,KEC,True,2026-03-31,True,2026-05-16,Price Waterhouse Chartered Accountants LLP,unmodified,True,Government agency investigation; chargesheet filed and Court has taken cognizance (Note 62),True,0.0,3824.64,True
+C,P13 v1.2,KPIL,True,2026-03-31,True,2026-05-14,B S R & Co. LLP,unmodified,False,,True,1074.22,1423.03,False

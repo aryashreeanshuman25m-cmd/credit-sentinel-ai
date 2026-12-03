@@ -1,0 +1,21 @@
+{
+ "model_route": "Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",
+ "insights": [
+  {"text": "Leverage drives the score: net debt / EBITDA (TTM) is 5.613x [LS1] and EBIT interest cover only 1.25x [LS2], both scored at maximum risk.", "pillar": "LS", "severity": "high", "fields": ["LS1", "LS2"]},
+  {"text": "Core operating PBT was Rs 65 Cr [core_operating_pbt_fy26] of Rs 1,461 Cr PBT [pbt_fy26]; exceptional items supplied 60.3% [exceptional_share_of_pbt_fy26].", "pillar": "EQ", "severity": "high", "fields": ["core_operating_pbt_fy26", "pbt_fy26", "exceptional_share_of_pbt_fy26"]},
+  {"text": "The H1 FY27 filing shows operating cash flow of Rs -2,088.5 Cr [cfo_h1_fy27]; trade receivables rose by Rs 2,712.1 Cr [receivables_change_h1] since March.", "pillar": "CF", "severity": "high", "fields": ["cfo_h1_fy27", "receivables_change_h1"]},
+  {"text": "Collections are slowing: receivable stretch is 43.5% [FR1] and DSO including contract assets moved up from 85.4 to 132.2 days [dso_incl_contract_assets_days_fy26].", "pillar": "FR", "severity": "medium", "fields": ["FR1", "dso_incl_contract_assets_days_fy25", "dso_incl_contract_assets_days_fy26"]},
+  {"text": "Mitigants: CRISIL A / Stable reaffirmed in November 2026 [latest_rating], an unmodified audit opinion [disclosure.opinion] and Altman Z'' of 3.211 [LS4].", "pillar": "OPP", "severity": "low", "fields": ["latest_rating", "disclosure.opinion", "LS4"]}
+ ],
+ "investigate": [
+  {"item": "Reversal of operating cash flow in H1 FY27", "evidence_to_request": "Half-year cash-flow bridge and the largest receivable and contract-asset balances with ageing beyond 180 days."},
+  {"item": "Earnings without one-off gains", "evidence_to_request": "Project-wise EBITDA and a schedule of FY26 exceptional gains and other income with the related cash receipts."},
+  {"item": "Debt build-up after March 2026", "evidence_to_request": "Debt maturity profile for the next four quarters, drawn versus sanctioned working-capital limits, and use of InvIT monetisation proceeds."}
+ ],
+ "covenants": [
+  {"id": "COV_LEV", "rationale": "Net debt / EBITDA at most 3.0x, tested half-yearly, against 5.613x now [LS1]."},
+  {"id": "COV_COVERAGE", "rationale": "ICR at least 3.0x and DSCR at least 1.3x, against EBIT cover of 1.25x [LS2] and cash DSCR of 1.21x [cash_dscr_fy26]."},
+  {"id": "COV_PROCEEDS", "rationale": "At least 50% of monetisation proceeds to debt reduction, given exceptional items of Rs 880.5 Cr [exceptional_items_fy26]."}
+ ],
+ "memo": "Dilip Buildcon's CDPS is 47.72 [cdps], in the Moderate band [band] with a Stable trajectory [trajectory]. Leverage and earnings quality drive the score: net debt / EBITDA (TTM) is 5.613x [LS1], EBIT interest cover 1.25x [LS2], and core operating PBT was Rs 65 Cr [core_operating_pbt_fy26] of Rs 1,461 Cr PBT [pbt_fy26]. The H1 FY27 filing, not yet in the score, shows operating cash flow of Rs -2,088.5 Cr [cfo_h1_fy27] and borrowings of Rs 9,702 Cr [borrowings_sep26]. Mitigants are the CRISIL A / Stable rating [latest_rating], an unmodified audit opinion and promoter pledge of 14.2% [MK3]. Recommendation: Renew; enhance only with conditions [decision.action], hold BG headroom case by case, quarterly review, plus an event-driven review of the H1 FY27 cash-flow reversal."
+}

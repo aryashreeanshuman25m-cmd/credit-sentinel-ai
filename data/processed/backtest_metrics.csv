@@ -1,0 +1,5 @@
+model,events_scored,hits,hit_rate,median_lead_days,control_firm_years,false_alarms,false_alarm_rate,auc,positives,negatives
+CDPS (frozen v1.0),6,5,0.8333,419.0,36,2,0.0556,0.8657,12,36
+"Altman Z'' alone (distress zone, bias-adjusted)",6,1,0.1667,302.0,36,0,0.0,0.9097,12,36
+Ohlson O probability alone (>= 0.50),6,5,0.8333,1264.0,33,2,0.0606,0.9256,11,33
+Beneish M alone (>= -1.78),6,1,0.1667,471.0,32,6,0.1875,0.267,11,32

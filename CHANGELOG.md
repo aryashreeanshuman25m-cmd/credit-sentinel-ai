@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0 — 4 Dec 2026 (Phase 5: AI modules and CDPS model v1.0)
+- **Model v1.0.0 frozen** (`config/weights.yaml`): weights EQ 20 / CF 20 / LS 30 / FR 20 / MK 10 (expert baseline kept for audit), solvency floor (LS pillar ≥ 65 → CDPS ≥ 56), anchors LS5 0.20/0.60 and FR4 on Benford MAD excess. `docs/model_card.md` v1.0.
+- A1 `pipeline/ai_extract.py`: page reader (pdfplumber or pypdf), prompt P13 v1.2, deterministic normalisation (units, related-party sums, EoM vs Other Matter, credit-asset KAM rule), period guard, 30-field evaluation (`a1_accuracy.csv`, `a1_summary.csv`); stored runs in `data/raw/ai/a1_runs.jsonl`.
+- A2 `pipeline/ai_textflags.py`: nine-category taxonomy, prompt P12, lexicon baseline and cross-check queue, 70-statement corpus with analyst labels (`data/raw/ai/a2_*`), evaluation and per-company signals.
+- A3 `pipeline/anomaly.py`: risk-oriented Isolation Forest plus robust z-scores on the quarterly panel (FR8) and an expanding-window annual version for the back-test.
+- A4 `pipeline/indicators.py` (28-indicator snapshot: TTM for Q indicators, MK1–MK5 from prices or the dated market register, rating and event rubrics) and `pipeline/score_stage.py` (knock-outs incl. analyst decisions in `data/raw/ko_decisions.csv`, contributions, top drivers, covenants, trajectory, annual history `cdps_annual.csv`).
+- 5.5 `pipeline/calibration.py`, 5.6 `pipeline/backtest.py`: entropy and candidate weights, floor grid, leave-one-event-out, ±5 pp sensitivity; back-test hit rate 5/6, median lead 419 days, false alarms 2/36, AUC 0.87.
+- A5 `pipeline/ai_memo.py` (facts JSON, prompt P16 v1.0, template fallback) and A6 `pipeline/guard.py` + `pipeline/reliability.py` (numeric, direction, library, dual-run checks; `ai_reliability_log.csv`). Guard fix: a plain number no longer matches 100 × a fact.
+- `pipeline/run_pipeline.py`: new stages (indicators, backtest, calibration, reliability); refresh log rewritten with a fixed column set (ragged rows from earlier runs broke the Methodology page).
+- Dashboard: cockpit shows verified AI insights and top drivers; Decision Desk shows the stance and memo download; Methodology shows back-test, reliability log and model card.
+- `tests/test_phase5.py` adds 22 tests (72 total). Workbook v2: 212 Phase 5 cells Python = Excel.
+
 ## 0.4.0 — 3 Dec 2026 (Phase 4: analysis and forensic models)
 - `pipeline/ratios.py` (steps 4.1–4.4): common-size statements, YoY and 3/5-year CAGR, QoQ/YoY quarterly growth, credit ratio suite (liquidity, solvency, coverage, efficiency, ROCE and DuPont decomposition), EBITDA→CFO bridge, FCF, CFO volatility, PBT bridge (core operating vs ordinary other income vs exceptional), 71 rule-based flags.
 - `pipeline/forensic.py` (steps 4.5–4.7): Beneish M (8 variables), Altman Z'', Ohlson O (India-adapted SIZE), Piotroski F, Dechow F (Model 1), Montier C, Benford first-digit test with size-adjusted MAD and simulated p-value; detail (S&P) and summary (Screener) bases; summary-basis models for the 8 back-test firms (`models_validation.csv`).

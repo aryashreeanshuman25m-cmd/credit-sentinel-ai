@@ -1,0 +1,8 @@
+event,firm,event_date,last_fy_before,value,band,hit,first_flag_fy,lead_days,prior_fy_value,note
+DBL_FY22,DBL,2022-04-02,FY21,56.0,Elevated,True,FY19,1038.0,56.0,
+GAYAPROJ,GAYAPROJ,2019-11-15,FY19,35.43,Moderate,False,,,45.15,
+SIMPLEXINF,SIMPLEXINF,2019-12-11,FY19,56.0,Elevated,True,FY19,195.0,37.68,
+SADBHAV,SADBHAV,2022-09-13,FY22,56.0,Elevated,True,FY21,471.0,58.07,
+HCC,HCC,2020-03-27,FY19,56.0,Elevated,True,FY19,302.0,33.91,
+JPASSOCIAT,JPASSOCIAT,2015-07-23,FY15,56.13,Elevated,True,FY14,419.0,81.37,
+PUNJLLOYD,PUNJLLOYD,2014-08-13,,,,,,,,no data before event

@@ -1,0 +1,9 @@
+id,documents,latest_document,statements,red_flags,tone,neg_LIQ,neg_DSV,neg_WCR,neg_LEV,neg_GOV,neg_EXE,neg_GRP,neg_PRO,neg_OTH,governance_red_flags,governance_evidence
+DBL,1,2025-07-18,7,4,-0.143,0,0,1,0,0,1,0,1,1,0,
+GAYAPROJ,1,2021-03-01,7,4,-0.333,0,1,0,2,0,0,1,0,0,0,
+HGINFRA,1,2026-09-03,7,3,0.0,0,0,1,1,0,0,0,1,0,0,
+KEC,2,2026-11-24,14,6,0.077,0,0,2,2,1,0,0,1,0,1,K1-7
+NCC,1,2025-12-26,7,3,0.143,1,0,1,1,0,0,0,0,0,0,
+PNCINFRA,2,2026-08-17,14,7,-0.167,0,0,1,1,1,3,1,0,0,1,P1-2
+SADBHAV,1,2021-10-07,7,5,-0.429,1,0,1,1,0,2,0,0,0,0,
+SIMPLEXINF,1,2021-12-02,7,5,-0.429,2,2,0,0,1,0,0,0,0,1,X1-1

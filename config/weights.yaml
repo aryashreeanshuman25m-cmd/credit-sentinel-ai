@@ -1,12 +1,26 @@
 # CDPS aggregation rules (Guideline §4.4–4.7)
-model_version: "0.1.0-design"   # becomes 1.0 at Tracker step 5.9 (model freeze)
+model_version: "1.0.0"          # frozen at Tracker step 5.9 on 3 Dec 2026 (see docs/model_card.md)
+frozen_on: "2026-12-03"
 
-pillar_weights:      # baseline expert weights; calibration in step 5.5
-  EQ: 0.25
-  CF: 0.25
-  LS: 0.20
+pillar_weights:      # calibrated in step 5.5 (decision C2); expert baseline kept below for audit
+  EQ: 0.20
+  CF: 0.20
+  LS: 0.30
   FR: 0.20
   MK: 0.10
+
+calibration:         # Tracker step 5.5; evidence in data/processed/calibration_*.csv
+  expert_baseline: {EQ: 0.25, CF: 0.25, LS: 0.20, FR: 0.20, MK: 0.10}
+  decision_rule: "Replace the baseline only if back-test AUC rises and the false-alarm rate does not; state the rationale; check label-tuned parameters with leave-one-event-out."
+  C1: "FR4 scored on the excess of Benford MAD over its expected value at sample size n (anchors 0.000 -> 0.009)"
+  C2: "Pillar weights tilted to Leverage & Solvency (20 -> 30%); EQ and CF 25 -> 20%. Entropy weights rejected (lower AUC, more false alarms)."
+  C3: "Solvency floor: CDPS at least 56 (Elevated) when the LS pillar is 65 or more"
+  C4: "LS5 Ohlson anchors 0.10/0.50 -> 0.20/0.60 (EPC balance sheets carry structurally high TL/TA)"
+
+solvency_floor:      # calibration C3 (weakest-link cap, as in rating methodologies)
+  pillar: LS
+  threshold: 65
+  floor: 56
 
 peer_blend:
   absolute_share: 0.7

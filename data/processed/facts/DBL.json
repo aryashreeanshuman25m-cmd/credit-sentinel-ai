@@ -1,0 +1,346 @@
+{
+  "company": "Dilip Buildcon Ltd",
+  "id": "DBL",
+  "as_of": "2026-12-04",
+  "basis": "consolidated, Rs crore",
+  "model_version": "1.0.0",
+  "cdps": 47.72,
+  "band": "Moderate",
+  "previous_cdps": 44.15,
+  "cdps_change": 3.57,
+  "trajectory": "Stable",
+  "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
+  "decision": {
+    "applied_band": "Moderate",
+    "action": "Renew; enhance only with conditions",
+    "limit_stance": "Hold; BG headroom case by case",
+    "pricing": "+25-50 bps",
+    "monitoring": "Quarterly review"
+  },
+  "pillars": {
+    "EQ": 45.9,
+    "CF": 54.5,
+    "LS": 53.6,
+    "FR": 48.0,
+    "MK": 19.6
+  },
+  "knock_outs": [],
+  "top_drivers": [
+    {
+      "code": "LS1",
+      "name": "Net debt / EBITDA (TTM)",
+      "value": 5.613,
+      "score": 100.0,
+      "points_added": 5.0
+    },
+    {
+      "code": "LS2",
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 1.25,
+      "score": 100.0,
+      "points_added": 5.0
+    },
+    {
+      "code": "EQ4",
+      "name": "Non-operating share of PBT",
+      "value": 0.775,
+      "score": 92.5,
+      "points_added": 4.62
+    }
+  ],
+  "selected_covenants": [
+    "COV_LEV",
+    "COV_COVERAGE",
+    "COV_PROCEEDS"
+  ],
+  "indicators": {
+    "EQ1": {
+      "name": "CFO / PAT (3-yr cumulative)",
+      "value": 0.99,
+      "score": 16.0
+    },
+    "EQ2": {
+      "name": "Sloan accruals ((PAT - CFO) / avg TA)",
+      "value": 0.01,
+      "score": 43.0
+    },
+    "EQ3": {
+      "name": "Beneish M-score (8-variable)",
+      "value": -2.177,
+      "score": 32.3
+    },
+    "EQ4": {
+      "name": "Non-operating share of PBT",
+      "value": 0.775,
+      "score": 92.5
+    },
+    "CF1": {
+      "name": "CFO / EBITDA (3-yr avg)",
+      "value": 0.452,
+      "score": 55.6
+    },
+    "CF2": {
+      "name": "FCF margin",
+      "value": 0.138,
+      "score": 7.5
+    },
+    "CF3": {
+      "name": "Cash conversion cycle incl. contract assets (days)",
+      "value": 167.5,
+      "score": 85.2
+    },
+    "CF4": {
+      "name": "Change in NWC days",
+      "value": 60.293,
+      "score": 85.0
+    },
+    "CF5": {
+      "name": "CFO volatility (CoV, 5 yrs)",
+      "value": 0.716,
+      "score": 39.3
+    },
+    "LS1": {
+      "name": "Net debt / EBITDA (TTM)",
+      "value": 5.613,
+      "score": 100.0
+    },
+    "LS2": {
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 1.25,
+      "score": 100.0
+    },
+    "LS3": {
+      "name": "Cash DSCR",
+      "value": 1.207,
+      "score": 73.2
+    },
+    "LS4": {
+      "name": "Altman Z'' (emerging market)",
+      "value": 3.211,
+      "score": 0.0
+    },
+    "LS5": {
+      "name": "Ohlson O-score probability",
+      "value": 0.293,
+      "score": 23.2
+    },
+    "LS6": {
+      "name": "Piotroski F-score",
+      "value": 6.0,
+      "score": 25.0
+    },
+    "FR1": {
+      "name": "Receivable stretch (receivables+contract assets growth - revenue growth)",
+      "value": 0.435,
+      "score": 85.0
+    },
+    "FR2": {
+      "name": "Montier C-score",
+      "value": 4.0,
+      "score": 75.0
+    },
+    "FR3": {
+      "name": "Dechow F-score",
+      "value": 1.35,
+      "score": 24.2
+    },
+    "FR4": {
+      "name": "Benford first-digit MAD excess over expected",
+      "value": 0.002,
+      "score": 27.0
+    },
+    "FR5": {
+      "name": "Related-party intensity (/ net worth)",
+      "value": 0.223,
+      "score": 36.4
+    },
+    "FR6": {
+      "name": "Contingent liabilities (/ net worth)",
+      "value": 0.217,
+      "score": 22.5
+    },
+    "FR7": {
+      "name": "Audit and disclosure signal (rubric 0/25/50/75/100)",
+      "value": 25.0,
+      "score": 25.0
+    },
+    "FR8": {
+      "name": "AI anomaly score (Isolation Forest percentile)",
+      "value": 0.9,
+      "score": 88.9
+    },
+    "MK1": {
+      "name": "12-month excess return vs Nifty Infra",
+      "value": -0.129,
+      "score": 30.1
+    },
+    "MK2": {
+      "name": "12-month max drawdown",
+      "value": -0.209,
+      "score": 19.3
+    },
+    "MK3": {
+      "name": "Promoter pledge (% of promoter shares)",
+      "value": 0.142,
+      "score": 28.3
+    },
+    "MK4": {
+      "name": "Rating action signal (0/20/60/80/100)",
+      "value": 20.0,
+      "score": 20.0
+    },
+    "MK5": {
+      "name": "Governance / regulatory event signal (0/30/100)",
+      "value": 0.0,
+      "score": 0.0
+    }
+  },
+  "financials": {
+    "revenue_fy25": 11317.0,
+    "pat_fy25": 840.0,
+    "cfo_fy25": 131.0,
+    "ebitda_fy25": 2159.0,
+    "dso_incl_contract_assets_days_fy25": 85.4,
+    "net_debt_fy25": 8370.0,
+    "borrowings_fy25": 9525.0,
+    "revenue_fy26": 8984.0,
+    "pat_fy26": 1398.0,
+    "cfo_fy26": 1204.0,
+    "ebitda_fy26": 1766.0,
+    "dso_incl_contract_assets_days_fy26": 132.2,
+    "net_debt_fy26": 7665.1,
+    "borrowings_fy26": 8041.0,
+    "revenue_change_fy26": -0.206,
+    "nd_ebitda_fy26": 4.34,
+    "icr_ebit_fy26": 1.05,
+    "cash_dscr_fy26": 1.21,
+    "core_share_of_pbt_fy26": 0.044,
+    "exceptional_share_of_pbt_fy26": 0.603,
+    "other_income_share_of_pbt_fy26": 0.353,
+    "pbt_fy26": 1461.0,
+    "core_operating_pbt_fy26": 65.0,
+    "exceptional_items_fy26": 880.5,
+    "other_income_ordinary_fy26": 515.5,
+    "finance_cost_fy26": 1403.0
+  },
+  "post_period": {
+    "period": "H1 FY27 (six months to 30-Sep-2026, filed)",
+    "cfo_h1_fy27": -2088.5,
+    "trade_receivables_mar26": 3443.7,
+    "trade_receivables_sep26": 6155.8,
+    "borrowings_mar26": 8041.4,
+    "borrowings_sep26": 9702.0,
+    "pat_h1_fy27": 228.9,
+    "receivables_change_h1": 2712.1,
+    "borrowings_change_h1": 1660.6
+  },
+  "anomaly": {
+    "percentile": 0.9,
+    "quarter": "2026-09-30",
+    "top_contributors": "Other income share of PBT (TTM) (z +3.4); Net debt / EBITDA (TTM) (z +2.2); EBIT / finance cost (TTM) (z +1.5)"
+  },
+  "text_red_flags": [
+    {
+      "sid": "D1-3",
+      "date": "2025-07-18",
+      "category": "EXE",
+      "statement": "Order book fell to Rs 14,923 crore as of March 31, 2025, limiting medium-term revenue visibility."
+    },
+    {
+      "sid": "D1-5",
+      "date": "2025-07-18",
+      "category": "WCR",
+      "statement": "Gross current assets stood at 285 days on March 31, 2025, and are expected to stay above 250 days."
+    },
+    {
+      "sid": "D1-6",
+      "date": "2025-07-18",
+      "category": "PRO",
+      "statement": "Operating margin fell to 10.2% in fiscal 2025, and interest cover is expected to stay below 3.0 times."
+    },
+    {
+      "sid": "D1-7",
+      "date": "2025-07-18",
+      "category": "OTH",
+      "statement": "Capex-intensive model, construction cyclicality and intense road-segment competition weigh on the credit profile."
+    }
+  ],
+  "disclosure": {
+    "auditor": "M. K. Dandeker & Co LLP",
+    "opinion": "unmodified",
+    "emphasis_of_matter": "none",
+    "audit_signal_FR7": 25.0,
+    "audit_trail_exception": "yes"
+  },
+  "latest_rating": "CRISIL A / Stable (reaffirmed; amount enhanced, 2026-11-26)",
+  "covenant_library": [
+    {
+      "id": "COV_LEV",
+      "name": "Net debt / EBITDA",
+      "threshold": "<= 3.0x, tested half-yearly",
+      "drivers": [
+        "LS1"
+      ]
+    },
+    {
+      "id": "COV_COVERAGE",
+      "name": "Interest coverage and cash DSCR",
+      "threshold": "ICR >= 3.0x; DSCR >= 1.3x",
+      "drivers": [
+        "LS2",
+        "LS3"
+      ]
+    },
+    {
+      "id": "COV_AGEING",
+      "name": "Receivable and contract-asset ageing",
+      "threshold": "Over 180 days <= 20% of total; quarterly ageing report",
+      "drivers": [
+        "CF3",
+        "FR1"
+      ]
+    },
+    {
+      "id": "COV_CASH",
+      "name": "Cash conversion",
+      "threshold": "Rolling 12-month CFO / EBITDA >= 50%",
+      "drivers": [
+        "CF1"
+      ]
+    },
+    {
+      "id": "COV_RPT",
+      "name": "Exposure to SPVs and related parties",
+      "threshold": "Investments, loans and guarantees <= 25% of net worth without lender consent",
+      "drivers": [
+        "FR5",
+        "FR6"
+      ]
+    },
+    {
+      "id": "COV_PROCEEDS",
+      "name": "Use of monetisation proceeds",
+      "threshold": "At least 50% applied to debt reduction",
+      "drivers": [
+        "EQ4"
+      ]
+    },
+    {
+      "id": "COV_PLEDGE",
+      "name": "Promoter pledge and change of control",
+      "threshold": "Pledge cap; change of control needs lender consent",
+      "drivers": [
+        "MK3"
+      ]
+    },
+    {
+      "id": "COV_RATING",
+      "name": "Rating trigger",
+      "threshold": "One-notch downgrade -> +25 bps; sub-IG -> review / event of default",
+      "drivers": [
+        "MK4"
+      ]
+    }
+  ],
+  "pricing_note": "Pricing ranges are illustrative and subject to the lender's pricing policy."
+}

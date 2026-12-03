@@ -43,9 +43,12 @@ def percentile_risk(value: float | None, peers: list[float], good: float, bad: f
     return 100.0 * (safer + 0.5 * ties) / len(vals)
 
 
-def indicator_score(code: str, value: float | None, peers: list[float] | None = None) -> float | None:
-    """Final 0-100 score for one indicator, applying the 70/30 peer blend where configured."""
-    spec = config.indicator_specs()[code]
+def indicator_score(code: str, value: float | None, peers: list[float] | None = None,
+                    specs: dict | None = None) -> float | None:
+    """Final 0-100 score for one indicator, applying the 70/30 peer blend where configured.
+
+    `specs` overrides the anchors in config/anchors.yaml (used by calibration experiments)."""
+    spec = (specs or config.indicator_specs())[code]
     absolute = anchor_score(value, spec["good"], spec["bad"])
     if absolute is None or not spec.get("peer_blend") or not peers:
         return absolute
@@ -118,9 +121,23 @@ class CDPSResult:
     knock_outs: list[str]
 
 
-def compute_cdps(indicator_scores: dict[str, float | None], active_knock_outs: list[str] | None = None) -> CDPSResult:
-    """Aggregate indicator scores into the final CDPS for one company-period."""
-    w = config.weights()["pillar_weights"]
+def solvency_floor(pillars: dict[str, PillarResult], rule: dict | None) -> int:
+    """Floor from the solvency rule (calibration C3): a weak Leverage & Solvency pillar alone puts
+    the borrower at least in the Elevated band, as rating methodologies cap a rating for weak
+    leverage and coverage regardless of other factors."""
+    if not rule:
+        return 0
+    r = pillars.get(rule["pillar"])
+    return rule["floor"] if r is not None and r.score is not None and r.score >= rule["threshold"] else 0
+
+
+def compute_cdps(indicator_scores: dict[str, float | None], active_knock_outs: list[str] | None = None,
+                 pillar_weights: dict[str, float] | None = None, floor_rule: dict | None | str = "config") -> CDPSResult:
+    """Aggregate indicator scores into the final CDPS for one company-period.
+
+    `pillar_weights` overrides config/weights.yaml (used by calibration and sensitivity runs);
+    `floor_rule=None` switches the solvency floor off (calibration experiments)."""
+    w = pillar_weights or config.weights()["pillar_weights"]
     pillars = {p: pillar_score(p, indicator_scores) for p in w}
     avail = {p: r.score for p, r in pillars.items() if r.score is not None}
     if not avail:
@@ -131,7 +148,11 @@ def compute_cdps(indicator_scores: dict[str, float | None], active_knock_outs: l
     base = sum(contributions.values())
     add = convergence_add_on({p: r.score for p, r in pillars.items()})
     kos = active_knock_outs or []
-    floor = knock_out_floor(kos)
+    rule = config.weights().get("solvency_floor") if floor_rule == "config" else floor_rule
+    sf = solvency_floor(pillars, rule)
+    floor = max(knock_out_floor(kos), sf)
+    if sf and sf >= knock_out_floor(kos) and base + add < sf:
+        kos = kos + ["SF"]
     final = min(100.0, max(base + add, floor))
     return CDPSResult(round(base, 2), add, floor, round(final, 2), band(final), pillars,
                       {p: round(v, 2) for p, v in contributions.items()}, kos)
@@ -148,3 +169,27 @@ def decision(result_band: str, trajectory_label: str, knock_outs: list[str]) -> 
     applied = order[idx]
     return {"applied_band": applied, **config.weights()["decision_matrix"][applied],
             "note": config.weights()["pricing_disclaimer"]}
+
+
+def indicator_contributions(res: CDPSResult, pillar_weights: dict[str, float] | None = None) -> dict[str, float]:
+    """Points each indicator adds to the base CDPS: pillar weight (re-normalised over available pillars)
+    times the indicator score, divided by the number of scored indicators in that pillar.
+    The contributions sum to `res.base`."""
+    w = pillar_weights or config.weights()["pillar_weights"]
+    avail = {p: r for p, r in res.pillars.items() if r.score is not None}
+    total_w = sum(w[p] for p in avail)
+    out: dict[str, float] = {}
+    for p, r in avail.items():
+        scored = {c: v for c, v in r.indicator_scores.items() if v is not None}
+        for c, v in scored.items():
+            out[c] = w[p] / total_w * v / len(scored)
+    return out
+
+
+def top_drivers(contrib: dict[str, float], k: int = 3) -> list[str]:
+    return [c for c, _ in sorted(contrib.items(), key=lambda kv: kv[1], reverse=True)[:k]]
+
+
+def covenants_for(drivers: list[str]) -> list[dict]:
+    """Covenants from config/covenants.yaml whose driver indicators include any of `drivers`."""
+    return [c for c in config.covenants()["covenants"] if set(c["drivers"]) & set(drivers)]

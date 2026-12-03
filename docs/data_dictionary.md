@@ -151,3 +151,26 @@ A1 receivables include contract assets · A1b non-current receivables separated 
 | D3 | FR6 | consolidated contingent liabilities (vendor series whose net worth ties to the panel) ÷ net worth; standalone kept as sensitivity |
 
 Benford note: with a few hundred statement lines the MAD expected under a perfect Benford distribution is about 0.012, so the fixed Nigrini bands (0.006 / 0.015) overstate nonconformity; benford_summary.csv reports the expected MAD and a simulated p-value, and step 5.5 should score FR4 on excess MAD.
+
+
+## 7. Phase 5 outputs (data/processed unless stated)
+
+| File | Grain | Content |
+|---|---|---|
+| `indicators_latest.csv` | company × indicator (140) | value, period, source, as_of — the CDPS input |
+| `indicators_annual.csv` | company × FY × indicator | detail-basis history FY22–FY26 (no look-ahead) |
+| `knockouts.csv` | active knock-out | rule, reason, source (rules or analyst decision) |
+| `cdps_latest.csv` | company | CDPS, base, add-on, floor, band, previous, trajectory, decision fields, pillars, coverage, contributions, knock-outs, top drivers, covenants |
+| `cdps_indicators.csv` | company × indicator | value, absolute score, peer percentile, final score, points added |
+| `cdps_annual.csv` | company × FY | CDPS history FY22–FY26 |
+| `anomalies.csv`, `anomaly_latest.csv` | company × quarter | Isolation Forest score and percentile (risk-oriented and two-sided), robust z by feature, top contributors; FR8 |
+| `text_flags.csv`, `textflags_eval.csv`, `textflags_company.csv` | statement / system / company | A2 labels (gold, LLM runs, lexicon), metrics, red flags by category, tone |
+| `extraction_results.csv`, `a1_accuracy.csv`, `a1_summary.csv` | run × company / field | A1 normalised records, field outcomes, accuracy and agreement |
+| `backtest_indicators.csv`, `backtest_scores.csv`, `backtest_events.csv`, `backtest_metrics.csv` | firm-year / event | back-test inputs, CDPS, hits and lead times, model comparison |
+| `calibration_*.csv` | candidate / threshold / company | entropy weights, candidates, floor grid, leave-one-event-out, sensitivity |
+| `facts/<ID>.json`, `narratives.json`, `a5_guard.csv` | company | facts for the memo agent, published narrative and its status, guard results |
+| `ai_reliability_log.csv` | check | every AI reliability check with analyst sign-off status |
+| `data/history/cdps_<date>.csv` | company | dated CDPS snapshot (trajectory, alerts) |
+| `data/raw/market_returns.csv` | company | dated 12-month return, index return and 52-week drawdown (fallback for MK1/MK2) |
+| `data/raw/ko_decisions.csv` | decision | analyst knock-out decisions (KO4 PNC active; KEC not active) |
+| `data/raw/ai/` | — | stored AI runs (A1 jsonl, A2 corpus and runs, A5 memo runs) and `signoff.csv` (to be filled by the analyst) |

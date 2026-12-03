@@ -1,0 +1,6 @@
+run,prompt,fields,fields_accepted,rejected_by_period_guard,raw_llm_accuracy_accepted,guarded_accuracy_accepted,guarded_accuracy_all30,schema_compliance,dual_run_agreement,disagreements
+R1,P13 v1.0,30,24.0,6.0,1.0,1.0,0.8,0.6,,
+A,P13 v1.1,30,24.0,6.0,0.875,0.9583,0.7667,1.0,,
+B,P13 v1.1,30,24.0,6.0,0.9583,0.9583,0.7667,1.0,,
+C,P13 v1.2,30,24.0,6.0,1.0,1.0,0.8,1.0,,
+A vs B,P13 v1.1,30,,,,,,,0.9667,DBL.loans_related_cr

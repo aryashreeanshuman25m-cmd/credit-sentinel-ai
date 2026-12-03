@@ -1,0 +1,10 @@
+candidate,ls5_anchors,floor,w_EQ,w_CF,w_LS,w_FR,w_MK,events_scored,hits,hit_rate,median_lead_days,control_firm_years,false_alarms,false_alarm_rate,auc
+Expert baseline,LS5 0.10/0.50,none,0.25,0.25,0.2,0.2,0.1,6,0,0.0,,36,3,0.0833,0.7106
+Expert baseline,LS5 0.20/0.60,none,0.25,0.25,0.2,0.2,0.1,6,0,0.0,,36,3,0.0833,0.7153
+Equal,LS5 0.10/0.50,none,0.2,0.2,0.2,0.2,0.2,6,0,0.0,,36,3,0.0833,0.7477
+Equal,LS5 0.20/0.60,none,0.2,0.2,0.2,0.2,0.2,6,0,0.0,,36,3,0.0833,0.75
+Entropy,LS5 0.10/0.50,none,0.3077,0.1548,0.1756,0.2619,0.1,6,0,0.0,,36,6,0.1667,0.6713
+Entropy,LS5 0.20/0.60,none,0.3077,0.1548,0.1756,0.2619,0.1,6,0,0.0,,36,6,0.1667,0.6759
+Leverage tilt (adopted),LS5 0.10/0.50,none,0.2,0.2,0.3,0.2,0.1,6,1,0.1667,419.0,36,2,0.0556,0.8032
+Leverage tilt (adopted),LS5 0.20/0.60,none,0.2,0.2,0.3,0.2,0.1,6,1,0.1667,419.0,36,2,0.0556,0.8125
+Leverage tilt + solvency floor 65 (frozen v1.0),LS5 0.20/0.60,65,0.2,0.2,0.3,0.2,0.1,6,5,0.8333,419.0,36,2,0.0556,0.8657

@@ -1,0 +1,356 @@
+{
+  "company": "KEC International Ltd",
+  "id": "KEC",
+  "as_of": "2026-12-04",
+  "basis": "consolidated, Rs crore",
+  "model_version": "1.0.0",
+  "cdps": 70.36,
+  "band": "Elevated",
+  "previous_cdps": 47.44,
+  "cdps_change": 22.92,
+  "trajectory": "Deteriorating",
+  "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
+  "decision": {
+    "applied_band": "High",
+    "action": "Reduce / exit; seek additional security",
+    "limit_stance": "Reduce; no new BGs without cash margin",
+    "pricing": "+100-200 bps if retained",
+    "monitoring": "Fortnightly; EWS escalation; forensic review per bank policy"
+  },
+  "pillars": {
+    "EQ": 49.0,
+    "CF": 78.2,
+    "LS": 72.1,
+    "FR": 66.5,
+    "MK": 50.0
+  },
+  "knock_outs": [],
+  "top_drivers": [
+    {
+      "code": "EQ1",
+      "name": "CFO / PAT (3-yr cumulative)",
+      "value": 0.207,
+      "score": 100.0,
+      "points_added": 5.0
+    },
+    {
+      "code": "LS3",
+      "name": "Cash DSCR",
+      "value": 0.315,
+      "score": 100.0,
+      "points_added": 5.0
+    },
+    {
+      "code": "LS2",
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 1.774,
+      "score": 87.0,
+      "points_added": 4.35
+    }
+  ],
+  "selected_covenants": [
+    "COV_COVERAGE"
+  ],
+  "indicators": {
+    "EQ1": {
+      "name": "CFO / PAT (3-yr cumulative)",
+      "value": 0.207,
+      "score": 100.0
+    },
+    "EQ2": {
+      "name": "Sloan accruals ((PAT - CFO) / avg TA)",
+      "value": 0.043,
+      "score": 65.9
+    },
+    "EQ3": {
+      "name": "Beneish M-score (8-variable)",
+      "value": -2.2,
+      "score": 30.0
+    },
+    "EQ4": {
+      "name": "Non-operating share of PBT",
+      "value": 0.015,
+      "score": 0.0
+    },
+    "CF1": {
+      "name": "CFO / EBITDA (3-yr avg)",
+      "value": 0.072,
+      "score": 100.0
+    },
+    "CF2": {
+      "name": "FCF margin",
+      "value": -0.029,
+      "score": 85.6
+    },
+    "CF3": {
+      "name": "Cash conversion cycle incl. contract assets (days)",
+      "value": 144.573,
+      "score": 56.8
+    },
+    "CF4": {
+      "name": "Change in NWC days",
+      "value": 31.302,
+      "score": 56.2
+    },
+    "CF5": {
+      "name": "CFO volatility (CoV, 5 yrs)",
+      "value": 3.5,
+      "score": 92.5
+    },
+    "LS1": {
+      "name": "Net debt / EBITDA (TTM)",
+      "value": 4.092,
+      "score": 76.6
+    },
+    "LS2": {
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 1.774,
+      "score": 87.0
+    },
+    "LS3": {
+      "name": "Cash DSCR",
+      "value": 0.315,
+      "score": 100.0
+    },
+    "LS4": {
+      "name": "Altman Z'' (emerging market)",
+      "value": 2.496,
+      "score": 6.9
+    },
+    "LS5": {
+      "name": "Ohlson O-score probability",
+      "value": 0.548,
+      "score": 86.9
+    },
+    "LS6": {
+      "name": "Piotroski F-score",
+      "value": 4.0,
+      "score": 75.0
+    },
+    "FR1": {
+      "name": "Receivable stretch (receivables+contract assets growth - revenue growth)",
+      "value": 0.08,
+      "score": 26.1
+    },
+    "FR2": {
+      "name": "Montier C-score",
+      "value": 5.0,
+      "score": 100.0
+    },
+    "FR3": {
+      "name": "Dechow F-score",
+      "value": 2.428,
+      "score": 98.5
+    },
+    "FR4": {
+      "name": "Benford first-digit MAD excess over expected",
+      "value": 0.005,
+      "score": 57.2
+    },
+    "FR5": {
+      "name": "Related-party intensity (/ net worth)",
+      "value": 0.621,
+      "score": 100.0
+    },
+    "FR6": {
+      "name": "Contingent liabilities (/ net worth)",
+      "value": 0.031,
+      "score": 0.0
+    },
+    "FR7": {
+      "name": "Audit and disclosure signal (rubric 0/25/50/75/100)",
+      "value": 50.0,
+      "score": 50.0
+    },
+    "FR8": {
+      "name": "AI anomaly score (Isolation Forest percentile)",
+      "value": 0.98,
+      "score": 100.0
+    },
+    "MK1": {
+      "name": "12-month excess return vs Nifty Infra",
+      "value": -0.589,
+      "score": 100.0
+    },
+    "MK2": {
+      "name": "12-month max drawdown",
+      "value": -0.62,
+      "score": 100.0
+    },
+    "MK3": {
+      "name": "Promoter pledge (% of promoter shares)",
+      "value": 0.0,
+      "score": 0.0
+    },
+    "MK4": {
+      "name": "Rating action signal (0/20/60/80/100)",
+      "value": 20.0,
+      "score": 20.0
+    },
+    "MK5": {
+      "name": "Governance / regulatory event signal (0/30/100)",
+      "value": 30.0,
+      "score": 30.0
+    }
+  },
+  "financials": {
+    "revenue_fy25": 21847.0,
+    "pat_fy25": 571.0,
+    "cfo_fy25": 419.0,
+    "ebitda_fy25": 1503.0,
+    "dso_incl_contract_assets_days_fy25": 268.9,
+    "net_debt_fy25": 3384.3,
+    "borrowings_fy25": 3957.0,
+    "revenue_fy26": 23506.0,
+    "pat_fy26": 606.0,
+    "cfo_fy26": -414.0,
+    "ebitda_fy26": 1658.0,
+    "dso_incl_contract_assets_days_fy26": 288.8,
+    "net_debt_fy26": 4963.3,
+    "borrowings_fy26": 5378.0,
+    "revenue_change_fy26": 0.076,
+    "nd_ebitda_fy26": 2.99,
+    "icr_ebit_fy26": 2.2,
+    "cash_dscr_fy26": 0.31,
+    "core_share_of_pbt_fy26": 1.011,
+    "exceptional_share_of_pbt_fy26": -0.074,
+    "other_income_share_of_pbt_fy26": 0.061,
+    "pbt_fy26": 789.0,
+    "core_operating_pbt_fy26": 798.0,
+    "exceptional_items_fy26": -58.8,
+    "other_income_ordinary_fy26": 47.8,
+    "finance_cost_fy26": 663.0
+  },
+  "post_period": {
+    "period": "H1 FY27 (six months to 30-Sep-2026, filed)",
+    "cfo_h1_fy27": -400.4,
+    "trade_receivables_mar26": 6505.7,
+    "trade_receivables_sep26": 5609.6,
+    "borrowings_mar26": 5103.2,
+    "borrowings_sep26": 6020.8,
+    "pat_h1_fy27": 102.4,
+    "receivables_change_h1": -896.1,
+    "borrowings_change_h1": 917.6
+  },
+  "anomaly": {
+    "percentile": 0.98,
+    "quarter": "2026-09-30",
+    "top_contributors": "Net debt / EBITDA (TTM) (z +1.2)"
+  },
+  "text_red_flags": [
+    {
+      "sid": "K1-5",
+      "date": "2025-12-16",
+      "category": "WCR",
+      "statement": "GCA days stayed high at 330 in FY25 due to slow receivable recovery from railway and urban transport projects."
+    },
+    {
+      "sid": "K1-6",
+      "date": "2025-12-16",
+      "category": "LEV",
+      "statement": "Interest coverage of 2.01x in FY25 remains moderate, with heavier reliance on working capital borrowings."
+    },
+    {
+      "sid": "K1-7",
+      "date": "2025-12-16",
+      "category": "GOV",
+      "statement": "Exclusion from PGCIL tenders for nine months from November 18, 2025 is a near-term constraint, though its impact is seen as minimal."
+    },
+    {
+      "sid": "K2-3",
+      "date": "2026-11-24",
+      "category": "PRO",
+      "statement": "Operating margin fell to 5.4% in H1 FY2027 from 7.0%, hurt by West Asia disruptions and project overruns."
+    },
+    {
+      "sid": "K2-4",
+      "date": "2026-11-24",
+      "category": "WCR",
+      "statement": "Net working capital to operating income climbed to about 46.2% in H1 FY2027, straining cash flows."
+    },
+    {
+      "sid": "K2-5",
+      "date": "2026-11-24",
+      "category": "LEV",
+      "statement": "Interest coverage fell to 1.58 times in H1 FY2027 from 2.42 times; leverage stood at 7.2 times annualised."
+    }
+  ],
+  "disclosure": {
+    "auditor": "Price Waterhouse Chartered Accountants LLP",
+    "opinion": "unmodified",
+    "emphasis_of_matter": "Investigation by a government agency; chargesheet filed and court has taken cognizance; impact not determinable (Note 62)",
+    "audit_signal_FR7": 50.0,
+    "audit_trail_exception": "yes"
+  },
+  "latest_rating": "CRISIL A1+ / nan (reaffirmed, 2026-05-07)",
+  "covenant_library": [
+    {
+      "id": "COV_LEV",
+      "name": "Net debt / EBITDA",
+      "threshold": "<= 3.0x, tested half-yearly",
+      "drivers": [
+        "LS1"
+      ]
+    },
+    {
+      "id": "COV_COVERAGE",
+      "name": "Interest coverage and cash DSCR",
+      "threshold": "ICR >= 3.0x; DSCR >= 1.3x",
+      "drivers": [
+        "LS2",
+        "LS3"
+      ]
+    },
+    {
+      "id": "COV_AGEING",
+      "name": "Receivable and contract-asset ageing",
+      "threshold": "Over 180 days <= 20% of total; quarterly ageing report",
+      "drivers": [
+        "CF3",
+        "FR1"
+      ]
+    },
+    {
+      "id": "COV_CASH",
+      "name": "Cash conversion",
+      "threshold": "Rolling 12-month CFO / EBITDA >= 50%",
+      "drivers": [
+        "CF1"
+      ]
+    },
+    {
+      "id": "COV_RPT",
+      "name": "Exposure to SPVs and related parties",
+      "threshold": "Investments, loans and guarantees <= 25% of net worth without lender consent",
+      "drivers": [
+        "FR5",
+        "FR6"
+      ]
+    },
+    {
+      "id": "COV_PROCEEDS",
+      "name": "Use of monetisation proceeds",
+      "threshold": "At least 50% applied to debt reduction",
+      "drivers": [
+        "EQ4"
+      ]
+    },
+    {
+      "id": "COV_PLEDGE",
+      "name": "Promoter pledge and change of control",
+      "threshold": "Pledge cap; change of control needs lender consent",
+      "drivers": [
+        "MK3"
+      ]
+    },
+    {
+      "id": "COV_RATING",
+      "name": "Rating trigger",
+      "threshold": "One-notch downgrade -> +25 bps; sub-IG -> review / event of default",
+      "drivers": [
+        "MK4"
+      ]
+    }
+  ],
+  "pricing_note": "Pricing ranges are illustrative and subject to the lender's pricing policy."
+}

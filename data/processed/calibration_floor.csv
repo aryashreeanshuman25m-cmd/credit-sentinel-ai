@@ -1,0 +1,11 @@
+weights,floor_threshold,events_scored,hits,hit_rate,median_lead_days,control_firm_years,false_alarms,false_alarm_rate,auc
+Expert weights,none,6,0,0.0,,36,3,0.0833,0.7153
+Expert weights,60,6,5,0.8333,1038.0,36,3,0.0833,0.8773
+Expert weights,65,6,5,0.8333,419.0,36,3,0.0833,0.8079
+Expert weights,70,6,3,0.5,419.0,36,3,0.0833,0.75
+Expert weights,75,6,3,0.5,419.0,36,3,0.0833,0.75
+Leverage tilt,none,6,1,0.1667,419.0,36,2,0.0556,0.8125
+Leverage tilt,60,6,5,0.8333,1038.0,36,2,0.0556,0.9144
+Leverage tilt,65,6,5,0.8333,419.0,36,2,0.0556,0.8657
+Leverage tilt,70,6,3,0.5,419.0,36,2,0.0556,0.8241
+Leverage tilt,75,6,3,0.5,419.0,36,2,0.0556,0.8241

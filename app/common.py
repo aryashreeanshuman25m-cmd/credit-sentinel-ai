@@ -28,7 +28,12 @@ def setup(title: str) -> None:
 @st.cache_data(ttl=600)
 def load_csv(rel: str) -> pd.DataFrame | None:
     p = ROOT / rel
-    return pd.read_csv(p) if p.exists() else None
+    if not p.exists():
+        return None
+    try:
+        return pd.read_csv(p)
+    except pd.errors.ParserError:      # e.g. an old ragged log: show what can be read
+        return pd.read_csv(p, engine="python", on_bad_lines="skip")
 
 
 @st.cache_data(ttl=600)

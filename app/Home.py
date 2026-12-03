@@ -31,8 +31,27 @@ if cdps is not None and cid in set(cdps["id"]):
     c4.metric("Peer rank (1 = lowest risk)", f"{rank} / {len(cdps)}")
     c5.metric("Knock-outs", row["knock_outs"] if isinstance(row["knock_outs"], str) and row["knock_outs"] else "None")
     pillars = {p: row.get(f"pillar_{p}") for p in config.weights()["pillar_weights"]}
-    st.subheader("CDPS by pillar")
-    st.bar_chart(pd.Series(pillars, name="risk points"))
+    left, right = st.columns([2, 3])
+    with left:
+        st.subheader("CDPS by pillar")
+        st.bar_chart(pd.Series(pillars, name="risk points"))
+        st.caption(f"Previous {row['previous_cdps']:.0f} ({row['trajectory_basis']}) · model v{row['model_version']}")
+    with right:
+        st.subheader("AI insights (verified)")
+        nar = config.PROCESSED_DIR / "narratives.json"
+        if nar.exists():
+            import json
+
+            n = json.loads(nar.read_text(encoding="utf-8")).get(cid, {})
+            st.caption(f"Source: {n.get('status', 'n/a')} · every number checked against the facts file")
+            for i in n.get("insights", []):
+                st.markdown(f"- **{i.get('pillar', '')}** · {i.get('text', '')}")
+    drv = load_csv("data/processed/cdps_indicators.csv")
+    if drv is not None:
+        st.subheader("Top drivers and what to investigate next")
+        d = drv[drv["id"] == cid].sort_values("contribution", ascending=False).head(5)
+        st.dataframe(d[["code", "name", "value", "score", "contribution", "period"]], hide_index=True,
+                     use_container_width=True)
 else:
     st.info("Scores appear here after the first full pipeline run (Phases 2-5). "
             "The design below is what the cockpit will compute.")

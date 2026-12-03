@@ -1,0 +1,366 @@
+{
+  "company": "PNC Infratech Ltd",
+  "id": "PNCINFRA",
+  "as_of": "2026-12-04",
+  "basis": "consolidated, Rs crore",
+  "model_version": "1.0.0",
+  "cdps": 56.0,
+  "band": "Elevated",
+  "previous_cdps": 64.79,
+  "cdps_change": -8.79,
+  "trajectory": "Improving",
+  "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
+  "decision": {
+    "applied_band": "Elevated",
+    "action": "Renew at existing limits",
+    "limit_stance": "No enhancement; cap BG headroom",
+    "pricing": "+50-100 bps",
+    "monitoring": "Monthly stock and book-debt statements; receivable ageing"
+  },
+  "pillars": {
+    "EQ": 10.1,
+    "CF": 47.0,
+    "LS": 19.4,
+    "FR": 40.7,
+    "MK": 69.0
+  },
+  "knock_outs": [
+    {
+      "ko": "KO4",
+      "reason": "NHAI extended the Awadh Expressway three-year debarment to PNC Infratech as promoter; roads are 63% of the order book and NHAI is a principal client, so the restriction is material to order inflow. CARE placed the rating on watch negative."
+    }
+  ],
+  "top_drivers": [
+    {
+      "code": "CF5",
+      "name": "CFO volatility (CoV, 5 yrs)",
+      "value": 5.029,
+      "score": 100.0,
+      "points_added": 4.0
+    },
+    {
+      "code": "CF4",
+      "name": "Change in NWC days",
+      "value": 68.317,
+      "score": 92.5,
+      "points_added": 3.7
+    },
+    {
+      "code": "LS2",
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 2.247,
+      "score": 62.6,
+      "points_added": 3.13
+    }
+  ],
+  "selected_covenants": [
+    "COV_COVERAGE"
+  ],
+  "indicators": {
+    "EQ1": {
+      "name": "CFO / PAT (3-yr cumulative)",
+      "value": 1.685,
+      "score": 0.0
+    },
+    "EQ2": {
+      "name": "Sloan accruals ((PAT - CFO) / avg TA)",
+      "value": -0.236,
+      "score": 0.0
+    },
+    "EQ3": {
+      "name": "Beneish M-score (8-variable)",
+      "value": -3.152,
+      "score": 0.0
+    },
+    "EQ4": {
+      "name": "Non-operating share of PBT",
+      "value": 0.244,
+      "score": 40.3
+    },
+    "CF1": {
+      "name": "CFO / EBITDA (3-yr avg)",
+      "value": 0.827,
+      "score": 0.0
+    },
+    "CF2": {
+      "name": "FCF margin",
+      "value": 0.887,
+      "score": 0.0
+    },
+    "CF3": {
+      "name": "Cash conversion cycle incl. contract assets (days)",
+      "value": 133.081,
+      "score": 42.6
+    },
+    "CF4": {
+      "name": "Change in NWC days",
+      "value": 68.317,
+      "score": 92.5
+    },
+    "CF5": {
+      "name": "CFO volatility (CoV, 5 yrs)",
+      "value": 5.029,
+      "score": 100.0
+    },
+    "LS1": {
+      "name": "Net debt / EBITDA (TTM)",
+      "value": 1.79,
+      "score": 28.8
+    },
+    "LS2": {
+      "name": "Interest coverage (EBIT / finance cost, TTM)",
+      "value": 2.247,
+      "score": 62.6
+    },
+    "LS3": {
+      "name": "Cash DSCR",
+      "value": 4.332,
+      "score": 0.0
+    },
+    "LS4": {
+      "name": "Altman Z'' (emerging market)",
+      "value": 5.134,
+      "score": 0.0
+    },
+    "LS5": {
+      "name": "Ohlson O-score probability",
+      "value": 0.171,
+      "score": 0.0
+    },
+    "LS6": {
+      "name": "Piotroski F-score",
+      "value": 6.0,
+      "score": 25.0
+    },
+    "FR1": {
+      "name": "Receivable stretch (receivables+contract assets growth - revenue growth)",
+      "value": 0.447,
+      "score": 92.5
+    },
+    "FR2": {
+      "name": "Montier C-score",
+      "value": 4.0,
+      "score": 75.0
+    },
+    "FR3": {
+      "name": "Dechow F-score",
+      "value": 0.622,
+      "score": 0.0
+    },
+    "FR4": {
+      "name": "Benford first-digit MAD excess over expected",
+      "value": 0.011,
+      "score": 100.0
+    },
+    "FR5": {
+      "name": "Related-party intensity (/ net worth)",
+      "value": 0.084,
+      "score": 0.0
+    },
+    "FR6": {
+      "name": "Contingent liabilities (/ net worth)",
+      "value": 0.547,
+      "score": 57.8
+    },
+    "FR7": {
+      "name": "Audit and disclosure signal (rubric 0/25/50/75/100)",
+      "value": 0.0,
+      "score": 0.0
+    },
+    "FR8": {
+      "name": "AI anomaly score (Isolation Forest percentile)",
+      "value": 0.22,
+      "score": 0.0
+    },
+    "MK1": {
+      "name": "12-month excess return vs Nifty Infra",
+      "value": -0.509,
+      "score": 92.5
+    },
+    "MK2": {
+      "name": "12-month max drawdown",
+      "value": -0.55,
+      "score": 92.5
+    },
+    "MK3": {
+      "name": "Promoter pledge (% of promoter shares)",
+      "value": 0.0,
+      "score": 0.0
+    },
+    "MK4": {
+      "name": "Rating action signal (0/20/60/80/100)",
+      "value": 60.0,
+      "score": 60.0
+    },
+    "MK5": {
+      "name": "Governance / regulatory event signal (0/30/100)",
+      "value": 100.0,
+      "score": 100.0
+    }
+  },
+  "financials": {
+    "revenue_fy25": 6769.0,
+    "pat_fy25": 815.0,
+    "cfo_fy25": -56.0,
+    "ebitda_fy25": 2066.0,
+    "dso_incl_contract_assets_days_fy25": 86.3,
+    "net_debt_fy25": 7067.2,
+    "borrowings_fy25": 9364.0,
+    "revenue_fy26": 5368.0,
+    "pat_fy26": 832.0,
+    "cfo_fy26": 4593.0,
+    "ebitda_fy26": 1137.0,
+    "dso_incl_contract_assets_days_fy26": 135.0,
+    "net_debt_fy26": 2314.1,
+    "borrowings_fy26": 5170.0,
+    "revenue_change_fy26": -0.207,
+    "nd_ebitda_fy26": 2.04,
+    "icr_ebit_fy26": 1.74,
+    "cash_dscr_fy26": 4.33,
+    "core_share_of_pbt_fy26": 0.406,
+    "exceptional_share_of_pbt_fy26": 0.461,
+    "other_income_share_of_pbt_fy26": 0.133,
+    "pbt_fy26": 1067.0,
+    "core_operating_pbt_fy26": 433.0,
+    "exceptional_items_fy26": 492.3,
+    "other_income_ordinary_fy26": 141.7,
+    "finance_cost_fy26": 582.0
+  },
+  "post_period": {
+    "period": "H1 FY27 (six months to 30-Sep-2026, filed)",
+    "cfo_h1_fy27": null,
+    "trade_receivables_mar26": 6855.1,
+    "trade_receivables_sep26": null,
+    "borrowings_mar26": 5150.8,
+    "borrowings_sep26": 5929.0,
+    "pat_h1_fy27": null,
+    "borrowings_change_h1": 778.2
+  },
+  "anomaly": {
+    "percentile": 0.22,
+    "quarter": "2026-09-30",
+    "top_contributors": NaN
+  },
+  "text_red_flags": [
+    {
+      "sid": "P1-1",
+      "date": "2026-08-17",
+      "category": "EXE",
+      "statement": "NHAI flagged ~300-metre slippage on the 45.24 km Awadh Expressway built by PIL's SPV."
+    },
+    {
+      "sid": "P1-2",
+      "date": "2026-08-17",
+      "category": "GOV",
+      "statement": "NHAI proposed declaring the concessionaire a non-performer, barring it from future NHAI bidding."
+    },
+    {
+      "sid": "P1-4",
+      "date": "2026-08-17",
+      "category": "GRP",
+      "statement": "Toll collection is suspended until full rectification, with losses to be recovered from the concessionaire."
+    },
+    {
+      "sid": "P2-3",
+      "date": "2026-04-02",
+      "category": "EXE",
+      "statement": "Total operating income fell roughly 28% to ₹5,513 crore in FY25 from ₹7,699 crore in FY24, due to project delays."
+    },
+    {
+      "sid": "P2-4",
+      "date": "2026-04-02",
+      "category": "LEV",
+      "statement": "Debt-to-PBILDT rose to 1.99x in 9MFY26 from 0.60x in FY25, driven by margin pressure and higher working capital needs."
+    },
+    {
+      "sid": "P2-5",
+      "date": "2026-04-02",
+      "category": "WCR",
+      "statement": "Gross current asset days climbed to 245 in FY25 from 158 in FY24, keeping operations working-capital intensive."
+    },
+    {
+      "sid": "P2-6",
+      "date": "2026-04-02",
+      "category": "EXE",
+      "statement": "Roads still make up 63% of the outstanding order book, leaving sector concentration risk despite diversification efforts."
+    }
+  ],
+  "disclosure": {
+    "auditor": "NSBP & Co.",
+    "opinion": "unmodified",
+    "emphasis_of_matter": "none",
+    "audit_signal_FR7": 0.0,
+    "audit_trail_exception": "no"
+  },
+  "latest_rating": "CARE AA+ / Rating Watch Negative (continued on watch; ST A1+ removed from watch, 2026-09-25)",
+  "covenant_library": [
+    {
+      "id": "COV_LEV",
+      "name": "Net debt / EBITDA",
+      "threshold": "<= 3.0x, tested half-yearly",
+      "drivers": [
+        "LS1"
+      ]
+    },
+    {
+      "id": "COV_COVERAGE",
+      "name": "Interest coverage and cash DSCR",
+      "threshold": "ICR >= 3.0x; DSCR >= 1.3x",
+      "drivers": [
+        "LS2",
+        "LS3"
+      ]
+    },
+    {
+      "id": "COV_AGEING",
+      "name": "Receivable and contract-asset ageing",
+      "threshold": "Over 180 days <= 20% of total; quarterly ageing report",
+      "drivers": [
+        "CF3",
+        "FR1"
+      ]
+    },
+    {
+      "id": "COV_CASH",
+      "name": "Cash conversion",
+      "threshold": "Rolling 12-month CFO / EBITDA >= 50%",
+      "drivers": [
+        "CF1"
+      ]
+    },
+    {
+      "id": "COV_RPT",
+      "name": "Exposure to SPVs and related parties",
+      "threshold": "Investments, loans and guarantees <= 25% of net worth without lender consent",
+      "drivers": [
+        "FR5",
+        "FR6"
+      ]
+    },
+    {
+      "id": "COV_PROCEEDS",
+      "name": "Use of monetisation proceeds",
+      "threshold": "At least 50% applied to debt reduction",
+      "drivers": [
+        "EQ4"
+      ]
+    },
+    {
+      "id": "COV_PLEDGE",
+      "name": "Promoter pledge and change of control",
+      "threshold": "Pledge cap; change of control needs lender consent",
+      "drivers": [
+        "MK3"
+      ]
+    },
+    {
+      "id": "COV_RATING",
+      "name": "Rating trigger",
+      "threshold": "One-notch downgrade -> +25 bps; sub-IG -> review / event of default",
+      "drivers": [
+        "MK4"
+      ]
+    }
+  ],
+  "pricing_note": "Pricing ranges are illustrative and subject to the lender's pricing policy."
+}
