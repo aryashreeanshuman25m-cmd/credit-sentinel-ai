@@ -1,0 +1,71 @@
+# CDPS indicator specification (Guideline §4.3, Table 7)
+# good  = value scored 0 (lowest risk); bad = value scored 100 (highest risk)
+# Linear interpolation between anchors, clipped to [0, 100]. Direction is implied
+# by the order of good and bad (good > bad means "higher is safer").
+# peer_blend: true  -> blended score = 0.7 * absolute + 0.3 * peer percentile
+# peer_blend: false -> absolute score only (model or rule cut-offs)
+# freq: Q = quarterly, H = half-yearly, A = annual, D = daily, W = weekly, E = event
+
+pillars:
+  EQ:
+    name: Earnings Quality
+    indicators:
+      EQ1: {name: CFO / PAT (3-yr cumulative), good: 1.0, bad: 0.3, peer_blend: true, freq: A, session: S4}
+      EQ2: {name: Sloan accruals ((PAT - CFO) / avg TA), good: -0.05, bad: 0.10, peer_blend: true, freq: A, session: S4-5}
+      EQ3: {name: Beneish M-score (8-variable), good: -2.50, bad: -1.50, peer_blend: false, freq: A, session: S16}
+      EQ4: {name: Non-operating share of PBT, good: 0.10, bad: 0.50, peer_blend: true, freq: Q, session: S1}
+  CF:
+    name: Cash-Flow Fragility
+    indicators:
+      CF1: {name: CFO / EBITDA (3-yr avg), good: 0.80, bad: 0.20, peer_blend: true, freq: A, session: S4}
+      CF2: {name: FCF margin, good: 0.05, bad: -0.05, peer_blend: true, freq: A, session: S4}
+      CF3: {name: Cash conversion cycle incl. contract assets (days), good: 60, bad: 180, peer_blend: true, freq: H, session: S2}
+      CF4: {name: Change in NWC days, good: 0, bad: 45, peer_blend: true, freq: H, session: S5}
+      CF5: {name: CFO volatility (CoV, 5 yrs), good: 0.30, bad: 1.50, peer_blend: true, freq: A, session: S4}
+  LS:
+    name: Leverage & Solvency Trajectory
+    indicators:
+      LS1: {name: Net debt / EBITDA (TTM), good: 1.0, bad: 5.0, peer_blend: true, freq: Q, session: S2}
+      LS2: {name: Interest coverage (EBIT / finance cost, TTM), good: 5.0, bad: 1.5, peer_blend: true, freq: Q, session: S2}
+      LS3: {name: Cash DSCR, good: 1.75, bad: 1.00, peer_blend: true, freq: A, session: S13}
+      LS4: {name: Altman Z'' (emerging market), good: 2.60, bad: 1.10, peer_blend: false, freq: A, session: S15}
+      LS5: {name: Ohlson O-score probability, good: 0.10, bad: 0.50, peer_blend: false, freq: A, session: S16}
+      LS6: {name: Piotroski F-score, good: 7, bad: 3, peer_blend: false, freq: A, session: S15}
+  FR:
+    name: Forensic Red-Flag Intensity
+    indicators:
+      FR1: {name: Receivable stretch (receivables+contract assets growth - revenue growth), good: 0.0, bad: 0.30, peer_blend: true, freq: H, session: S7}
+      FR2: {name: Montier C-score, good: 1, bad: 5, peer_blend: false, freq: A, session: S16}
+      FR3: {name: Dechow F-score, good: 1.00, bad: 2.45, peer_blend: false, freq: A, session: S15}
+      FR4: {name: Benford first-digit MAD, good: 0.006, bad: 0.015, peer_blend: false, freq: A, session: S16}
+      FR5: {name: Related-party intensity (/ net worth), good: 0.10, bad: 0.50, peer_blend: true, freq: A, session: S9}
+      FR6: {name: Contingent liabilities (/ net worth), good: 0.25, bad: 1.00, peer_blend: true, freq: A, session: S9-S13}
+      FR7: {name: Audit and disclosure signal (rubric 0/25/50/75/100), good: 0, bad: 100, peer_blend: false, freq: E, session: S11-S17}
+      FR8: {name: AI anomaly score (Isolation Forest percentile), good: 0.50, bad: 0.95, peer_blend: false, freq: Q, session: S12}
+  MK:
+    name: Market & Peer Signals
+    indicators:
+      MK1: {name: 12-month excess return vs Nifty Infra, good: 0.0, bad: -0.40, peer_blend: true, freq: D, session: S2}
+      MK2: {name: 12-month max drawdown, good: -0.15, bad: -0.50, peer_blend: true, freq: D, session: "-"}
+      MK3: {name: Promoter pledge (% of promoter shares), good: 0.0, bad: 0.50, peer_blend: false, freq: Q, session: S13}
+      MK4: {name: Rating action signal (0/20/60/80/100), good: 0, bad: 100, peer_blend: false, freq: E, session: S13}
+      MK5: {name: Governance / regulatory event signal (0/30/100), good: 0, bad: 100, peer_blend: false, freq: W, session: S9-S14}
+
+# Rule-based lookup scores used for FR7, MK4 and MK5
+rubrics:
+  FR7:
+    clean: 0
+    kam_revenue_or_receivables: 25
+    emphasis_of_matter_or_adverse_caro: 50
+    auditor_change_mid_term: 75
+    modified_opinion: 100
+  MK4:
+    upgrade_or_positive: 0
+    stable_reaffirmed: 20
+    negative_outlook_or_watch: 60
+    downgrade: 80
+    sub_investment_grade_or_default: 100
+  MK5:
+    none: 0
+    minor: 30
+    material: 100

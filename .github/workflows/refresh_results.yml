@@ -1,0 +1,49 @@
+name: refresh-results
+# Event-driven: run by hand after quarterly results, or automatically when a new
+# Screener export is committed to data/raw/exports/. Recomputes fundamentals and everything downstream.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Pipeline mode"
+        type: choice
+        options: [results, full]
+        default: results
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/exports/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python -m pipeline.run_pipeline --mode "${{ inputs.mode || 'results' }}"
+      - name: Commit refreshed data
+        run: |
+          git config user.name "credit-sentinel-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: results refresh $(date -u +%F)"
+          git pull --rebase --autostash
+          git push

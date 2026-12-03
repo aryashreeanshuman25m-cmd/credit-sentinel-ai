@@ -1,0 +1,42 @@
+# Covenant and trigger library (Guideline §4.8, Table 10)
+# A covenant is proposed when any indicator in `drivers` is among the borrower's
+# top-three CDPS contributors. Thresholds are illustrative; calibrate to bank policy.
+covenants:
+  - id: COV_LEV
+    name: Net debt / EBITDA
+    threshold: "<= 3.0x, tested half-yearly"
+    drivers: [LS1]
+  - id: COV_COVERAGE
+    name: Interest coverage and cash DSCR
+    threshold: "ICR >= 3.0x; DSCR >= 1.3x"
+    drivers: [LS2, LS3]
+  - id: COV_AGEING
+    name: Receivable and contract-asset ageing
+    threshold: "Over 180 days <= 20% of total; quarterly ageing report"
+    drivers: [CF3, FR1]
+  - id: COV_CASH
+    name: Cash conversion
+    threshold: "Rolling 12-month CFO / EBITDA >= 50%"
+    drivers: [CF1]
+  - id: COV_RPT
+    name: Exposure to SPVs and related parties
+    threshold: "Investments, loans and guarantees <= 25% of net worth without lender consent"
+    drivers: [FR5, FR6]
+  - id: COV_PROCEEDS
+    name: Use of monetisation proceeds
+    threshold: "At least 50% applied to debt reduction"
+    drivers: [EQ4]
+  - id: COV_PLEDGE
+    name: Promoter pledge and change of control
+    threshold: "Pledge cap; change of control needs lender consent"
+    drivers: [MK3]
+  - id: COV_RATING
+    name: Rating trigger
+    threshold: "One-notch downgrade -> +25 bps; sub-IG -> review / event of default"
+    drivers: [MK4]
+
+monitoring_triggers:       # always on
+  - CDPS rises 5 points or more in a quarter
+  - Band change
+  - DSO up 20 days or more year on year
+  - Any knock-out trigger

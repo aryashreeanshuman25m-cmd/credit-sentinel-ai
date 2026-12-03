@@ -1,0 +1,68 @@
+# CDPS aggregation rules (Guideline §4.4–4.7)
+model_version: "0.1.0-design"   # becomes 1.0 at Tracker step 5.9 (model freeze)
+
+pillar_weights:      # baseline expert weights; calibration in step 5.5
+  EQ: 0.25
+  CF: 0.25
+  LS: 0.20
+  FR: 0.20
+  MK: 0.10
+
+peer_blend:
+  absolute_share: 0.7
+  peer_share: 0.3
+
+pillar_min_coverage: 0.6   # below this share of available indicators the pillar is "low confidence"
+
+convergence:
+  threshold: 55            # a pillar "fires" at or above this score
+  add_on:                  # number of firing pillars -> points added
+    3: 5
+    4: 5
+    5: 10
+
+knock_outs:                # minimum CDPS when the trigger is active
+  KO1: {trigger: Modified audit opinion (qualified, adverse, disclaimer), floor: 76}
+  KO2: {trigger: Default or delay in debt servicing disclosed, or rating at D, floor: 76}
+  KO3: {trigger: Rating downgraded to sub-investment grade (BB+ or lower), floor: 76}
+  KO4: {trigger: Regulatory debarment or criminal investigation material to order inflow, floor: 56}
+  KO5: {trigger: Auditor resignation before end of term, floor: 56}
+  KO6: {trigger: Promoter pledge above 50% of promoter holding, floor: 56}
+
+bands:                     # inclusive upper bounds
+  - {name: Low, upper: 30, colour: "#2E7D32"}
+  - {name: Moderate, upper: 55, colour: "#F9A825"}
+  - {name: Elevated, upper: 75, colour: "#EF6C00"}
+  - {name: High, upper: 100, colour: "#C62828"}
+
+trajectory:
+  lookback_quarters: 2
+  deteriorating_if_delta_at_least: 5
+  improving_if_delta_at_most: -5
+
+decision_matrix:
+  Low:
+    action: Sanction / renew / enhance
+    limit_stance: Enhancement eligible
+    pricing: Base spread
+    monitoring: Annual review; quarterly results scan
+    covenants: Standard
+  Moderate:
+    action: Renew; enhance only with conditions
+    limit_stance: Hold; BG headroom case by case
+    pricing: +25-50 bps
+    monitoring: Quarterly review
+    covenants: Standard + two financial covenants
+  Elevated:
+    action: Renew at existing limits
+    limit_stance: No enhancement; cap BG headroom
+    pricing: +50-100 bps
+    monitoring: Monthly stock and book-debt statements; receivable ageing
+    covenants: Leverage, coverage, receivable ageing, use of proceeds
+  High:
+    action: Reduce / exit; seek additional security
+    limit_stance: Reduce; no new BGs without cash margin
+    pricing: +100-200 bps if retained
+    monitoring: Fortnightly; EWS escalation; forensic review per bank policy
+    covenants: Full set + rating and pledge triggers
+pricing_disclaimer: Pricing ranges are illustrative and subject to the lender's pricing policy.

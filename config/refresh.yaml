@@ -1,0 +1,21 @@
+# Refresh schedule (Guideline §8, Table 16). Cron expressions are in UTC.
+schedules:
+  daily:
+    cron: "0 11 * * 1-5"        # 16:30 IST, weekdays, after market close
+    stages: [market, score, narrative, alerts]
+  weekly:
+    cron: "30 3 * * 0"          # 09:00 IST, Sunday
+    stages: [events, ratings, shareholding, textflags, score, narrative, alerts]
+  results:
+    trigger: workflow_dispatch or new file in data/raw/exports/
+    stages: [fundamentals, clean, ratios, forensic, anomaly, score, narrative, alerts]
+
+staleness:                       # freshness badge thresholds
+  market_days_green: 2
+  market_days_amber: 5
+  fundamentals_days_green: 100
+  fundamentals_days_amber: 140
+
+retries:
+  attempts: 3
+  backoff_seconds: 20

@@ -1,0 +1,25 @@
+name: ci
+# Lint and unit tests on every code change (data-only commits are skipped).
+on:
+  push:
+    paths-ignore: ["data/**", "docs/**", "*.md"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Lint
+        run: ruff check pipeline app tests
+      - name: Unit tests
+        run: pytest -q
+      - name: Pipeline smoke test (offline)
+        run: python -m pipeline.run_pipeline --mode daily --skip market narrative

@@ -1,0 +1,67 @@
+# Company universe for Credit Sentinel AI
+# Basis: consolidated statements, Rs crore, fiscal year ending March (FY26 = Apr-2025 to Mar-2026)
+# Screener slugs and NSE symbols verified 3 Dec 2026 (Guideline §3, Tracker step 2.1)
+
+basis: consolidated
+currency: INR
+unit: crore
+fiscal_year_end_month: 3
+
+primary: DBL
+
+companies:
+  - id: DBL
+    name: Dilip Buildcon Ltd
+    role: primary
+    nse_symbol: DBL
+    bse_code: "540047"
+    yahoo_ticker: DBL.NS
+    screener_slug: DBL
+    segment: Roads, highways and multi-sector EPC; HAM developer
+  - id: PNCINFRA
+    name: PNC Infratech Ltd
+    role: peer
+    nse_symbol: PNCINFRA
+    yahoo_ticker: PNCINFRA.NS
+    screener_slug: PNCINFRA
+    segment: Roads and highways EPC; HAM/BOT developer
+  - id: ASHOKA
+    name: Ashoka Buildcon Ltd
+    role: peer
+    nse_symbol: ASHOKA
+    yahoo_ticker: ASHOKA.NS
+    screener_slug: ASHOKA
+    segment: Roads, power T&D, railways EPC; BOT/HAM developer
+  - id: KEC
+    name: KEC International Ltd
+    role: peer
+    nse_symbol: KEC
+    yahoo_ticker: KEC.NS
+    screener_slug: KEC
+    segment: Power T&D, civil, railways, cables EPC (domestic and international)
+  - id: KPIL
+    name: Kalpataru Projects International Ltd
+    role: peer
+    nse_symbol: KPIL
+    yahoo_ticker: KPIL.NS
+    screener_slug: KPIL
+    segment: Power T&D, buildings, water, railways, oil and gas EPC
+
+benchmark_index:
+  name: Nifty Infrastructure
+  yahoo_ticker: ^CNXINFRA
+
+# Back-test universe (Tracker step 2.9). Event dates MUST be verified against
+# rating-agency press releases before use; status stays "candidate" until then.
+validation_set:
+  - {id: DBL_FY22, name: Dilip Buildcon FY22 episode, group: internal, status: verified-partial,
+     event: "CARE long-term rating revised to A-/Stable from A/Stable", event_date: 2022-04-02}
+  - {id: GAYATRI, name: Gayatri Projects, group: stress, status: candidate}
+  - {id: SIMPLEX, name: Simplex Infrastructures, group: stress, status: candidate}
+  - {id: SADBHAV, name: Sadbhav Engineering, group: stress, status: candidate}
+  - {id: HCC, name: Hindustan Construction Company, group: stress, status: candidate}
+  - {id: JPASSOCIAT, name: Jaiprakash Associates, group: stress, status: candidate}
+  - {id: PUNJLLOYD, name: Punj Lloyd, group: stress, status: candidate}
+  - {id: KNRCON, name: KNR Constructions, group: control, status: candidate}
+  - {id: HGINFRA, name: H.G. Infra Engineering, group: control, status: candidate}
+  - {id: NCC, name: NCC Ltd, group: control, status: candidate}

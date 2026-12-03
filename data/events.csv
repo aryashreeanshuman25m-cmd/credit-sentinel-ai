@@ -1,0 +1,16 @@
+id,date,type,description,source,verified,ko_candidate
+DBL,2022-04-02,rating,"CARE revised long-term bank facilities to CARE A-; Stable from CARE A; Stable (FY22 loss year)","Business Standard / Capital Market report of CARE rating revision, Apr-2022",yes,no
+DBL,2024-04-19,rating,"CRISIL revised outlook to Positive from Negative; rating reaffirmed at CRISIL A","CRISIL rating rationale, 19-Apr-2024",yes,no
+DBL,2025-07-18,rating,"CRISIL revised outlook to Stable from Positive; reaffirmed CRISIL A / CRISIL A1","CRISIL rating rationale, 18-Jul-2025",yes,no
+DBL,2025-10-16,monetisation,"Anantam Highways InvIT listed; 74% equity stake divested in 7 HAM projects","DBL investor presentation Q3 FY26 (BSE, 10-Feb-2026)",yes,no
+DBL,2026-02-10,results,"Q3 FY26: exceptional gain of about Rs 585 Cr on transfer of equity in 7 HAM assets to an InvIT; quarterly PAT Rs 789 Cr vs revenue Rs 2,138 Cr","Business Standard and company filing, 10-Feb-2026",yes,no
+PNCINFRA,2024-06-08,regulatory,"CBI FIR involving PNC employees and former NHAI officials (bribery, Jhansi-Khajuraho project); chargesheet 08-Aug-2024","Delhi High Court judgment W.P.(C) 14903/2024; press reports",yes,KO4
+PNCINFRA,2024-10-18,regulatory,"MoRTH disqualified PNC Infratech and two subsidiaries from new MoRTH/NHAI/NHIDCL tenders for one year","Company disclosure; Business Today, 21-Oct-2024",yes,KO4
+PNCINFRA,2026-08-07,regulatory,"NHAI show-cause after Kanpur-Lucknow (Awadh) Expressway defects: proposed non-performer status and 2% performance-security penalty","Business Today; company clarification, Aug-2026",yes,no
+PNCINFRA,2026-08-18,rating,"Subsidiary Awadh Expressway: CARE A+ placed on Rating Watch with Developing Implications","CARE Ratings via exchange disclosure, 18-Aug-2026",yes,no
+PNCINFRA,2026-09-11,regulatory,"NHAI extended Awadh Expressway's three-year debarment to PNC Infratech as promoter (disclosed 14-Sep-2026)","NSE filing 14-Sep-2026; Business Today 15/16-Sep-2026",yes,KO4
+PNCINFRA,2026-09-23,rating,"CARE placed LT bank facilities (CARE AA+) and ST facilities (CARE A1+) on Rating Watch with Negative Implications","CARE Ratings press release, 23-Sep-2026",yes,no
+PNCINFRA,2026-09-25,rating,"CARE removed watch on ST facilities (reaffirmed CARE A1+); LT continued on Rating Watch Negative; liquidity Rs 1,046 Cr at 30-Jun-2026","CARE Ratings press release, 25-Sep-2026",yes,no
+ASHOKA,2025-11-30,monetisation,"Ashoka Concessions sold 100% of five BOT SPVs to Maple Infrastructure Trust for Rs 1,814 Cr; ACL fully acquired","Q3 FY26 earnings summary; company presentation",yes,no
+ASHOKA,2026-05-22,results,"FY26 consolidated exceptional gains Rs 2,143.67 Cr (mainly transfer of control of HAM/BOT SPVs) within PAT of Rs 2,575.80 Cr","Company FY26 results as reported by ICICI Direct / ScanX",yes,no
+ASHOKA,2026-02-09,rating,"Rated CARE AA- (Rating Watch with Positive Implications) / CARE A1+ as cited in a CARE release","CARE Ratings press release on a third party, 09-Feb-2026 (verify directly in step 2.7)",partial,no
