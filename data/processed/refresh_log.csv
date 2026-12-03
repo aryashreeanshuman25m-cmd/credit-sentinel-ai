@@ -17,3 +17,13 @@ market,ok,4438.0,2026-12-03,2026-12-03T12:09:24.605284+00:00,daily,2026-12-03T12
 score,pending,,,2026-12-03T12:09:24.605378+00:00,daily,2026-12-03T12:09:24.605554+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
 narrative,pending,,,2026-12-03T12:09:24.605393+00:00,daily,2026-12-03T12:09:24.605554+00:00,5.7,LLM available
 alerts,pending,,,2026-12-03T12:09:24.605552+00:00,daily,2026-12-03T12:09:24.605554+00:00,6.7,needs two CDPS snapshots
+fundamentals,ok,2026-12-03T17:39:33.002947+00:00,"['ASHOKA', 'DBL', 'KEC', 'KPIL', 'PNCINFRA']",3045.0,65.0,0.0,results,2026-12-03T17:39:34.046056+00:00,,
+extract,pending,2026-12-03T17:39:33.003156+00:00,,,,,results,2026-12-03T17:39:34.046056+00:00,5.1,
+clean,ok,2026-12-03T17:39:33.344277+00:00,,60.0,,,results,2026-12-03T17:39:34.046056+00:00,,"checks pass 594, explained 46, fail 0, info 21"
+ratios,ok,2026-12-03T17:39:33.533458+00:00,,60.0,,,results,2026-12-03T17:39:34.046056+00:00,,"60 company-years, 71 flags, bridge rows 25"
+forensic,ok,2026-12-03T17:39:33.889057+00:00,,60.0,,,results,2026-12-03T17:39:34.046056+00:00,,"ASHOKA: M -1.01, Z'' 6.19, F 5; DBL: M -2.18, Z'' 3.21, F 6; KEC: M -2.20, Z'' 2.50, F 4; KPIL: M -2.51, Z'' 2.64, F 8; PNCINFRA: M -3.15, Z'' 5.13, F 6"
+disclosure,ok,2026-12-03T17:39:34.045739+00:00,,5.0,,,results,2026-12-03T17:39:34.046056+00:00,,"ASHOKA: FR5 9%, FR6 7%, FR7 50; DBL: FR5 22%, FR6 22%, FR7 25; KEC: FR5 62%, FR6 3%, FR7 50; KPIL: FR5 32%, FR6 3%, FR7 25; PNCINFRA: FR5 8%, FR6 55%, FR7 0"
+anomaly,pending,2026-12-03T17:39:34.045805+00:00,,,,,results,2026-12-03T17:39:34.046056+00:00,5.3,
+score,pending,2026-12-03T17:39:34.045859+00:00,,,,,results,2026-12-03T17:39:34.046056+00:00,5.4,waiting for indicators_latest.csv from Phases 2-4
+narrative,pending,2026-12-03T17:39:34.045875+00:00,,,,,results,2026-12-03T17:39:34.046056+00:00,5.7,LLM available
+alerts,pending,2026-12-03T17:39:34.046052+00:00,,,,,results,2026-12-03T17:39:34.046056+00:00,6.7,needs two CDPS snapshots
