@@ -222,7 +222,7 @@ def run() -> dict:
                     runs[rid] = llm_memo(f, rid)
                 except Exception as exc:  # noqa: BLE001
                     log_rows.append({"module": "A5", "output_id": f"{cid}-{rid}", "check": "llm call",
-                                     "result": "error", "detail": str(exc)[:200]})
+                                     "result": "error", "detail": llm.redact(exc)[:200]})
             route = f"{llm.provider()} via pipeline/llm.py"
         else:
             for p in sorted(RUNS_DIR.glob(f"{cid}_*.json")) if RUNS_DIR.exists() else []:

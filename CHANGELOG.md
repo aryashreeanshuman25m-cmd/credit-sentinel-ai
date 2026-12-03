@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.1 — 2026-12-04
+### Fixed
+- refresh-results push was blocked by GitHub secret scanning: a failed Gemini call raised a
+  `requests` error whose message held the request URL with `?key=...`, and the memo stage wrote it
+  to `data/processed/a5_guard.csv`. The key never reached GitHub (the push was refused).
+- `pipeline/llm.py`: Gemini key now sent in the `x-goog-api-key` header, not the URL; failed calls
+  raise `LLMError` with the HTTP status and Google's message only; new `redact()` strips API keys.
+- `redact()` applied to the A5 guard log, `guard.log()`, stage errors and `refresh_log.csv`.
+- All three refresh workflows scan `data/` for credential patterns before committing.
+- `tests/test_secrets.py`: 4 tests (76 total).
+
 ## 0.5.0 — 4 Dec 2026 (Phase 5: AI modules and CDPS model v1.0)
 - **Model v1.0.0 frozen** (`config/weights.yaml`): weights EQ 20 / CF 20 / LS 30 / FR 20 / MK 10 (expert baseline kept for audit), solvency floor (LS pillar ≥ 65 → CDPS ≥ 56), anchors LS5 0.20/0.60 and FR4 on Benford MAD excess. `docs/model_card.md` v1.0.
 - A1 `pipeline/ai_extract.py`: page reader (pdfplumber or pypdf), prompt P13 v1.2, deterministic normalisation (units, related-party sums, EoM vs Other Matter, credit-asset KAM rule), period guard, 30-field evaluation (`a1_accuracy.csv`, `a1_summary.csv`); stored runs in `data/raw/ai/a1_runs.jsonl`.

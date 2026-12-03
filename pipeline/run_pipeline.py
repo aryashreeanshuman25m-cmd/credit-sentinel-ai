@@ -37,6 +37,7 @@ from . import (
     ingest_events,
     ingest_market,
     ingest_screener,
+    llm,
     ratios,
     reliability,
     score_stage,
@@ -83,8 +84,9 @@ def append_log(path, results: list[dict], mode: str, ts: str) -> None:
     for r in results:
         extra = {k: v for k, v in r.items() if k not in LOG_COLUMNS and k not in ("ts",)}
         new.append({"run_ts": ts, "mode": mode, "stage": r.get("stage"), "status": r.get("status"),
-                    "note": r.get("note", ""), "error": r.get("error", ""), "as_of": r.get("as_of", ""),
-                    "detail": json.dumps(extra, default=str) if extra else ""})
+                    "note": llm.redact(r.get("note", "")), "error": llm.redact(r.get("error", "")),
+                    "as_of": r.get("as_of", ""),
+                    "detail": llm.redact(json.dumps(extra, default=str)) if extra else ""})
     old = pd.DataFrame(columns=LOG_COLUMNS)
     if path.exists():
         try:
@@ -106,7 +108,7 @@ def run(mode: str, skip: list[str] | None = None) -> list[dict]:
         try:
             results.append(STAGES[name]())
         except Exception as exc:  # noqa: BLE001 - isolate stage failures
-            results.append({"stage": name, "status": "error", "error": f"{type(exc).__name__}: {exc}"})
+            results.append({"stage": name, "status": "error", "error": llm.redact(f"{type(exc).__name__}: {exc}")})
     ts = datetime.now(timezone.utc).isoformat()
     log_path = config.PROCESSED_DIR / "refresh_log.csv"
     append_log(log_path, results, mode, ts)

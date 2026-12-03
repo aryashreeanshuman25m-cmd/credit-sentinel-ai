@@ -19,6 +19,8 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
+from .llm import redact
+
 NUM_RE = re.compile(r"(?<![\w.])[-−]?\d[\d,]*(?:\.\d+)?%?")
 # value-direction words only; evaluative words ("deteriorated", "stretched") are left to the analyst
 UP_WORDS = ("rose", "increased", "higher", "grew", "climbed", "jumped", "up from")
@@ -164,4 +166,5 @@ def log(path, rows: list[dict]) -> None:
             w.writeheader()
         ts = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for r in rows:
-            w.writerow({"ts": ts, "analyst_signoff": "pending", **{k: r.get(k, "") for k in LOG_FIELDS if k != "ts"}})
+            w.writerow({"ts": ts, "analyst_signoff": "pending",
+                        **{k: redact(r.get(k, "")) for k in LOG_FIELDS if k != "ts"}})
