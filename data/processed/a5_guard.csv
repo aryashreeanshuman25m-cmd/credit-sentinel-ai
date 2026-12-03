@@ -1,8 +1,11 @@
 module,output_id,prompt,model_route,check,result,metric,detail
-A5,DBL-A,P16 v1.0,"Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",numeric,pass,26/26,
-A5,DBL-A,P16 v1.0,"Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",direction,pass,0,
-A5,DBL-A,P16 v1.0,"Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",covenant IDs in library,pass,,
-A5,DBL-B,P16 v1.0,web-fetch summariser model (build session; prompt P16 v1.0 with compact facts),numeric,fail,33/34,0.206
-A5,DBL-B,P16 v1.0,web-fetch summariser model (build session; prompt P16 v1.0 with compact facts),direction,pass,0,
-A5,DBL-B,P16 v1.0,web-fetch summariser model (build session; prompt P16 v1.0 with compact facts),covenant IDs in library,pass,,
-A5,DBL-AvB,P16 v1.0,dual run,dual-run agreement,pass,0.933,"{""covenant_ids"": 1.0, ""insight_pillars"": 0.8, ""high_severity_pillars"": 1.0}"
+A5,ASHOKA-A,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,ASHOKA-B,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,DBL-A,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,DBL-B,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,KEC-A,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,KEC-B,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,KPIL-A,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,KPIL-B,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,PNCINFRA-A,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"
+A5,PNCINFRA-B,,,llm call,error,,"Gemini HTTP 403 for model 'gemini-3.8-flash': The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.g"

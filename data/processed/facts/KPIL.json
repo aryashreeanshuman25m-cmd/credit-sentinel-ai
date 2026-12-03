@@ -1,13 +1,13 @@
 {
   "company": "Kalpataru Projects International Ltd",
   "id": "KPIL",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-03",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
-  "cdps": 18.31,
+  "cdps": 18.7,
   "band": "Low",
   "previous_cdps": 29.05,
-  "cdps_change": -10.74,
+  "cdps_change": -10.35,
   "trajectory": "Improving",
   "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
   "decision": {
@@ -22,7 +22,7 @@
     "CF": 28.4,
     "LS": 13.2,
     "FR": 27.3,
-    "MK": 9.8
+    "MK": 13.7
   },
   "knock_outs": [],
   "top_drivers": [
@@ -169,13 +169,13 @@
     },
     "MK1": {
       "name": "12-month excess return vs Nifty Infra",
-      "value": 0.121,
-      "score": 0.0
+      "value": null,
+      "score": null
     },
     "MK2": {
       "name": "12-month max drawdown",
-      "value": -0.119,
-      "score": 0.0
+      "value": -0.179,
+      "score": 5.8
     },
     "MK3": {
       "name": "Promoter pledge (% of promoter shares)",
