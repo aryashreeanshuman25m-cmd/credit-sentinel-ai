@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.6.0 — 4 Dec 2026 (Phases 6-7: dashboard, automation, decisions)
+### Added
+- Dashboard rebuilt (Tracker 6.2-6.5): Credit Cockpit with a ten-second verdict line, CDPS gauge, trajectory,
+  action chip, pillars, verified AI insights, CDPS trend with event markers, top red flags, investigate-next
+  list and alert panel; deep-dive pages for earnings quality, cash flow, leverage and peers; Decision Desk with
+  covenant tests against current values, monitoring triggers, a what-if simulator and a Word credit memo;
+  Methodology page with method, sources, validation, AI reliability, checks, refresh log and model card.
+- `pipeline/charts.py` and `pipeline/exhibits.py`: one set of matplotlib exhibits for the live pages and the
+  static snapshot. `pipeline/decision.py` (what-if, covenant tests, monitoring, memo .docx). `pipeline/peers.py`
+  (risk archetypes, portfolio stance, differentiators). `pipeline/snapshot.py` writes `docs/snapshot/index.html`.
+- Alerts (6.7) rewritten: rebuilt from all history snapshots on each run (no duplicates); rules BAND, MOVE (5+
+  points either way), KO (new knock-out), QTR (+5 points over 90+ days); new alerts open a GitHub issue.
+- Workflows (6.6): `issues: write`, credential scan of `data/` and `docs/snapshot/`, commit retries, issue on
+  failure, IST dates in commit messages; weekly and results modes rebuild the snapshot.
+- Template narrative now lists "investigate next" items with the evidence to request.
+- Prompts P18-P22. Tests: `tests/test_dashboard.py` (every page for every borrower through a strict Streamlit
+  stand-in; Streamlit AppTest in CI), `tests/test_phase6.py`. 94 tests locally (+7 AppTest in CI).
+### Fixed (6.9 defect log)
+- D1 MK1 was blank for every borrower: the latest Yahoo row had no close. Blank closes are now dropped.
+- D2 Dated outputs used the runner's UTC date, so a 03:30 IST run was stamped with the previous day and a
+  snapshot written on another machine could sort as "latest". All dates now use IST; future-dated snapshots
+  are removed before scoring and ignored by alerts.
+- D3 When the live LLM call failed (Gemini 403), the memo fell back to the template instead of the stored,
+  guard-checked run. It now falls back to stored runs first.
+- D4 KEC promoter pledge (Sep-2026) was missing; filled as 0% from shareholding sources (partial verification).
+- D5 Dashboard used `use_container_width`, which current Streamlit releases deprecate; removed everywhere.
+- D6 The rating covenant test treated "stable, reaffirmed" (rubric 20) as a breach; threshold set at 20.
+- D7 What-if ignored the pledge knock-out; a simulated pledge above 50% now applies KO6.
+- `matplotlib` added to requirements; unused `plotly` removed.
+
 ## 0.5.1 — 2026-12-04
 ### Fixed
 - refresh-results push was blocked by GitHub secret scanning: a failed Gemini call raised a

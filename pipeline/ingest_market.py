@@ -33,6 +33,7 @@ def fetch(period: str = "3y") -> pd.DataFrame:
             raise RuntimeError(f"no data returned for {tkr}")
         df = hist.reset_index()[["Date", "Close", "Volume"]]
         df["Date"] = pd.to_datetime(df["Date"]).dt.tz_localize(None).dt.date
+        df = df.dropna(subset=["Close"])          # Yahoo can return a blank close for the live day
         df.insert(0, "id", cid)
         frames.append(df.rename(columns={"Date": "date", "Close": "close", "Volume": "volume"}))
     return pd.concat(frames, ignore_index=True)

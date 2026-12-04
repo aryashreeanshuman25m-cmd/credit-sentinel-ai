@@ -10,8 +10,6 @@ Outputs  data/processed/knockouts.csv        active knock-outs with the rule and
 """
 from __future__ import annotations
 
-from datetime import date
-
 import pandas as pd
 
 from . import config, indicators, scoring
@@ -119,10 +117,22 @@ def previous(cid: str, as_of: str, annual: pd.DataFrame) -> tuple[float | None, 
     return None, "none"
 
 
+def drop_future_snapshots(as_of: str) -> list[str]:
+    """Delete history snapshots dated after `as_of` (e.g. one written by a machine whose clock
+    ran ahead); they would otherwise be treated as the latest snapshot by trajectory and alerts."""
+    removed = []
+    for s in config.HISTORY_DIR.glob("cdps_*.csv"):
+        if s.stem[5:] > as_of:
+            s.unlink()
+            removed.append(s.name)
+    return removed
+
+
 def run() -> dict:
     if not IND.exists():
         return pending("score", "5.4", "waiting for indicators_latest.csv")
-    as_of = date.today().isoformat()
+    as_of = config.today_ist()
+    drop_future_snapshots(as_of)
     ind = pd.read_csv(IND)
     ko = knock_outs(as_of)
     ko.to_csv(config.PROCESSED_DIR / "knockouts.csv", index=False)

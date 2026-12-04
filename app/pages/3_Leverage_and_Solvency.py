@@ -1,34 +1,37 @@
-"""Can the borrower service debt? (Guideline Table 15, page 4; Tracker step 6.3)
-
-Interim view from Phase 4 (steps 4.2 and 4.6): net debt / EBITDA, interest cover, cash DSCR, Altman Z'',
-Ohlson O-score probability and Piotroski F-score on both bases. Full design in step 6.3.
-"""
+"""Can the borrower service its debt? (Guideline Table 15, page 4; Tracker step 6.3)."""
 import streamlit as st
 
 import common  # noqa: F401
-from common import footer, header, load_csv, setup
+from common import fmt_num, footer, header, indicator_values, load_csv, setup, show
 
 setup("Leverage & Solvency")
-cid = header("Leverage & Solvency")
-a = load_csv("data/processed/analysis_annual.csv")
-m = load_csv("data/processed/models_annual.csv")
-if a is None or m is None:
-    st.info("Solvency analysis appears after the results pipeline runs (Tracker steps 4.2 and 4.6).")
-else:
-    st.caption("Interim Phase 4 view · one model alone is not a verdict: compare the three distress models")
-    s = a[a["id"] == cid].set_index("fy")
-    mm = m[m["id"] == cid].set_index("fy")
-    last, lm = s.iloc[-1], mm.iloc[-1]
-    c1, c2, c3, c4, c5 = st.columns(5)
-    c1.metric("Net debt / EBITDA", f"{last['nd_ebitda']:.2f}x")
-    c2.metric("EBIT / finance cost", f"{last['icr_ebit']:.2f}x")
-    c3.metric("Altman Z''", f"{lm['altD_Z']:.2f}", help="> 2.60 safe; 1.10-2.60 grey; < 1.10 distress")
-    c3.caption(lm["altD_Z_zone"])
-    c4.metric("Ohlson P(distress)", f"{lm['ohlD_P']:.0%}")
-    c5.metric("Piotroski F", f"{lm['pioD_F']:.0f} / 9")
-    st.subheader("Distress models over time")
-    st.line_chart(mm[["altD_Z", "altS_Z"]].rename(columns={"altD_Z": "Z'' detail", "altS_Z": "Z'' summary"}))
-    st.line_chart(mm[["ohlD_P", "ohlS_P"]].rename(columns={"ohlD_P": "Ohlson P detail", "ohlS_P": "Ohlson P summary"}))
-    cols = ["current_ratio", "debt_equity", "nd_ebitda", "icr_ebitda", "icr_ebit", "cash_dscr", "roce", "roe"]
-    st.dataframe(s[cols].round(2), use_container_width=True)
+cid = header("Leverage & Solvency", "Can the borrower service its debt, and is leverage moving the wrong way?")
+v = indicator_values(cid)
+c = st.columns(6)
+c[0].metric("Net debt / EBITDA (TTM)", fmt_num(v.get("LS1"), "x"), help="Covenant reference <= 3.0x")
+c[1].metric("Interest cover (EBIT, TTM)", fmt_num(v.get("LS2"), "x"), help="Covenant reference >= 3.0x")
+c[2].metric("Cash DSCR", fmt_num(v.get("LS3"), "x"), help="Covenant reference >= 1.3x")
+c[3].metric("Altman Z''", fmt_num(v.get("LS4")), help="Below 1.1 distress; above 2.6 safe")
+c[4].metric("Ohlson O probability", fmt_num(v.get("LS5"), "%"), help="Above 50% = distress signal")
+c[5].metric("Piotroski F", fmt_num(v.get("LS6"), digits=0) + " / 9" if "LS6" in v else "n/a")
+show("leverage", cid)
+show("distress", cid)
+left, right = st.columns(2)
+with left:
+    st.subheader("Rating history")
+    rh = load_csv("data/raw/ratings_history.csv")
+    if rh is not None:
+        st.dataframe(rh[rh["id"] == cid].sort_values("date", ascending=False)[
+            ["date", "agency", "instrument", "rating", "outlook_watch", "action"]], hide_index=True)
+with right:
+    st.subheader("Debt and net worth (Rs crore)")
+    p = load_csv("data/processed/panel_annual.csv")
+    if p is not None:
+        t = p[(p["id"] == cid) & p["has_detail"]][["fy", "total_debt_incl_leases", "net_debt", "net_worth", "ebitda"]]
+        t = t.assign(debt_to_equity=(t["total_debt_incl_leases"] / t["net_worth"]).round(2))
+        st.dataframe(t.set_index("fy").round(0))
+pl = load_csv("data/raw/pledge.csv")
+if pl is not None:
+    with st.expander("Promoter pledge history"):
+        st.dataframe(pl[pl["id"] == cid], hide_index=True)
 footer()

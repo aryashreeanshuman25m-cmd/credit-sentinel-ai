@@ -41,6 +41,7 @@ from . import (
     ratios,
     reliability,
     score_stage,
+    snapshot,
 )
 
 STAGES = {
@@ -61,13 +62,14 @@ STAGES = {
     "narrative": ai_memo.run,
     "reliability": reliability.run,
     "alerts": alerts.run,
+    "snapshot": snapshot.run,
 }
 
 MODES = {
     "daily": ["market", "indicators", "score", "narrative", "reliability", "alerts"],
-    "weekly": ["events", "textflags", "indicators", "score", "narrative", "reliability", "alerts"],
+    "weekly": ["events", "textflags", "indicators", "score", "narrative", "reliability", "alerts", "snapshot"],
     "results": ["fundamentals", "extract", "clean", "ratios", "forensic", "disclosure", "anomaly", "textflags",
-                "indicators", "score", "backtest", "calibration", "narrative", "reliability", "alerts"],
+                "indicators", "score", "backtest", "calibration", "narrative", "reliability", "alerts", "snapshot"],
 }
 MODES["full"] = list(dict.fromkeys(MODES["results"] + MODES["weekly"] + MODES["daily"]))
 

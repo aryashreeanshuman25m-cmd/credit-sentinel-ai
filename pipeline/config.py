@@ -1,8 +1,10 @@
 """Configuration and path helpers shared by every pipeline stage."""
 from __future__ import annotations
 
+from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -55,6 +57,15 @@ def indicator_specs() -> dict[str, dict]:
         for code, spec in block["indicators"].items():
             out[code] = {**spec, "pillar": pillar}
     return out
+
+
+IST = ZoneInfo("Asia/Kolkata")
+
+
+def today_ist() -> str:
+    """Business date in India (ISO). GitHub runners use UTC, so a 03:30 IST run would otherwise be
+    stamped with the previous day; all dated outputs (as_of, history snapshots) use this instead."""
+    return datetime.now(IST).date().isoformat()
 
 
 def ensure_dirs() -> None:

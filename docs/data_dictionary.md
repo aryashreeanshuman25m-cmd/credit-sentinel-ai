@@ -174,3 +174,16 @@ Benford note: with a few hundred statement lines the MAD expected under a perfec
 | `data/raw/market_returns.csv` | company | dated 12-month return, index return and 52-week drawdown (fallback for MK1/MK2) |
 | `data/raw/ko_decisions.csv` | decision | analyst knock-out decisions (KO4 PNC active; KEC not active) |
 | `data/raw/ai/` | — | stored AI runs (A1 jsonl, A2 corpus and runs, A5 memo runs) and `signoff.csv` (to be filled by the analyst) |
+
+## 8. Phase 6 outputs
+
+| File | Grain | Contents |
+|---|---|---|
+| `data/processed/alerts.csv` | alert | date, id, rule (BAND, MOVE, KO, QTR), severity, CDPS and band before/after, detail, compared_with; rebuilt from `data/history` on every run |
+| `.alerts_new.md` (not committed) | run | new alerts of the latest run; the workflow turns it into a GitHub issue |
+| `docs/snapshot/index.html` | refresh | static, self-contained snapshot of the cockpit, decision, peers, alerts and validation (weekly and results runs) |
+| `data/history/cdps_<IST date>.csv` | day | CDPS snapshot per refresh day (India date); future-dated files are removed |
+
+Dashboard helpers: `pipeline/decision.py` (what-if, covenant tests, monitoring triggers, Word memo),
+`pipeline/peers.py` (archetypes, portfolio stance, differentiators), `pipeline/exhibits.py` + `pipeline/charts.py`
+(the 16 named exhibits).

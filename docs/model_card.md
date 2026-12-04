@@ -68,8 +68,18 @@ Reference labels and register values were prepared by the AI-assisted analyst an
 ## Known limitations
 Small universe and event sample; quarterly balance sheets unavailable (half-yearly carried forward); summary-basis
 proxies in the back-test (rules BT1–BT4); Benford tests have low power on statement line items; market indicators use a
-dated register until the daily price job has a year of history; public data cannot see account conduct (SMA status,
+dated register until the daily price job has a year of history (from December 2026 they use `prices.csv`); the
+trajectory compares today's score with the FY25 annual score until a snapshot at least 182 days old exists (June
+2027), so "Deteriorating"/"Improving" is provisional and the dashboard says so; public data cannot see account conduct (SMA status,
 stock statements); the H1 FY27 filings are shown in the memo as post-period facts but are not yet in the score.
+
+## Use in the dashboard and human oversight (Phases 6-7)
+The score, band and action are shown with their drivers, the verified narrative and the covenant tests. The analyst
+decides: knock-out reviews are recorded in `data/raw/ko_decisions.csv`, AI outputs need sign-off in
+`data/raw/ai/signoff.csv`, and any override of the model's action (at most one band, with the evidence) is written
+in the credit memo. The red-team review (P22) changed the DBL stance from the model's "renew; enhance only with
+conditions" to an analyst override of "renew at existing limits, no enhancement" pending the H1 FY27 cash-flow
+explanation.
 
 ## Change control
 Any change to weights, anchors, floors or prompt wording bumps the version (1.0.x for wording, 1.x for scoring), is

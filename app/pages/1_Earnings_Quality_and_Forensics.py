@@ -1,59 +1,73 @@
-"""Is profit real? (Guideline Table 15, page 2; Tracker step 6.3)
-
-Interim view from Phase 4 (steps 4.4-4.8): Beneish M-score and components, Dechow F, Montier C, Benford
-first-digit test, PBT bridge (core operating vs other income vs exceptional) and rule-based flags.
-The full page design (heat tables, thresholds, anomaly timeline) is built in step 6.3.
-"""
+"""Is profit real? Earnings quality and forensic signals (Guideline Table 15, page 2; Tracker step 6.3)."""
 import pandas as pd
 import streamlit as st
 
 import common  # noqa: F401
-from common import footer, header, load_csv, setup
+from common import fmt_num, footer, header, indicator_values, load_csv, setup, show
 
 setup("Earnings Quality & Forensics")
-cid = header("Earnings Quality & Forensics")
+cid = header("Earnings Quality & Forensics", "Is reported profit real and backed by cash, and do forensic tests flag anything?")
+st.caption("Forensic indicators are signals that warrant investigation, not findings of misstatement.")
+v = indicator_values(cid)
 m = load_csv("data/processed/models_annual.csv")
-b = load_csv("data/processed/profit_bridge.csv")
-bf = load_csv("data/processed/benford_summary.csv")
-fl = load_csv("data/processed/analysis_flags.csv")
-if m is None:
-    st.info("Model outputs appear after the results pipeline runs (Tracker steps 4.4-4.7).")
-else:
-    st.caption("Interim Phase 4 view · forensic indicators are signals for investigation, not findings of misstatement.")
-    mc = m[m["id"] == cid].set_index("fy")
-    last = mc.dropna(subset=["benD_M"]).iloc[-1]
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric(f"Beneish M ({last.name})", f"{last['benD_M']:.2f}", help="> -1.78 likely manipulator; > -2.22 watch")
-    c1.caption(last["benD_M_zone"])
-    dec = mc.dropna(subset=["dec_F"])
-    if len(dec):
-        c2.metric(f"Dechow F ({dec.index[-1]})", f"{dec['dec_F'].iloc[-1]:.2f}", help="> 1 above normal; > 2.45 high")
-        c2.caption(dec["dec_F_zone"].iloc[-1])
-    mon = mc.dropna(subset=["mon_C"])
-    if len(mon):
-        c3.metric(f"Montier C ({mon.index[-1]})", f"{mon['mon_C'].iloc[-1]:.0f} / 6", help="4 or more = strong warning")
-    if bf is not None:
-        r = bf[(bf["id"] == cid) & bf["scope"].str.startswith("pooled")].iloc[0]
-        c4.metric("Benford MAD (pooled)", f"{r['mad']:.4f}", help="Expected MAD for this sample size shown below")
-        c4.caption(f"expected {r['mad_expected']:.4f} · simulated p = {r['p_sim']:.2f}")
-    st.subheader("Beneish M-score: detail (D) and summary (S) bases")
-    st.line_chart(mc[["benD_M", "benS_M"]].rename(columns={"benD_M": "M (detail)", "benS_M": "M (summary)"}))
+mc = m[m["id"] == cid].set_index("fy") if m is not None else pd.DataFrame()
+
+c = st.columns(6)
+c[0].metric("Beneish M (FY26)", fmt_num(v.get("EQ3")), help="Above -2.22 watch; above -1.78 likely manipulator")
+c[1].metric("Dechow F", fmt_num(v.get("FR3")), help="Above 1 = above-normal risk; above 2.45 high")
+c[2].metric("Montier C", fmt_num(v.get("FR2"), digits=0) + " / 6" if "FR2" in v else "n/a", help="4 or more = strong warning")
+c[3].metric("Non-operating share of PBT", fmt_num(v.get("EQ4"), "%"), help="Other income plus exceptional items")
+c[4].metric("CFO / PAT (3 years)", fmt_num(v.get("EQ1"), "x"), help="Below 0.3x = profit not converting to cash")
+c[5].metric("AI anomaly percentile", fmt_num(v.get("FR8"), "%"), help="Isolation Forest, latest quarter (risk-oriented)")
+
+left, right = st.columns(2)
+with left:
+    show("bridge", cid)
+with right:
+    show("mscore", cid)
+
+left, right = st.columns(2)
+with left:
+    show("benford", cid)
+    st.caption("Benford is a weak signal on small samples; it carries a low weight in the score.")
+with right:
+    st.subheader("AI anomaly detector (latest quarter)")
+    an = load_csv("data/processed/anomaly_latest.csv")
+    if an is not None and cid in set(an["id"]):
+        r = an.set_index("id").loc[cid]
+        st.markdown(f"Quarter to **{r['period']}** sits at the **{r['FR8_value']:.0%}** risk percentile of the "
+                    "five-company, multi-quarter panel.")
+        if isinstance(r["top_contributors"], str):
+            st.markdown("Ratios pushing it out of line: " + r["top_contributors"])
+        else:
+            st.caption("No ratio is unusually risky in this quarter.")
+    st.subheader("Audit and disclosure (FY26)")
+    d = load_csv("data/processed/disclosure_flags.csv")
+    if d is not None and cid in set(d["id"]):
+        r = d.set_index("id").loc[cid]
+        st.markdown(f"- Auditor: **{r['auditor']}** · opinion **{r['opinion']}** · emphasis of matter: {r['emphasis_of_matter']}\n"
+                    f"- Key audit matters: {r['kam']}\n"
+                    f"- Audit-trail exception: {r['audit_trail_exception']} · signal {r['FR7_audit_signal']:.0f}/100 ({r['FR7_reason']})\n"
+                    f"- Related-party exposure Rs {r['rpt_exposure_cr']:,.0f} Cr ({r['FR5_rpt_intensity']:.0%} of net worth) · "
+                    f"contingent liabilities {r['FR6_contingent_to_nw']:.0%} of net worth")
+        st.caption(f"Fields human-verified: {r['fields_human_verified']:.0f} of {r['fields_total']:.0f}")
+
+st.subheader("Red flags in rating reports and filings (AI text classifier)")
+tf = load_csv("data/processed/text_flags.csv")
+if tf is not None:
+    t = tf[(tf["id"] == cid)]
+    if t.empty:
+        st.caption("No classified statements for this borrower.")
+    else:
+        t = t.assign(category=t["llm_cat"].fillna(t["cat_lex"]), polarity=t["llm_pol"].fillna(t["pol_lex"]))
+        st.dataframe(t.sort_values(["red_flag", "date"], ascending=[False, False])[
+            ["date", "statement", "category", "polarity", "red_flag", "review_reason", "human_verified"]], hide_index=True)
+
+with st.expander("Beneish components and rule-based flags"):
     comp = ["benD_DSRI", "benD_GMI", "benD_AQI", "benD_SGI", "benD_DEPI", "benD_SGAI", "benD_TATA", "benD_LVGI", "benD_M"]
-    st.dataframe(mc[comp].dropna(how="all").rename(columns=lambda c: c.replace("benD_", "")).round(2),
-                 use_container_width=True)
-    if b is not None:
-        st.subheader("Where does profit before tax come from? (Rs crore)")
-        bb = b[b["id"] == cid].set_index("fy")[["core_operating_pbt", "other_income_ordinary", "exceptional_items", "pbt"]]
-        st.bar_chart(bb.drop(columns="pbt"))
-        st.dataframe(bb.round(1), use_container_width=True)
-    if bf is not None:
-        st.subheader("Benford first-digit distribution (pooled FY22-FY26)")
-        r = bf[(bf["id"] == cid) & bf["scope"].str.startswith("pooled")].iloc[0]
-        import numpy as np
-        dig = pd.DataFrame({"actual": [r[f"p{d}"] for d in range(1, 10)],
-                            "Benford": np.log10(1 + 1 / np.arange(1, 10))}, index=[str(d) for d in range(1, 10)])
-        st.bar_chart(dig)
+    if len(mc):
+        st.dataframe(mc[comp].dropna(how="all").rename(columns=lambda x: x.replace("benD_", "")).round(2))
+    fl = load_csv("data/processed/analysis_flags.csv")
     if fl is not None:
-        st.subheader("Rule-based flags")
-        st.dataframe(fl[fl["id"] == cid].sort_values("fy", ascending=False), hide_index=True, use_container_width=True)
+        st.dataframe(fl[fl["id"] == cid].sort_values("fy", ascending=False), hide_index=True)
 footer()

@@ -17,8 +17,6 @@ Rule-based indicators FR7, MK4 and MK5 are scored with the rubric; their *value*
 """
 from __future__ import annotations
 
-from datetime import date
-
 import numpy as np
 import pandas as pd
 
@@ -105,7 +103,7 @@ def market_from_prices(as_of: str) -> pd.DataFrame | None:
     path = config.RAW_DIR / "prices.csv"
     if not path.exists():
         return None
-    px = pd.read_csv(path, parse_dates=["date"])
+    px = pd.read_csv(path, parse_dates=["date"]).dropna(subset=["close"])
     t = pd.Timestamp(as_of)
     px = px[px["date"] <= t]
     rows = []
@@ -139,7 +137,7 @@ def pledge_latest(as_of: str) -> pd.Series:
 
 
 def latest_snapshot(as_of: str | None = None) -> pd.DataFrame:
-    as_of = as_of or date.today().isoformat()
+    as_of = as_of or config.today_ist()
     base = _p("indicators_phase4")[["id", "code", "fy", "value", "source"]].copy()
     base["period"] = base["fy"]
     base = base.drop(columns="fy")

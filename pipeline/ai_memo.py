@@ -176,6 +176,44 @@ def structured(m: dict) -> dict:
             "high_severity_pillars": sorted({x.get("pillar") for x in m.get("insights", []) if x.get("severity") == "high"})}
 
 
+# What to ask for when an indicator is a top driver (used by the template narrative and the cockpit).
+INVESTIGATE = {
+    "EQ1": ("Profit not turning into cash", "Three-year bridge from PAT to CFO with the largest working-capital movements."),
+    "EQ2": ("High accruals", "Schedule of unbilled revenue, contract assets and provisions with movement over the year."),
+    "EQ3": ("Beneish M-score in the watch zone", "Receivable, gross-margin and asset-quality drivers of the M-score; revenue-recognition policy notes."),
+    "EQ4": ("Profit relies on non-operating income", "Schedule of other income and exceptional gains with the related cash receipts; project-wise EBITDA."),
+    "CF1": ("Weak cash conversion", "Rolling 12-month CFO / EBITDA by quarter and the collections plan for the largest projects."),
+    "CF2": ("Negative free cash flow", "Capex plan, equity commitments to SPVs and funding sources for the next four quarters."),
+    "CF3": ("Long cash conversion cycle", "Ageing of receivables and contract assets beyond 180 days, by client (NHAI, state, private)."),
+    "CF4": ("Working capital days rising", "Drawn versus sanctioned working-capital limits and the reason for the increase in NWC days."),
+    "CF5": ("Volatile operating cash flow", "Quarterly CFO with explanations for large swings; advances received and repaid."),
+    "LS1": ("High leverage", "Debt maturity profile for the next four quarters and the deleveraging plan, including use of monetisation proceeds."),
+    "LS2": ("Thin interest cover", "Interest cost by facility, rate reset dates and EBIT forecast for the next two quarters."),
+    "LS3": ("Debt service cover below comfort", "Cash-flow forecast against scheduled repayments; liquidity buffer and undrawn lines."),
+    "LS4": ("Low Altman Z''", "Working-capital and retained-earnings drivers; any covenant tests already near trigger."),
+    "LS5": ("High Ohlson distress probability", "Liquidity, leverage and recent loss drivers behind the O-score; refinancing plans."),
+    "LS6": ("Low Piotroski F-score", "Which of the nine fundamentals deteriorated and management's explanation."),
+    "FR1": ("Receivables growing faster than revenue", "Client-wise receivable and contract-asset movement, disputed claims and arbitration awards."),
+    "FR2": ("Montier C-score warning", "Explanation for the earnings-versus-cash gap, DSO and DSI increases and asset growth."),
+    "FR3": ("Dechow F-score above normal", "Accrual and receivable drivers of the F-score; any change in accounting estimates."),
+    "FR4": ("Unusual digit pattern in reported numbers", "Treat as a weak signal: reconcile the line items with the largest deviations to source schedules."),
+    "FR5": ("Exposure to related parties", "List of loans, investments and guarantees to SPVs and related parties with security and repayment terms."),
+    "FR6": ("Large contingent liabilities", "Status, probability and timing of the largest contingent claims and guarantees."),
+    "FR7": ("Audit and disclosure signal", "Auditor's emphasis-of-matter and key audit matters; management response and resolution status."),
+    "FR8": ("Anomalous recent quarter", "Explanation for the quarter's unusual ratios flagged by the anomaly model."),
+    "MK1": ("Stock has underperformed the index", "Market and analyst view on order book, execution and balance-sheet concerns."),
+    "MK2": ("Deep share-price drawdown", "Events behind the drawdown; any margin calls on pledged shares."),
+    "MK3": ("Promoter pledge", "Pledge agreements, lenders, margin triggers and promoter plans to release the pledge."),
+    "MK4": ("Adverse rating action", "Rating rationale, agency sensitivities and the company's plan to address them."),
+    "MK5": ("Governance or regulatory event", "Status of the investigation, debarment or regulatory order and its effect on bidding and payments."),
+}
+
+
+def investigate_items(codes: list[str]) -> list[dict]:
+    return [{"item": INVESTIGATE[c][0], "evidence_to_request": INVESTIGATE[c][1], "fields": [c]}
+            for c in codes if c in INVESTIGATE]
+
+
 def template(f: dict) -> dict:
     """Deterministic narrative used when no LLM is available or the LLM output fails the guard."""
     drv = ", ".join(f"{d['name']} ({d['value']})" for d in f["top_drivers"])
@@ -187,7 +225,7 @@ def template(f: dict) -> dict:
     return {"insights": [{"text": f"{d['name']} at {d['value']} adds {d['points_added']} points to the CDPS.",
                           "pillar": d["code"][:2], "severity": "high" if d["score"] and d["score"] >= 75 else "medium",
                           "fields": [d["code"]]} for d in f["top_drivers"]],
-            "investigate": [], "covenants": [{"id": c, "rationale": "linked to a top CDPS driver"}
+            "investigate": investigate_items([d["code"] for d in f["top_drivers"]]), "covenants": [{"id": c, "rationale": "linked to a top CDPS driver"}
                                              for c in f["selected_covenants"]],
             "memo": memo, "source": "template"}
 
@@ -224,10 +262,10 @@ def run() -> dict:
                     log_rows.append({"module": "A5", "output_id": f"{cid}-{rid}", "check": "llm call",
                                      "result": "error", "detail": llm.redact(exc)[:200]})
             route = f"{llm.provider()} via pipeline/llm.py"
-        else:
+        if not runs:   # no key, or every live call failed (quota, 403): fall back to stored runs
             for p in sorted(RUNS_DIR.glob(f"{cid}_*.json")) if RUNS_DIR.exists() else []:
                 runs[p.stem.split("_", 1)[1]] = json.loads(p.read_text(encoding="utf-8"))
-            route = "stored run"
+            route = "stored run" if not llm.available() else "stored run (live LLM call failed)"
         chosen, status = template(f), "template (no verified LLM narrative)"
         passed = {}
         for rid, m in runs.items():

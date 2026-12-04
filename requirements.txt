@@ -12,4 +12,4 @@ openpyxl>=3.1
 python-docx>=1.1
 anthropic>=0.40
 streamlit>=1.37
-plotly>=5.22
+matplotlib>=3.8
