@@ -80,7 +80,7 @@ KEC,FR7,50.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-04
 KEC,FR8,0.98,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-04
 KEC,MK1,-0.5799825787761038,prices.csv (daily closes),2026-12-04,2026-12-04
 KEC,MK2,-0.6186582314136942,prices.csv (daily closes),2026-12-04,2026-12-04
-KEC,MK3,,pledge.csv (latest quarter),2026-12-04,2026-12-04
+KEC,MK3,0.0,pledge.csv (latest quarter),2026-12-04,2026-12-04
 KEC,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-04,2026-12-04
 KEC,MK5,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-04,2026-12-04
 KPIL,EQ1,1.5568,analysis_annual.cfo_pat_3y,FY26,2026-12-04

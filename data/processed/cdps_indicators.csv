@@ -78,11 +78,11 @@ KEC,FR5,Related-party intensity (/ net worth),FR,0.6209,FY26,100.0,100.0,100.0,d
 KEC,FR6,Contingent liabilities (/ net worth),FR,0.0306,FY26,0.0,0.0,0.0,disclosure_flags.FR6_contingent_to_nw,0.0
 KEC,FR7,Audit and disclosure signal (rubric 0/25/50/75/100),FR,50.0,FY26,50.0,,50.0,disclosure_flags.FR7_audit_signal,1.25
 KEC,FR8,AI anomaly score (Isolation Forest percentile),FR,0.98,2026-09-30,100.0,,100.0,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2.5
-KEC,MK1,12-month excess return vs Nifty Infra,MK,-0.5799825787761038,2026-12-04,100.0,100.0,100.0,prices.csv (daily closes),2.5
-KEC,MK2,12-month max drawdown,MK,-0.6186582314136942,2026-12-04,100.0,100.0,100.0,prices.csv (daily closes),2.5
-KEC,MK3,Promoter pledge (% of promoter shares),MK,,2026-12-04,,,,pledge.csv (latest quarter),0.0
-KEC,MK4,Rating action signal (0/20/60/80/100),MK,20.0,2026-12-04,20.0,,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",0.5
-KEC,MK5,Governance / regulatory event signal (0/30/100),MK,30.0,2026-12-04,30.0,,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",0.75
+KEC,MK1,12-month excess return vs Nifty Infra,MK,-0.5799825787761038,2026-12-04,100.0,100.0,100.0,prices.csv (daily closes),2.0
+KEC,MK2,12-month max drawdown,MK,-0.6186582314136942,2026-12-04,100.0,100.0,100.0,prices.csv (daily closes),2.0
+KEC,MK3,Promoter pledge (% of promoter shares),MK,0.0,2026-12-04,0.0,,0.0,pledge.csv (latest quarter),0.0
+KEC,MK4,Rating action signal (0/20/60/80/100),MK,20.0,2026-12-04,20.0,,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",0.4
+KEC,MK5,Governance / regulatory event signal (0/30/100),MK,30.0,2026-12-04,30.0,,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",0.6
 KPIL,EQ1,CFO / PAT (3-yr cumulative),EQ,1.5568,FY26,0.0,25.0,7.5,analysis_annual.cfo_pat_3y,0.375
 KPIL,EQ2,Sloan accruals ((PAT - CFO) / avg TA),EQ,-0.0189,FY26,20.73333333333333,25.0,22.01333333333333,analysis_annual.sloan_accruals,1.101
 KPIL,EQ3,Beneish M-score (8-variable),EQ,-2.510167,FY26,0.0,,0.0,models_annual.benD_M,0.0

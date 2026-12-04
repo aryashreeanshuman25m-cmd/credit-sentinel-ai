@@ -4,10 +4,10 @@
   "as_of": "2026-12-04",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
-  "cdps": 71.61,
+  "cdps": 70.36,
   "band": "Elevated",
   "previous_cdps": 56.44,
-  "cdps_change": 15.17,
+  "cdps_change": 13.92,
   "trajectory": "Deteriorating",
   "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
   "decision": {
@@ -22,7 +22,7 @@
     "CF": 78.2,
     "LS": 72.1,
     "FR": 66.5,
-    "MK": 62.5
+    "MK": 50.0
   },
   "knock_outs": [],
   "top_drivers": [
@@ -179,8 +179,8 @@
     },
     "MK3": {
       "name": "Promoter pledge (% of promoter shares)",
-      "value": null,
-      "score": null
+      "value": 0.0,
+      "score": 0.0
     },
     "MK4": {
       "name": "Rating action signal (0/20/60/80/100)",
