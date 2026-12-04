@@ -1,13 +1,13 @@
 {
   "company": "Ashoka Buildcon Ltd",
   "id": "ASHOKA",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
-  "cdps": 51.79,
+  "cdps": 52.59,
   "band": "Moderate",
   "previous_cdps": 25.0,
-  "cdps_change": 26.79,
+  "cdps_change": 27.59,
   "trajectory": "Deteriorating",
   "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
   "decision": {
@@ -22,7 +22,7 @@
     "CF": 61.7,
     "LS": 29.9,
     "FR": 47.0,
-    "MK": 31.3
+    "MK": 39.3
   },
   "knock_outs": [],
   "top_drivers": [
@@ -169,8 +169,8 @@
     },
     "MK1": {
       "name": "12-month excess return vs Nifty Infra",
-      "value": null,
-      "score": null
+      "value": -0.32,
+      "score": 71.0
     },
     "MK2": {
       "name": "12-month max drawdown",

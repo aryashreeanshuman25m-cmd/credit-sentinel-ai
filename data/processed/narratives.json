@@ -1,7 +1,7 @@
 {
   "ASHOKA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "insights": [
       {
         "text": "Sloan accruals ((PAT - CFO) / avg TA) at 0.115 adds 5.0 points to the CDPS.",
@@ -35,12 +35,12 @@
         "rationale": "linked to a top CDPS driver"
       }
     ],
-    "memo": "Ashoka Buildcon Ltd: CDPS 51.79 (Moderate), trajectory Deteriorating against 25.0. Main drivers: Sloan accruals ((PAT - CFO) / avg TA) (0.115), Beneish M-score (8-variable) (-1.013), Non-operating share of PBT (0.803). Knock-outs: none. Recommended action: Renew at existing limits (Elevated band after trajectory); monitoring: Monthly stock and book-debt statements; receivable ageing.",
+    "memo": "Ashoka Buildcon Ltd: CDPS 52.59 (Moderate), trajectory Deteriorating against 25.0. Main drivers: Sloan accruals ((PAT - CFO) / avg TA) (0.115), Beneish M-score (8-variable) (-1.013), Non-operating share of PBT (0.803). Knock-outs: none. Recommended action: Renew at existing limits (Elevated band after trajectory); monitoring: Monthly stock and book-debt statements; receivable ageing.",
     "source": "template"
   },
   "DBL": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "insights": [
       {
         "text": "Net debt / EBITDA (TTM) at 5.613 adds 5.0 points to the CDPS.",
@@ -82,12 +82,12 @@
         "rationale": "linked to a top CDPS driver"
       }
     ],
-    "memo": "Dilip Buildcon Ltd: CDPS 47.7 (Moderate), trajectory Stable against 44.15. Main drivers: Net debt / EBITDA (TTM) (5.613), Interest coverage (EBIT / finance cost, TTM) (1.25), Non-operating share of PBT (0.775). Knock-outs: none. Recommended action: Renew; enhance only with conditions (Moderate band after trajectory); monitoring: Quarterly review.",
+    "memo": "Dilip Buildcon Ltd: CDPS 47.91 (Moderate), trajectory Stable against 44.15. Main drivers: Net debt / EBITDA (TTM) (5.613), Interest coverage (EBIT / finance cost, TTM) (1.25), Non-operating share of PBT (0.775). Knock-outs: none. Recommended action: Renew; enhance only with conditions (Moderate band after trajectory); monitoring: Quarterly review.",
     "source": "template"
   },
   "KEC": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "insights": [
       {
         "text": "CFO / PAT (3-yr cumulative) at 0.207 adds 5.0 points to the CDPS.",
@@ -121,12 +121,12 @@
         "rationale": "linked to a top CDPS driver"
       }
     ],
-    "memo": "KEC International Ltd: CDPS 70.36 (Elevated), trajectory Deteriorating against 56.44. Main drivers: CFO / PAT (3-yr cumulative) (0.207), Cash DSCR (0.315), Interest coverage (EBIT / finance cost, TTM) (1.774). Knock-outs: none. Recommended action: Reduce / exit; seek additional security (High band after trajectory); monitoring: Fortnightly; EWS escalation; forensic review per bank policy.",
+    "memo": "KEC International Ltd: CDPS 71.61 (Elevated), trajectory Deteriorating against 56.44. Main drivers: CFO / PAT (3-yr cumulative) (0.207), Cash DSCR (0.315), Interest coverage (EBIT / finance cost, TTM) (1.774). Knock-outs: none. Recommended action: Reduce / exit; seek additional security (High band after trajectory); monitoring: Fortnightly; EWS escalation; forensic review per bank policy.",
     "source": "template"
   },
   "KPIL": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "insights": [
       {
         "text": "Ohlson O-score probability at 0.429 adds 2.86 points to the CDPS.",
@@ -160,12 +160,12 @@
         "rationale": "linked to a top CDPS driver"
       }
     ],
-    "memo": "Kalpataru Projects International Ltd: CDPS 18.7 (Low), trajectory Improving against 29.05. Main drivers: Ohlson O-score probability (0.429), Cash conversion cycle incl. contract assets (days) (151.266), Benford first-digit MAD excess over expected (0.011). Knock-outs: none. Recommended action: Sanction / renew / enhance (Low band after trajectory); monitoring: Annual review; quarterly results scan.",
+    "memo": "Kalpataru Projects International Ltd: CDPS 18.43 (Low), trajectory Improving against 29.05. Main drivers: Ohlson O-score probability (0.429), Cash conversion cycle incl. contract assets (days) (151.266), Benford first-digit MAD excess over expected (0.011). Knock-outs: none. Recommended action: Sanction / renew / enhance (Low band after trajectory); monitoring: Annual review; quarterly results scan.",
     "source": "template"
   },
   "PNCINFRA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "insights": [
       {
         "text": "CFO volatility (CoV, 5 yrs) at 5.029 adds 4.0 points to the CDPS.",
