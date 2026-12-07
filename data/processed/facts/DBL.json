@@ -1,13 +1,13 @@
 {
   "company": "Dilip Buildcon Ltd",
   "id": "DBL",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
-  "cdps": 47.91,
+  "cdps": 47.94,
   "band": "Moderate",
   "previous_cdps": 44.15,
-  "cdps_change": 3.76,
+  "cdps_change": 3.79,
   "trajectory": "Stable",
   "trajectory_basis": "FY25 annual CDPS (no snapshot >= 182 days old yet)",
   "decision": {
@@ -22,7 +22,7 @@
     "CF": 54.5,
     "LS": 53.6,
     "FR": 48.0,
-    "MK": 21.4
+    "MK": 21.8
   },
   "knock_outs": [],
   "top_drivers": [
@@ -171,8 +171,8 @@
     },
     "MK1": {
       "name": "12-month excess return vs Nifty Infra",
-      "value": -0.127,
-      "score": 29.7
+      "value": -0.136,
+      "score": 31.4
     },
     "MK2": {
       "name": "12-month max drawdown",

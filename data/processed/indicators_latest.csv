@@ -1,141 +1,141 @@
 id,code,value,source,period,as_of
-ASHOKA,EQ1,0.6369,analysis_annual.cfo_pat_3y,FY26,2026-12-06
-ASHOKA,EQ2,0.1148,analysis_annual.sloan_accruals,FY26,2026-12-06
-ASHOKA,EQ3,-1.013391,models_annual.benD_M,FY26,2026-12-06
-ASHOKA,EQ4,0.803483,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-06
-ASHOKA,CF1,0.4374,analysis_annual.cfo_ebitda_3y,FY26,2026-12-06
-ASHOKA,CF2,0.0728,analysis_annual.fcf_margin,FY26,2026-12-06
-ASHOKA,CF3,194.2751,analysis_annual.ccc_incl_ca,FY26,2026-12-06
-ASHOKA,CF4,75.0993,analysis_annual.delta_nwc_days,FY26,2026-12-06
-ASHOKA,CF5,0.662195,analysis_annual.cfo_cov_5y,FY26,2026-12-06
-ASHOKA,LS1,1.1861863049095607,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-06
-ASHOKA,LS2,2.237136,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-06
-ASHOKA,LS3,1.3906,analysis_annual.cash_dscr,FY26,2026-12-06
-ASHOKA,LS4,6.188425,models_annual.altD_Z,FY26,2026-12-06
-ASHOKA,LS5,0.06298,models_annual.ohlD_P,FY26,2026-12-06
-ASHOKA,LS6,5.0,models_annual.pioD_F,FY26,2026-12-06
-ASHOKA,FR1,0.516974,panel_annual.rec_stretch_pp,FY26,2026-12-06
-ASHOKA,FR2,4.0,models_annual.mon_C,FY26,2026-12-06
-ASHOKA,FR3,0.690861,models_annual.dec_F,FY26,2026-12-06
-ASHOKA,FR4,0.006381,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-06
-ASHOKA,FR5,0.0905,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-06
-ASHOKA,FR6,0.0685,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-06
-ASHOKA,FR7,50.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-06
-ASHOKA,FR8,0.76,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-06
-ASHOKA,MK1,-0.32002223396126317,prices.csv (daily closes),2026-12-04,2026-12-06
-ASHOKA,MK2,-0.45180037102015935,prices.csv (daily closes),2026-12-04,2026-12-06
-ASHOKA,MK3,0.0,pledge.csv (latest quarter),2026-12-06,2026-12-06
-ASHOKA,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-06,2026-12-06
-ASHOKA,MK5,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-06,2026-12-06
-DBL,EQ1,0.9902,analysis_annual.cfo_pat_3y,FY26,2026-12-06
-DBL,EQ2,0.01,analysis_annual.sloan_accruals,FY26,2026-12-06
-DBL,EQ3,-2.177328,models_annual.benD_M,FY26,2026-12-06
-DBL,EQ4,0.775187,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-06
-DBL,CF1,0.4517,analysis_annual.cfo_ebitda_3y,FY26,2026-12-06
-DBL,CF2,0.1382,analysis_annual.fcf_margin,FY26,2026-12-06
-DBL,CF3,167.5002,analysis_annual.ccc_incl_ca,FY26,2026-12-06
-DBL,CF4,60.2934,analysis_annual.delta_nwc_days,FY26,2026-12-06
-DBL,CF5,0.71596,analysis_annual.cfo_cov_5y,FY26,2026-12-06
-DBL,LS1,5.612772777101096,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-06
-DBL,LS2,1.249769,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-06
-DBL,LS3,1.2068,analysis_annual.cash_dscr,FY26,2026-12-06
-DBL,LS4,3.211358,models_annual.altD_Z,FY26,2026-12-06
-DBL,LS5,0.29282,models_annual.ohlD_P,FY26,2026-12-06
-DBL,LS6,6.0,models_annual.pioD_F,FY26,2026-12-06
-DBL,FR1,0.435088,panel_annual.rec_stretch_pp,FY26,2026-12-06
-DBL,FR2,4.0,models_annual.mon_C,FY26,2026-12-06
-DBL,FR3,1.350225,models_annual.dec_F,FY26,2026-12-06
-DBL,FR4,0.002433,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-06
-DBL,FR5,0.2225,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-06
-DBL,FR6,0.2175,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-06
-DBL,FR7,25.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-06
-DBL,FR8,0.9,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-06
-DBL,MK1,-0.1269000956569244,prices.csv (daily closes),2026-12-04,2026-12-06
-DBL,MK2,-0.25854957092304387,prices.csv (daily closes),2026-12-04,2026-12-06
-DBL,MK3,0.1416,pledge.csv (latest quarter),2026-12-06,2026-12-06
-DBL,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-06,2026-12-06
-DBL,MK5,0.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-06,2026-12-06
-KEC,EQ1,0.2073,analysis_annual.cfo_pat_3y,FY26,2026-12-06
-KEC,EQ2,0.0431,analysis_annual.sloan_accruals,FY26,2026-12-06
-KEC,EQ3,-2.200303,models_annual.benD_M,FY26,2026-12-06
-KEC,EQ4,0.014572,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-06
-KEC,CF1,0.0721,analysis_annual.cfo_ebitda_3y,FY26,2026-12-06
-KEC,CF2,-0.0294,analysis_annual.fcf_margin,FY26,2026-12-06
-KEC,CF3,144.573,analysis_annual.ccc_incl_ca,FY26,2026-12-06
-KEC,CF4,31.3025,analysis_annual.delta_nwc_days,FY26,2026-12-06
-KEC,CF5,3.499845,analysis_annual.cfo_cov_5y,FY26,2026-12-06
-KEC,LS1,4.0916805555555555,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-06
-KEC,LS2,1.774425,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-06
-KEC,LS3,0.3145,analysis_annual.cash_dscr,FY26,2026-12-06
-KEC,LS4,2.496107,models_annual.altD_Z,FY26,2026-12-06
-KEC,LS5,0.547606,models_annual.ohlD_P,FY26,2026-12-06
-KEC,LS6,4.0,models_annual.pioD_F,FY26,2026-12-06
-KEC,FR1,0.079842,panel_annual.rec_stretch_pp,FY26,2026-12-06
-KEC,FR2,5.0,models_annual.mon_C,FY26,2026-12-06
-KEC,FR3,2.428121,models_annual.dec_F,FY26,2026-12-06
-KEC,FR4,0.005145,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-06
-KEC,FR5,0.6209,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-06
-KEC,FR6,0.0306,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-06
-KEC,FR7,50.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-06
-KEC,FR8,0.98,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-06
-KEC,MK1,-0.5799825787761038,prices.csv (daily closes),2026-12-04,2026-12-06
-KEC,MK2,-0.6186582314136942,prices.csv (daily closes),2026-12-04,2026-12-06
-KEC,MK3,0.0,pledge.csv (latest quarter),2026-12-06,2026-12-06
-KEC,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-06,2026-12-06
-KEC,MK5,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-06,2026-12-06
-KPIL,EQ1,1.5568,analysis_annual.cfo_pat_3y,FY26,2026-12-06
-KPIL,EQ2,-0.0189,analysis_annual.sloan_accruals,FY26,2026-12-06
-KPIL,EQ3,-2.510167,models_annual.benD_M,FY26,2026-12-06
-KPIL,EQ4,0.141497,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-06
-KPIL,CF1,0.5787,analysis_annual.cfo_ebitda_3y,FY26,2026-12-06
-KPIL,CF2,0.0309,analysis_annual.fcf_margin,FY26,2026-12-06
-KPIL,CF3,151.266,analysis_annual.ccc_incl_ca,FY26,2026-12-06
-KPIL,CF4,-6.3346,analysis_annual.delta_nwc_days,FY26,2026-12-06
-KPIL,CF5,0.377118,analysis_annual.cfo_cov_5y,FY26,2026-12-06
-KPIL,LS1,0.4788937282229965,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-06
-KPIL,LS2,4.257831,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-06
-KPIL,LS3,1.7965,analysis_annual.cash_dscr,FY26,2026-12-06
-KPIL,LS4,2.642986,models_annual.altD_Z,FY26,2026-12-06
-KPIL,LS5,0.428524,models_annual.ohlD_P,FY26,2026-12-06
-KPIL,LS6,8.0,models_annual.pioD_F,FY26,2026-12-06
-KPIL,FR1,-0.09359,panel_annual.rec_stretch_pp,FY26,2026-12-06
-KPIL,FR2,2.0,models_annual.mon_C,FY26,2026-12-06
-KPIL,FR3,0.683277,models_annual.dec_F,FY26,2026-12-06
-KPIL,FR4,0.010636,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-06
-KPIL,FR5,0.3211,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-06
-KPIL,FR6,0.0328,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-06
-KPIL,FR7,25.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-06
-KPIL,FR8,0.34,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-06
-KPIL,MK1,0.14814722914009182,prices.csv (daily closes),2026-12-04,2026-12-06
-KPIL,MK2,-0.1790178532447564,prices.csv (daily closes),2026-12-04,2026-12-06
-KPIL,MK3,0.24559999999999998,pledge.csv (latest quarter),2026-12-06,2026-12-06
-KPIL,MK4,0.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-06,2026-12-06
-KPIL,MK5,0.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-06,2026-12-06
-PNCINFRA,EQ1,1.6847,analysis_annual.cfo_pat_3y,FY26,2026-12-06
-PNCINFRA,EQ2,-0.2357,analysis_annual.sloan_accruals,FY26,2026-12-06
-PNCINFRA,EQ3,-3.152064,models_annual.benD_M,FY26,2026-12-06
-PNCINFRA,EQ4,0.244496,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-06
-PNCINFRA,CF1,0.8268,analysis_annual.cfo_ebitda_3y,FY26,2026-12-06
-PNCINFRA,CF2,0.8872,analysis_annual.fcf_margin,FY26,2026-12-06
-PNCINFRA,CF3,133.0808,analysis_annual.ccc_incl_ca,FY26,2026-12-06
-PNCINFRA,CF4,68.3166,analysis_annual.delta_nwc_days,FY26,2026-12-06
-PNCINFRA,CF5,5.029433,analysis_annual.cfo_cov_5y,FY26,2026-12-06
-PNCINFRA,LS1,1.7897138437741684,panel_quarterly.net_debt / ebitda_ttm,Q1FY27 TTM,2026-12-06
-PNCINFRA,LS2,2.246654,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-06
-PNCINFRA,LS3,4.3324,analysis_annual.cash_dscr,FY26,2026-12-06
-PNCINFRA,LS4,5.134318,models_annual.altD_Z,FY26,2026-12-06
-PNCINFRA,LS5,0.171329,models_annual.ohlD_P,FY26,2026-12-06
-PNCINFRA,LS6,6.0,models_annual.pioD_F,FY26,2026-12-06
-PNCINFRA,FR1,0.447415,panel_annual.rec_stretch_pp,FY26,2026-12-06
-PNCINFRA,FR2,4.0,models_annual.mon_C,FY26,2026-12-06
-PNCINFRA,FR3,0.622207,models_annual.dec_F,FY26,2026-12-06
-PNCINFRA,FR4,0.010943,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-06
-PNCINFRA,FR5,0.0837,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-06
-PNCINFRA,FR6,0.5474,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-06
-PNCINFRA,FR7,0.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-06
-PNCINFRA,FR8,0.22,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-06
-PNCINFRA,MK1,-0.5244510326571878,prices.csv (daily closes),2026-12-04,2026-12-06
-PNCINFRA,MK2,-0.5544130873056795,prices.csv (daily closes),2026-12-04,2026-12-06
-PNCINFRA,MK3,0.0,pledge.csv (latest quarter),2026-12-06,2026-12-06
-PNCINFRA,MK4,60.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-06,2026-12-06
-PNCINFRA,MK5,100.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-06,2026-12-06
+ASHOKA,EQ1,0.6369,analysis_annual.cfo_pat_3y,FY26,2026-12-07
+ASHOKA,EQ2,0.1148,analysis_annual.sloan_accruals,FY26,2026-12-07
+ASHOKA,EQ3,-1.013391,models_annual.benD_M,FY26,2026-12-07
+ASHOKA,EQ4,0.803483,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-07
+ASHOKA,CF1,0.4374,analysis_annual.cfo_ebitda_3y,FY26,2026-12-07
+ASHOKA,CF2,0.0728,analysis_annual.fcf_margin,FY26,2026-12-07
+ASHOKA,CF3,194.2751,analysis_annual.ccc_incl_ca,FY26,2026-12-07
+ASHOKA,CF4,75.0993,analysis_annual.delta_nwc_days,FY26,2026-12-07
+ASHOKA,CF5,0.662195,analysis_annual.cfo_cov_5y,FY26,2026-12-07
+ASHOKA,LS1,1.1861863049095607,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-07
+ASHOKA,LS2,2.237136,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-07
+ASHOKA,LS3,1.3906,analysis_annual.cash_dscr,FY26,2026-12-07
+ASHOKA,LS4,6.188425,models_annual.altD_Z,FY26,2026-12-07
+ASHOKA,LS5,0.06298,models_annual.ohlD_P,FY26,2026-12-07
+ASHOKA,LS6,5.0,models_annual.pioD_F,FY26,2026-12-07
+ASHOKA,FR1,0.516974,panel_annual.rec_stretch_pp,FY26,2026-12-07
+ASHOKA,FR2,4.0,models_annual.mon_C,FY26,2026-12-07
+ASHOKA,FR3,0.690861,models_annual.dec_F,FY26,2026-12-07
+ASHOKA,FR4,0.006381,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-07
+ASHOKA,FR5,0.0905,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-07
+ASHOKA,FR6,0.0685,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-07
+ASHOKA,FR7,50.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-07
+ASHOKA,FR8,0.76,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-07
+ASHOKA,MK1,-0.35296550523542947,prices.csv (daily closes),2026-12-07,2026-12-07
+ASHOKA,MK2,-0.45180037102015935,prices.csv (daily closes),2026-12-07,2026-12-07
+ASHOKA,MK3,0.0,pledge.csv (latest quarter),2026-12-07,2026-12-07
+ASHOKA,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-07,2026-12-07
+ASHOKA,MK5,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-07,2026-12-07
+DBL,EQ1,0.9902,analysis_annual.cfo_pat_3y,FY26,2026-12-07
+DBL,EQ2,0.01,analysis_annual.sloan_accruals,FY26,2026-12-07
+DBL,EQ3,-2.177328,models_annual.benD_M,FY26,2026-12-07
+DBL,EQ4,0.775187,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-07
+DBL,CF1,0.4517,analysis_annual.cfo_ebitda_3y,FY26,2026-12-07
+DBL,CF2,0.1382,analysis_annual.fcf_margin,FY26,2026-12-07
+DBL,CF3,167.5002,analysis_annual.ccc_incl_ca,FY26,2026-12-07
+DBL,CF4,60.2934,analysis_annual.delta_nwc_days,FY26,2026-12-07
+DBL,CF5,0.71596,analysis_annual.cfo_cov_5y,FY26,2026-12-07
+DBL,LS1,5.612772777101096,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-07
+DBL,LS2,1.249769,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-07
+DBL,LS3,1.2068,analysis_annual.cash_dscr,FY26,2026-12-07
+DBL,LS4,3.211358,models_annual.altD_Z,FY26,2026-12-07
+DBL,LS5,0.29282,models_annual.ohlD_P,FY26,2026-12-07
+DBL,LS6,6.0,models_annual.pioD_F,FY26,2026-12-07
+DBL,FR1,0.435088,panel_annual.rec_stretch_pp,FY26,2026-12-07
+DBL,FR2,4.0,models_annual.mon_C,FY26,2026-12-07
+DBL,FR3,1.350225,models_annual.dec_F,FY26,2026-12-07
+DBL,FR4,0.002433,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-07
+DBL,FR5,0.2225,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-07
+DBL,FR6,0.2175,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-07
+DBL,FR7,25.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-07
+DBL,FR8,0.9,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-07
+DBL,MK1,-0.13632253192298494,prices.csv (daily closes),2026-12-07,2026-12-07
+DBL,MK2,-0.25854957092304387,prices.csv (daily closes),2026-12-07,2026-12-07
+DBL,MK3,0.1416,pledge.csv (latest quarter),2026-12-07,2026-12-07
+DBL,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-07,2026-12-07
+DBL,MK5,0.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-07,2026-12-07
+KEC,EQ1,0.2073,analysis_annual.cfo_pat_3y,FY26,2026-12-07
+KEC,EQ2,0.0431,analysis_annual.sloan_accruals,FY26,2026-12-07
+KEC,EQ3,-2.200303,models_annual.benD_M,FY26,2026-12-07
+KEC,EQ4,0.014572,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-07
+KEC,CF1,0.0721,analysis_annual.cfo_ebitda_3y,FY26,2026-12-07
+KEC,CF2,-0.0294,analysis_annual.fcf_margin,FY26,2026-12-07
+KEC,CF3,144.573,analysis_annual.ccc_incl_ca,FY26,2026-12-07
+KEC,CF4,31.3025,analysis_annual.delta_nwc_days,FY26,2026-12-07
+KEC,CF5,3.499845,analysis_annual.cfo_cov_5y,FY26,2026-12-07
+KEC,LS1,4.0916805555555555,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-07
+KEC,LS2,1.774425,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-07
+KEC,LS3,0.3145,analysis_annual.cash_dscr,FY26,2026-12-07
+KEC,LS4,2.496107,models_annual.altD_Z,FY26,2026-12-07
+KEC,LS5,0.547606,models_annual.ohlD_P,FY26,2026-12-07
+KEC,LS6,4.0,models_annual.pioD_F,FY26,2026-12-07
+KEC,FR1,0.079842,panel_annual.rec_stretch_pp,FY26,2026-12-07
+KEC,FR2,5.0,models_annual.mon_C,FY26,2026-12-07
+KEC,FR3,2.428121,models_annual.dec_F,FY26,2026-12-07
+KEC,FR4,0.005145,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-07
+KEC,FR5,0.6209,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-07
+KEC,FR6,0.0306,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-07
+KEC,FR7,50.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-07
+KEC,FR8,0.98,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-07
+KEC,MK1,-0.5839861516199585,prices.csv (daily closes),2026-12-07,2026-12-07
+KEC,MK2,-0.6186582314136942,prices.csv (daily closes),2026-12-07,2026-12-07
+KEC,MK3,0.0,pledge.csv (latest quarter),2026-12-07,2026-12-07
+KEC,MK4,20.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-07,2026-12-07
+KEC,MK5,30.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-07,2026-12-07
+KPIL,EQ1,1.5568,analysis_annual.cfo_pat_3y,FY26,2026-12-07
+KPIL,EQ2,-0.0189,analysis_annual.sloan_accruals,FY26,2026-12-07
+KPIL,EQ3,-2.510167,models_annual.benD_M,FY26,2026-12-07
+KPIL,EQ4,0.141497,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-07
+KPIL,CF1,0.5787,analysis_annual.cfo_ebitda_3y,FY26,2026-12-07
+KPIL,CF2,0.0309,analysis_annual.fcf_margin,FY26,2026-12-07
+KPIL,CF3,151.266,analysis_annual.ccc_incl_ca,FY26,2026-12-07
+KPIL,CF4,-6.3346,analysis_annual.delta_nwc_days,FY26,2026-12-07
+KPIL,CF5,0.377118,analysis_annual.cfo_cov_5y,FY26,2026-12-07
+KPIL,LS1,0.4788937282229965,panel_quarterly.net_debt / ebitda_ttm,Q2FY27 TTM,2026-12-07
+KPIL,LS2,4.257831,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-07
+KPIL,LS3,1.7965,analysis_annual.cash_dscr,FY26,2026-12-07
+KPIL,LS4,2.642986,models_annual.altD_Z,FY26,2026-12-07
+KPIL,LS5,0.428524,models_annual.ohlD_P,FY26,2026-12-07
+KPIL,LS6,8.0,models_annual.pioD_F,FY26,2026-12-07
+KPIL,FR1,-0.09359,panel_annual.rec_stretch_pp,FY26,2026-12-07
+KPIL,FR2,2.0,models_annual.mon_C,FY26,2026-12-07
+KPIL,FR3,0.683277,models_annual.dec_F,FY26,2026-12-07
+KPIL,FR4,0.010636,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-07
+KPIL,FR5,0.3211,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-07
+KPIL,FR6,0.0328,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-07
+KPIL,FR7,25.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-07
+KPIL,FR8,0.34,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-07
+KPIL,MK1,0.15399380550882746,prices.csv (daily closes),2026-12-07,2026-12-07
+KPIL,MK2,-0.1790178532447564,prices.csv (daily closes),2026-12-07,2026-12-07
+KPIL,MK3,0.24559999999999998,pledge.csv (latest quarter),2026-12-07,2026-12-07
+KPIL,MK4,0.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-07,2026-12-07
+KPIL,MK5,0.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-07,2026-12-07
+PNCINFRA,EQ1,1.6847,analysis_annual.cfo_pat_3y,FY26,2026-12-07
+PNCINFRA,EQ2,-0.2357,analysis_annual.sloan_accruals,FY26,2026-12-07
+PNCINFRA,EQ3,-3.152064,models_annual.benD_M,FY26,2026-12-07
+PNCINFRA,EQ4,0.244496,analysis_quarterly.other_income_share_pbt_ttm,Q2FY27 TTM,2026-12-07
+PNCINFRA,CF1,0.8268,analysis_annual.cfo_ebitda_3y,FY26,2026-12-07
+PNCINFRA,CF2,0.8872,analysis_annual.fcf_margin,FY26,2026-12-07
+PNCINFRA,CF3,133.0808,analysis_annual.ccc_incl_ca,FY26,2026-12-07
+PNCINFRA,CF4,68.3166,analysis_annual.delta_nwc_days,FY26,2026-12-07
+PNCINFRA,CF5,5.029433,analysis_annual.cfo_cov_5y,FY26,2026-12-07
+PNCINFRA,LS1,1.7897138437741684,panel_quarterly.net_debt / ebitda_ttm,Q1FY27 TTM,2026-12-07
+PNCINFRA,LS2,2.246654,analysis_quarterly.icr_ebit_ttm,Q2FY27 TTM,2026-12-07
+PNCINFRA,LS3,4.3324,analysis_annual.cash_dscr,FY26,2026-12-07
+PNCINFRA,LS4,5.134318,models_annual.altD_Z,FY26,2026-12-07
+PNCINFRA,LS5,0.171329,models_annual.ohlD_P,FY26,2026-12-07
+PNCINFRA,LS6,6.0,models_annual.pioD_F,FY26,2026-12-07
+PNCINFRA,FR1,0.447415,panel_annual.rec_stretch_pp,FY26,2026-12-07
+PNCINFRA,FR2,4.0,models_annual.mon_C,FY26,2026-12-07
+PNCINFRA,FR3,0.622207,models_annual.dec_F,FY26,2026-12-07
+PNCINFRA,FR4,0.010943,benford_summary.mad_excess (pooled FY22-FY26),FY22-FY26,2026-12-07
+PNCINFRA,FR5,0.0837,disclosure_flags.FR5_rpt_intensity,FY26,2026-12-07
+PNCINFRA,FR6,0.5474,disclosure_flags.FR6_contingent_to_nw,FY26,2026-12-07
+PNCINFRA,FR7,0.0,disclosure_flags.FR7_audit_signal,FY26,2026-12-07
+PNCINFRA,FR8,0.22,anomaly_latest.FR8_value (risk-oriented Isolation Forest percentile),2026-09-30,2026-12-07
+PNCINFRA,MK1,-0.5370371536612859,prices.csv (daily closes),2026-12-07,2026-12-07
+PNCINFRA,MK2,-0.5592614826241371,prices.csv (daily closes),2026-12-07,2026-12-07
+PNCINFRA,MK3,0.0,pledge.csv (latest quarter),2026-12-07,2026-12-07
+PNCINFRA,MK4,60.0,"ratings_history.csv, rubric MK4 (latest action per agency, 12 months)",2026-12-07,2026-12-07
+PNCINFRA,MK5,100.0,"events.csv + disclosure_flags + textflags, rubric MK5 (24 months)",2026-12-07,2026-12-07

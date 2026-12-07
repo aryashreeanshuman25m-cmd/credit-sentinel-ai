@@ -1,7 +1,7 @@
 {
   "ASHOKA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "insights": [
       {
         "text": "Sloan accruals ((PAT - CFO) / avg TA) at 0.115 adds 5.0 points to the CDPS.",
@@ -57,12 +57,12 @@
         "rationale": "linked to a top CDPS driver"
       }
     ],
-    "memo": "Ashoka Buildcon Ltd: CDPS 52.59 (Moderate), trajectory Deteriorating against 25.0. Main drivers: Sloan accruals ((PAT - CFO) / avg TA) (0.115), Beneish M-score (8-variable) (-1.013), Non-operating share of PBT (0.803). Knock-outs: none. Recommended action: Renew at existing limits (Elevated band after trajectory); monitoring: Monthly stock and book-debt statements; receivable ageing.",
+    "memo": "Ashoka Buildcon Ltd: CDPS 52.7 (Moderate), trajectory Deteriorating against 25.0. Main drivers: Sloan accruals ((PAT - CFO) / avg TA) (0.115), Beneish M-score (8-variable) (-1.013), Non-operating share of PBT (0.803). Knock-outs: none. Recommended action: Renew at existing limits (Elevated band after trajectory); monitoring: Monthly stock and book-debt statements; receivable ageing.",
     "source": "template"
   },
   "DBL": {
     "status": "LLM run A (guard passed)",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "model_route": "Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",
     "insights": [
       {
@@ -146,7 +146,7 @@
   },
   "KEC": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "insights": [
       {
         "text": "CFO / PAT (3-yr cumulative) at 0.207 adds 5.0 points to the CDPS.",
@@ -207,7 +207,7 @@
   },
   "KPIL": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "insights": [
       {
         "text": "Ohlson O-score probability at 0.429 adds 2.86 points to the CDPS.",
@@ -268,7 +268,7 @@
   },
   "PNCINFRA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "insights": [
       {
         "text": "CFO volatility (CoV, 5 yrs) at 5.029 adds 4.0 points to the CDPS.",
