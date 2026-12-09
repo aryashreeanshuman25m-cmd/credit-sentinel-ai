@@ -1,7 +1,7 @@
 {
   "ASHOKA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "insights": [
       {
         "text": "Sloan accruals ((PAT - CFO) / avg TA) at 0.115 adds 5.0 points to the CDPS.",
@@ -61,77 +61,92 @@
     "source": "template"
   },
   "DBL": {
-    "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-08",
+    "status": "LLM run A (guard passed)",
+    "as_of": "2026-12-09",
+    "model_route": "Claude Opus 5.5 in the build session (prompt P16 v1.0, facts/DBL.json)",
     "insights": [
       {
-        "text": "Net debt / EBITDA (TTM) at 5.613 adds 5.0 points to the CDPS.",
+        "text": "Leverage drives the score: net debt / EBITDA (TTM) is 5.613x [LS1] and EBIT interest cover only 1.25x [LS2], both scored at maximum risk.",
         "pillar": "LS",
         "severity": "high",
         "fields": [
-          "LS1"
-        ]
-      },
-      {
-        "text": "Interest coverage (EBIT / finance cost, TTM) at 1.25 adds 5.0 points to the CDPS.",
-        "pillar": "LS",
-        "severity": "high",
-        "fields": [
+          "LS1",
           "LS2"
         ]
       },
       {
-        "text": "Non-operating share of PBT at 0.775 adds 4.62 points to the CDPS.",
+        "text": "Core operating PBT was Rs 65 Cr [core_operating_pbt_fy26] of Rs 1,461 Cr PBT [pbt_fy26]; exceptional items supplied 60.3% [exceptional_share_of_pbt_fy26].",
         "pillar": "EQ",
         "severity": "high",
         "fields": [
-          "EQ4"
+          "core_operating_pbt_fy26",
+          "pbt_fy26",
+          "exceptional_share_of_pbt_fy26"
+        ]
+      },
+      {
+        "text": "The H1 FY27 filing shows operating cash flow of Rs -2,088.5 Cr [cfo_h1_fy27]; trade receivables rose by Rs 2,712.1 Cr [receivables_change_h1] since March.",
+        "pillar": "CF",
+        "severity": "high",
+        "fields": [
+          "cfo_h1_fy27",
+          "receivables_change_h1"
+        ]
+      },
+      {
+        "text": "Collections are slowing: receivable stretch is 43.5% [FR1] and DSO including contract assets moved up from 85.4 to 132.2 days [dso_incl_contract_assets_days_fy26].",
+        "pillar": "FR",
+        "severity": "medium",
+        "fields": [
+          "FR1",
+          "dso_incl_contract_assets_days_fy25",
+          "dso_incl_contract_assets_days_fy26"
+        ]
+      },
+      {
+        "text": "Mitigants: CRISIL A / Stable reaffirmed in November 2026 [latest_rating], an unmodified audit opinion [disclosure.opinion] and Altman Z'' of 3.211 [LS4].",
+        "pillar": "OPP",
+        "severity": "low",
+        "fields": [
+          "latest_rating",
+          "disclosure.opinion",
+          "LS4"
         ]
       }
     ],
     "investigate": [
       {
-        "item": "High leverage",
-        "evidence_to_request": "Debt maturity profile for the next four quarters and the deleveraging plan, including use of monetisation proceeds.",
-        "fields": [
-          "LS1"
-        ]
+        "item": "Reversal of operating cash flow in H1 FY27",
+        "evidence_to_request": "Half-year cash-flow bridge and the largest receivable and contract-asset balances with ageing beyond 180 days."
       },
       {
-        "item": "Thin interest cover",
-        "evidence_to_request": "Interest cost by facility, rate reset dates and EBIT forecast for the next two quarters.",
-        "fields": [
-          "LS2"
-        ]
+        "item": "Earnings without one-off gains",
+        "evidence_to_request": "Project-wise EBITDA and a schedule of FY26 exceptional gains and other income with the related cash receipts."
       },
       {
-        "item": "Profit relies on non-operating income",
-        "evidence_to_request": "Schedule of other income and exceptional gains with the related cash receipts; project-wise EBITDA.",
-        "fields": [
-          "EQ4"
-        ]
+        "item": "Debt build-up after March 2026",
+        "evidence_to_request": "Debt maturity profile for the next four quarters, drawn versus sanctioned working-capital limits, and use of InvIT monetisation proceeds."
       }
     ],
     "covenants": [
       {
         "id": "COV_LEV",
-        "rationale": "linked to a top CDPS driver"
+        "rationale": "Net debt / EBITDA at most 3.0x, tested half-yearly, against 5.613x now [LS1]."
       },
       {
         "id": "COV_COVERAGE",
-        "rationale": "linked to a top CDPS driver"
+        "rationale": "ICR at least 3.0x and DSCR at least 1.3x, against EBIT cover of 1.25x [LS2] and cash DSCR of 1.21x [cash_dscr_fy26]."
       },
       {
         "id": "COV_PROCEEDS",
-        "rationale": "linked to a top CDPS driver"
+        "rationale": "At least 50% of monetisation proceeds to debt reduction, given exceptional items of Rs 880.5 Cr [exceptional_items_fy26]."
       }
     ],
-    "memo": "Dilip Buildcon Ltd: CDPS 48.0 (Moderate), trajectory Stable against 44.15. Main drivers: Net debt / EBITDA (TTM) (5.613), Interest coverage (EBIT / finance cost, TTM) (1.25), Non-operating share of PBT (0.775). Knock-outs: none. Recommended action: Renew; enhance only with conditions (Moderate band after trajectory); monitoring: Quarterly review.",
-    "source": "template"
+    "memo": "Dilip Buildcon's CDPS is 47.72 [cdps], in the Moderate band [band] with a Stable trajectory [trajectory]. Leverage and earnings quality drive the score: net debt / EBITDA (TTM) is 5.613x [LS1], EBIT interest cover 1.25x [LS2], and core operating PBT was Rs 65 Cr [core_operating_pbt_fy26] of Rs 1,461 Cr PBT [pbt_fy26]. The H1 FY27 filing, not yet in the score, shows operating cash flow of Rs -2,088.5 Cr [cfo_h1_fy27] and borrowings of Rs 9,702 Cr [borrowings_sep26]. Mitigants are the CRISIL A / Stable rating [latest_rating], an unmodified audit opinion and promoter pledge of 14.2% [MK3]. Recommendation: Renew; enhance only with conditions [decision.action], hold BG headroom case by case, quarterly review, plus an event-driven review of the H1 FY27 cash-flow reversal."
   },
   "KEC": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "insights": [
       {
         "text": "CFO / PAT (3-yr cumulative) at 0.207 adds 5.0 points to the CDPS.",
@@ -192,7 +207,7 @@
   },
   "KPIL": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "insights": [
       {
         "text": "Ohlson O-score probability at 0.429 adds 2.86 points to the CDPS.",
@@ -253,7 +268,7 @@
   },
   "PNCINFRA": {
     "status": "template (no verified LLM narrative)",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "insights": [
       {
         "text": "CFO volatility (CoV, 5 yrs) at 5.029 adds 4.0 points to the CDPS.",
