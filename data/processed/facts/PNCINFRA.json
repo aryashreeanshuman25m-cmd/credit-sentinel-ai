@@ -1,7 +1,7 @@
 {
   "company": "PNC Infratech Ltd",
   "id": "PNCINFRA",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
   "cdps": 56.0,
@@ -174,12 +174,12 @@
     },
     "MK1": {
       "name": "12-month excess return vs Nifty Infra",
-      "value": -0.492,
+      "value": -0.48,
       "score": 92.5
     },
     "MK2": {
       "name": "12-month max drawdown",
-      "value": -0.559,
+      "value": -0.556,
       "score": 92.5
     },
     "MK3": {
