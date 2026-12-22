@@ -1,7 +1,7 @@
 {
   "company": "KEC International Ltd",
   "id": "KEC",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "basis": "consolidated, Rs crore",
   "model_version": "1.0.0",
   "cdps": 70.36,
@@ -169,7 +169,7 @@
     },
     "MK1": {
       "name": "12-month excess return vs Nifty Infra",
-      "value": -0.549,
+      "value": -0.54,
       "score": 100.0
     },
     "MK2": {
